@@ -1,7 +1,7 @@
 # SEF · AI 时代非技术创始人的软件工程知识体系
 
-**开始读：[https://owenjiang24.github.io/sef-founders/](https://owenjiang24.github.io/sef-founders/)** —— 点开即读全书；或下载 [reader.html](reader.html) 本地打开。
-*Read it: [https://owenjiang24.github.io/sef-founders/](https://owenjiang24.github.io/sef-founders/) — one click opens the whole book; or download [reader.html](reader.html) and open it locally.*
+**开始读：[https://OwenJiong24.github.io/sef-founders/](https://OwenJiong24.github.io/sef-founders/)** —— 点开即读全书；或下载 [reader.html](reader.html) 本地打开。
+*Read it: [https://OwenJiong24.github.io/sef-founders/](https://OwenJiong24.github.io/sef-founders/) — one click opens the whole book; or download [reader.html](reader.html) and open it locally.*
 
 一句话：75 章双语正文（中英各自独立成文）· 416 知识卡 · 104 登记实验 · 433 题/语言 · 56 案例 · 247 来源；**v0.66 出版候选**（仓 v0.71-EXT01，快照 2026-12-17）。
 
@@ -9,13 +9,13 @@
 
 | 件 | 字节 | SHA-256（前 16） | 链接 |
 |---|---|---|---|
-| reader.html 全书阅读稿（自包含，446 图全内嵌） | 6,490,688 | `3f7d1d69691d6c89…` | [在线](https://owenjiang24.github.io/sef-founders/reader.html) · [release](https://github.com/OwenJiong24/sef-founders/releases/download/v0.71-EXT01/reader.html) |
+| reader.html 全书阅读稿（自包含，446 图全内嵌） | 6,490,688 | `3f7d1d69691d6c89…` | [在线](https://OwenJiong24.github.io/sef-founders/reader.html) · [release](https://github.com/OwenJiong24/sef-founders/releases/download/v0.71-EXT01/reader.html) |
 | SEF_v0.66_candidate_ZH.pdf | 15,952,061 | `85bca79a3f78d6d6…` | [release](https://github.com/OwenJiong24/sef-founders/releases/download/v0.71-EXT01/SEF_v0.66_candidate_ZH.pdf) |
 | SEF_v0.66_candidate_EN.pdf | 12,086,620 | `5dcbbfa9b6502d69…` | [release](https://github.com/OwenJiong24/sef-founders/releases/download/v0.71-EXT01/SEF_v0.66_candidate_EN.pdf) |
 | SEF_v0.66_candidate_ZH.epub | 1,180,557 | `dd2e28b59629d0ab…` | [release](https://github.com/OwenJiong24/sef-founders/releases/download/v0.71-EXT01/SEF_v0.66_candidate_ZH.epub) |
 | SEF_v0.66_candidate_EN.epub | 1,101,369 | `4ab66445d02d040a…` | [release](https://github.com/OwenJiong24/sef-founders/releases/download/v0.71-EXT01/SEF_v0.66_candidate_EN.epub) |
 
-全哈希与出处见 [封面页](https://owenjiang24.github.io/sef-founders/) 与 `exports/candidate/CURRENT_EDITION.json`；下载页汇总在 [release v0.71-EXT01](https://github.com/OwenJiong24/sef-founders/releases/tag/v0.71-EXT01)。
+全哈希与出处见 [封面页](https://OwenJiong24.github.io/sef-founders/) 与 `exports/candidate/CURRENT_EDITION.json`；下载页汇总在 [release v0.71-EXT01](https://github.com/OwenJiong24/sef-founders/releases/tag/v0.71-EXT01)。
 
 ## 核对 / Verify
 
