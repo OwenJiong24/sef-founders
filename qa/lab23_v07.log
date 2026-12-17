@@ -1,0 +1,5 @@
+Python 3.13.5 SQLite 3.46.1
+Uncommitted: {'A': 6000, 'B': 0}
+After rollback: {'A': 10000, 'B': 0}
+Local records: 0 Simulated provider: {'R1': 4000}
+PASS: local rollback does not roll back independent state

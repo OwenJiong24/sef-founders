@@ -1,0 +1,3 @@
+L15-01 PASS {'current': 14000, 'snapshot': 10000, 'unprotected_snapshot_after_edit': 12000}
+L16-01 PASS {'rejected': ['duplicate', 'orphan', 'mismatch', 'missing_qty'], 'check_only_allows_null': True, 'order_unique_indexes': 2, 'foreign_key_check': 'clean'}
+L17-01 PASS {'correct': 20000, 'fanout': 70000, 'distinct_amount': 10000, 'preaggregated': [('O1', 10000, 2, 3), ('O2', 10000, 1, 1)], 'left_join': [('A', 2, 2), ('B', 0, 1), ('C', 0, 1)], 'where_filtered': [('A', 2)], 'null_counts': (0, 1), 'bound_literal_matches': 0}

@@ -1,0 +1,1 @@
+PASS: Chromium set_content rendering (file/localhost navigation blocked by environment), 3 language modes, quiz reveal, B04B SVG decoding and zoom, session progress (storage persistence untested), desktop/mobile width, no page errors.

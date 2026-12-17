@@ -1,0 +1,4 @@
+Chapter mismatches: []
+Concept cycles: []
+Chapter edges: 244 concept edges: 666
+PASS: 75 bilingual chapter prerequisite sets, 416 concept nodes, acyclic dependency graph, complete topological order

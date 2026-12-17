@@ -1,0 +1,57 @@
+id	date	business_track_zh	engineering_track_zh	organization_track_zh	status	sources	chapter	unknown_or_next_research
+CASE-G001	2011-10	开源代码协作工具起点	初始GitLab项目	开源贡献者	anchor_checked	SRC-012,SRC-014	C02,C36	早期客户需求与首个提交细读
+CASE-G002	2014-09-12	公司成立	工程产品化细节待核	成立法律实体	anchor_checked	SRC-012,SRC-027	C54	当时商业动机不可仅凭成立推断
+CASE-G003	2015	YC及增长	2015年GitLab 8.0集成CI；Runner执行构建	用户运维工作量减少是产品文章陈述；内部调度未知	QA2G_alternate_historical_primary_checked	SRC-013,SRC-014,SRC-055,SRC-149,SRC-247	C02,C03,C04,C35,C65,C36	5月6日原文重定向，仅索引；6月8日可读公司方案及12月14日产品描述；实际客户迁移、审批制度、收益及内部人员未知。
+CASE-G004	2016	扩展开发工作流	SCM与CI集成平台（公司披露）	团队接口变化待核	anchor_checked	SRC-013	C09,C30	2015年已有CI集成；2016进一步产品与组织演进待同期核验
+CASE-G005	2017-01-31	托管服务中断与客户信任风险	主库误删除；部分数据无法恢复	恢复流程与预防措施复盘	B08B2_reopened_historical	SRC-015	C01,C19,C42,C72,C52,C75	财务损失未披露，不猜测；客户留存与后续整改效果未独立证实
+CASE-G006	2017	首个10万美元ARR客户（招股披露）	企业级功能需求待核	销售与工程配合待核	anchor_checked	SRC-013	C33,C54	客户身份、需求与归因未知
+CASE-G007	2018-10-11 report; early September event	存储扩展与运维约束	早期Gitaly RPC目标；公司称2018年9月初GitLab.com worker fleet移除Git NFS挂载；现行高层RPC	项目目标公开，内部团队及预算未知	QA2G_alternate_historical_primary_checked	SRC-019,SRC-058,SRC-059,SRC-246	C05,C09,C28,C50	SRC-019原文仍重定向；SRC-246公司回顾支持限定范围的日期及事件，不证明自管理客户全部完成、独立收益或内部资源。
+CASE-G008	2018	Ultimate定价层推出	具体功能、权限设计待核	产品管理角色待核	anchor_checked	SRC-013	C33,C56	价格与发布档案核验
+CASE-G009	2019	首个100万美元ARR客户（招股披露）	规模与合规需求待核	销售与技术支持流程待核	anchor_checked	SRC-013	C54,C58	不把客户规模直接归因于某项技术
+CASE-G010	2019–2020	平台竞争	DevSecOps功能范围扩展候选	产品与工程手册历史版本	research_queue	SRC-012,SRC-014	C30,C35	具体发布及组织事实未核
+CASE-G011	2020	托管规模压力候选	数据库读扩展、性能约束候选	数据库职责待核	research_queue	SRC-016,SRC-018	C18,C49	避免倒推2021信息
+CASE-G012	2021-03–06	未来容量、可靠性、自托管复杂度目标	比较横向分片与功能分解	跨职能数据库工作组蓝图与PoC	checked_sample	SRC-016	C28,C50,C55	10M DAU是目标非实际数量
+CASE-G013	2021-10-18	2021-10-18 IPO交割；扣承销折扣后、递延发行费用前净募资654.6百万美元	技术效果不能由上市推断	资本结构变化（SEC披露）	anchor_checked	SRC-027	C58,C73	不推断分解项目融资来源、技术收益或发行价格因果
+CASE-G014	2022-06-02	扩大容量、稳定性	Main/CI分离方案公布	公告描述Pods、SRE、DBRE及Quality跨团队预演与回退测试，实际投入未知	anchor_checked	SRC-017	C23,C28	约2倍是预期；最长两小时停机为计划
+CASE-G015	2022-07-02	支持进一步增长的容量空间	GitLab.com Main与CI分解完成	工作组完成退出标准	checked_sample	SRC-016,SRC-018,SRC-190	C23,C28,C32,C50	效果需独立量化，非所有安装均已拆分
+CASE-G016	2022-08-04	降低跨库变更风险	跨join/跨库事务检查与线上查询监测；例外基线、阻止新增违规、生产采样补充	开发者规范、测试与生产观测；原型拆为相关团队任务	B08B2_reopened_historical	SRC-018	C28,C39,C41	不能将检测覆盖视为100%；独立采样假设与因果收益未知
+CASE-G017	2022后续	自托管兼容压力	分解后迁移及兼容	工作组后续任务	anchor_checked	SRC-016,SRC-028	C32,C37	时间版本与执行结果待核
+CASE-G018	2023-12-22	AI辅助开发商业机会	Duo Code Suggestions 宣布正式可用	AI产品组织候选	anchor_checked	SRC-020,SRC-046	C59,C60,C63	采用、质量及组织资源未核
+CASE-G019	2024-05-16; 2024-08-22 GA	企业AI增值产品	5月功能公告；8月22日宣布Duo Enterprise正式可用	企业隐私与控制设计待核	anchor_checked	SRC-021,SRC-047	C63,C68	发布不等于采用或回报
+CASE-G020	2025-12-18	Agent能力扩展候选	18.7版本公告AI自动化能力	资源投入候选	anchor_checked	SRC-020,SRC-048	C61,C66	采用、投资回报、资源调配未核
+CASE-G021	2026-01-15	Agent平台正式可用	GA公告：对话、专用代理及工作流；现行文档：UI工作流CI/CD、IDE本地执行、默认分支配置与初始化边界	共享AI目录与项目配置治理（公开披露）；实际内部调度未知	announcement_and_current_execution_docs_checked	SRC-022,SRC-020,SRC-213,SRC-217	C61,C63,C74,C75	采用率与经济结果不得猜测；当前数据使用文档与历史发布分离，实际客户配置未核。
+CASE-G022	2026-01-31财年末	平台战略及财年披露	版本发布节奏、AI平台（自述）	贡献者及团队流程待历史核验	anchor_checked	SRC-020	C69,C73	未来按财报核对指标定义
+CASE-G023	现行手册（访问2026-12-12）	产品价值与用户问题验证	方案发现和构建协作	PM、设计、工程、质量协作流程	anchor_checked	SRC-023,SRC-218,SRC-219,SRC-244	C34,C64,C74,C75	不能投射至早期公司；当前职责与DRI手册已核，实际执行一致性及收益未知。 当前AI辅助开发指导已核，实际执行与因果结果未知。
+CASE-S001	2019–2020	Shopify开发效率问题	模块化单体探索及后续修订	架构团队/Guild公开描述	anchor_checked	SRC-025,SRC-026	C28,C30	对比非必然适用的场景
+CASE-G024	2016-04-12	大文件与Git HTTP场景扩展；具体财务收益未知	从Git HTTP辅助程序逐步演进至Workhorse智能代理；8.3统一路由，8.4/8.5复用	贡献者发现重复实现并协作；先staging和feature flag，后推广；内部预算未知	B02_historical_article_checked	SRC-068,SRC-069	C06,C08,C10,C30,C37	历史回顾为公司工程作者自述；量化容量收益、人员调度和成本未披露
+CASE-G025	2017-05-02 → 2020-10-13/13.7	持续产品交付；客户需要区分实现责任与审查责任	早期issue与MR协作；13.7独立reviewer及请求状态功能	2017文章描述产品、设计、工程参与及合并前审查；2020文章描述用户角色混用，内部产品团队分配未知	B03_historical_articles_checked	SRC-089,SRC-090,SRC-095	C14,C36,C41,C64	未披露预算、采用率、因果工时或缺陷收益；2020文章发布日期非功能实际发布日期
+CASE-G026	2022 retrospective; live guidance separate	为容量扩展重新评价跨域依赖	Main与CI分解中镜像项目及命名空间必要字段，异步关联清理	公开工作组及现行数据库审查规则，实际调度未知	B04A_historical_article_checked	SRC-016,SRC-096,SRC-100,SRC-101,SRC-102	C15,C16,C17,C25,C28	具体成本、人员及收益未核验；现行指南不得回推历史；最终一致镜像不得作为授权决策最终输入（SRC-101）
+CASE-G027	2019 12.0–12.1; live documentation separate	DevSecOps产品协作与频繁合并；收益未知	合并列车，后续并行流水线验证组合变更	公开回顾称内部采用并收集反馈；人员和预算未知	QA2F_scoped_historical_and_current_checked	SRC-131,SRC-132,SRC-133,SRC-134,SRC-223,SRC-245	C24,C36,C37,C66	内部决策过程、实际吞吐与财务收益未披露；当前文档不回推历史；现行项目文档称2024年6月采用，当前列车非完整测试流水线
+CASE-G028	2018-06-12	GitLab.com在线协作站点500错误与性能影响；收入未知	计划维护失败、副本损坏、路由与连接池/积压问题	事故工单提出分批维护、脚本测试、第二人审查	B05B_opened_checked_historical	SRC-136	C25,C49,C53	WIP记录；实际整改、收入、预算及人员调度未核实
+CASE-G029	2023-05-23; 2026-12-13 current policy separate	紧耦合应用的演进与开发协调问题；具体周期和财务影响未知	MR !121520提出模块化单体设计文档；现行Handbook另述分解方向	公开MR、先前讨论链接和审查清单；资源分配未知	B06A_opened_MR_current_search_checked	SRC-141,SRC-142,SRC-143	C27,C29,C30,C31	提案不证明实施或收益；固定提交原文加载失败；现行策略不可倒推
+CASE-G030	2020-11-03 publication; events before publication, exact dates unknown	多工具事故工作流切换负担；一体化产品机会	已有问题单/MR/部署；补充告警列表、详情和升级事故	Monitor团队访谈开发者、SRE、DevOps，客户SIG任务测试	B07A_opened_checked_historical	SRC-146	C33,C34	公开文章称功能推出；独立效果、样本代表性、费用、备选比较、具体事件日期未知；截图仅链接原文
+CASE-G031	2019-10-03 publication; May/August 2019 counts	缩短功能和修复交付等待	已有基础设施上自动化发布，非生产检查与有限生产暴露	Delivery团队推动转型；开发者承担更多部署后验证	B07B2_opened_checked_historical	SRC-156	C35,C37	公司自述；预算、替代方案评估、事故率和收入效应未知；原文图仅链接
+CASE-G032	2021-03-17 publication; version 13.9 as reported	管理员维护期间控制写入；财务影响未知	跨产品维护模式，受影响路径难以穷举，人工优先、部分自动化后续	Geo与QA向13个阶段征询各三个优先功能；PM与工程师参与测试和文档	B08A_opened_checked_historical	SRC-158	C38,C39	公司自述；具体测试架构、覆盖率、预算和独立结果未知；版本发布日期未另核
+CASE-G033	2019-08-30 publication; current guidance separate	企业功能覆盖与交付反馈速度之间的张力	约一小时运行时间与半小时目标；考虑资源、去重及端到端证据	质量、开发和产品共同定义测试需求	opened_checked	SRC-161,SRC-162	C40	实际达标日期、覆盖率、独立收益均未知；现行隔离不倒推历史
+CASE-G034	2022-02-17 publication; live text includes later updates	托管与自托管客户维护责任不同，风险信息具有客户价值	修补发布、受影响范围及安装验证；披露支持版本决策	公司描述外部报告及内部安全团队参与	opened_checked_live_mixed_dates	SRC-165	C43	无固定历史快照、客户实际修补率、成本及独立效果；不倒推当前发布节奏
+CASE-G035	2024-02-13 report; 15.9 iteration retrospective	角色精细化与订阅席位约束共同影响客户使用；公司自述	15.9初版在Guest上增加代码读取；现行文档为附加权限与继承	公司报告收集客户反馈与角色组合需求	opened_checked_company_and_live_docs	SRC-167,SRC-168	C44	未核原始发布日期、独立客户损失、成本、收入；后续规划不当成上线事实
+CASE-G036	2024-06-26 release; cutoff 2024-06-28	协作与导入、搜索需要可信呈现及隐私；客户需协调升级	公告报告导入XSS、GraphQL CSRF、搜索授权修复及三个版本	漏洞奖励报告者及内部团队成员；多版本交付	opened_checked_vendor_and_cert_eu	SRC-173,SRC-174	C45	未知实际利用、客户损失、收入、预算、测试覆盖及采用率；非独立复现
+CASE-G037	2024-06-24	凭证泄漏处置负担；面向Ultimate/Dedicated客户的产品价值主张	高置信度秘密推送阻止；性能取舍及流水线补充	跨团队内部采用、例外及审计事件	company_report_checked	SRC-179	C46	实际漏检、客户损失、工时及因果收益未知；现行能力需另核
+CASE-G038	2026-05-26	Ultimate产品的跨项目风险治理价值主张	19.0 SBOM扫描GA，CycloneDX、传递依赖追踪、声明回退覆盖限制	集中策略、MR反馈及双扫描迁移建议	opened_company_report	SRC-182	C47	无独立检测复验、客户实际节省时间、收入、采用率或内部会议记录
+CASE-G039	2018-05; current guidance separate	合规切换可能影响客户持续使用与自动化	公告计划显式接受及Web先行、5月23日覆盖API/Git；实际执行未独立核验	公告面向自动化账户的提前确认；现行支持手册区分请求类型	opened_company_report_and_guidance	SRC-186,SRC-187	C48	实际代码、执行日期、接受率、故障、成本和内部组织决策未知；当前手册不可倒推2018
+CASE-G040	2021-06 to 2021-09; article 2021-09-29	CI任务积压与用户错误影响开发流程	特定副本长事务与子事务条件下争用；报告选择消除保存点调用	应用、支持、外部数据库专家共同调查；维护自定义补丁成本纳入选择	opened_company_report	SRC-188	C49	后续版本、收入、客户影响与长期独立效果未知
+CASE-G041	2017-01-05 vision; subsequent 12.8 report	监控与开发生命周期集成，降低工具切换摩擦为目标	2017提出内部Prometheus应用到产品；后续12.8文章报告集中日志与指标到日志上下文导航	公开原型、议题及客户反馈；通知变更作者为愿景	opened_company_report	SRC-194,SRC-195	C51	完整实现、当前支持范围、客户影响、工时及商业收益未知
+CASE-G042	2018-03-14	分布式值班连续性及遗留任务交接	汇集PagerDuty、Grafana和GitLab信息生成报告	八人三时区，随太阳轮班，每周30分钟交接	opened_company_report	SRC-199	C53	实际经济收益、现行人员与可靠性未知
+CASE-G043	2021-10-13	历史财年毛利率约88%且仍有研发等支出；免费与付费订阅	开发多阶段产品能力；自托管及SaaS	公司描述内部研发和社区贡献的组合及迭代策略	opened_sec_company_filing	SRC-012	C54	各功能因果收益、反事实成本、现行人员及边际成本未知
+CASE-G044	2021-10-13	开放核心、免费采用及付费订阅	自托管与SaaS部署及权利边界	内部研发与社区贡献、审核责任	opened_company_report	SRC-012,SRC-202,SRC-243	C56,C73	历史转化率、反事实利润、外部贡献等效产能未知；现行手册非历史证据
+CASE-G045	2026-12-14 (access)	功能需求与长期产品健康同时规划	债务扩散及严重程度管理	产品与工程共同规划，跨组排序	opened_company_report	SRC-204,SRC-205	C57	动态手册；60/40为目标，实际工时、商业结果及因果证据未知
+CASE-G046	2021-10-13; FY ended 2026-01-31	公开发行条件及平台经营叙事	开源组件及外部贡献依赖，权利保护	成果归属协议与关键人员风险	opened_company_report	SRC-012,SRC-020	C58	披露不证明合同完备、独立交接能力或技术资产独立价格
+CASE-G047	2024-05-09; live docs accessed 2026-12-15	多模型支持不同任务	产品特定评估集及基线；当前网关配置选项	模型验证团队与开发迭代	opened_company_report	SRC-208,SRC-209	C59	原始指标、实际费用、客户收益及独立成效未知
+CASE-G048	GitLab 17.1–18.6; live docs accessed 2026-12-15	项目上下文支持编码产品	可配置的打开文件上下文及版本、语言限制	分阶段特性开关、IDE扩展与客户配置边界	opened_checked	SRC-210	C60	具体团队分工、收益与历史部署实测未知
+CASE-G049	2025-07-31 report of pre-beta mitigation; live docs rechecked 2026-12-16	客户采用AI开发工具的风险与信任	不可信开发内容与提示注入缓解	Persistent Security与GitLab产品安全响应团队协作	opened_company_report	SRC-214,SRC-215	C62	具体处置、独立验证、实际风险下降和经济收益未知；现行文档不代表历史配置
+CASE-G050	live handbook accessed 2026-12-15	常见支持问题反馈至可复用文档	文档分支、技术准确性核验与合并请求	手册所有者、链接与规则变更流程	opened_checked	SRC-220,SRC-221	C65	当前公开指导；历史执行、实际知识检索成本和支持成本收益未知；非内部AI记忆架构
+CASE-G051	live handbook accessed 2026-12-15	外部报告发现产品风险；分诊与复核耗费资源	安全视角代码检查与构建产物本地验证	外部研究、平台分诊、实施团队与PSIRT验证职责	opened_checked	SRC-224,SRC-225	C67	当前指导；实际执行、漏报率、历史配置与经济成效未知
+CASE-G052	live docs and handbook accessed 2026-12-15	持续交付与服务暴露协调（教学解释）	受保护环境部署审批、作业令牌范围控制	生产变更分层、数据库专业审查与跨团队复核	opened_checked	SRC-227,SRC-228,SRC-229	C68	现行产品功能与公司指导分开；配置覆盖、实施成本、批准耗时、事故率与财务效果未知
+CASE-G053	2025-02-20; live handbook accessed 2026-12-15	减少交付延迟与内部产品使用的潜在价值（教学解释）	首次分派评审者至合并的自定义阶段，个别异常分析	团队与工程经理诊断流程；现行Create手册约束指标用途	opened_company_report	SRC-231,SRC-232	C69	公司自述改善；完整前后数据、控制组、质量趋势、成本和财务因果未知；现行手册不代表2025制度
+CASE-G054	2021-07-20 announcement; planned 2021-08-01 applicability; live handbook accessed 2026-12-15	增加席位收费时点改变客户预期成本	公告包含云许可证数据同步；现行手册区分同名Order对象与系统职责	现行手册区分业务流程与系统所有者，计费运营日常对账	opened_company_announcement_and_live_handbook	SRC-235,SRC-236,SRC-237	C70	未知实施完整性、成本、客户流失、收益及历史组织结构；SaaS非手作市场
+CASE-G055	2026-05 to mid-06 events; 2026-07-08 retrospective	统一限流实现以改善可运营性；收益未独立量化	应用层121键；17键初期遗漏；影子差异未分类充分；公司称6批完成，另一层仍待迁移	三人小组；人掌范围、架构、发布、最终复核；AI受限工作	opened_company_retrospective	SRC-238	C71	未知独立ROI、完整实施质量、后续另一层进度；不是收购交割实证

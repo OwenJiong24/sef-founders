@@ -1,0 +1,42 @@
+lab/b02_labs.py 0 3.13.5
+L06-01 PASS {"same_client_observation": "timeout", "possible_prior_ledger_amounts": [0, 2400], "deduplicated_retry_amount_minor": 2400, "serial_ms": 700}
+L07-01 PASS {"shell_text": [], "static_text": ["Blue mug", "$24.00"], "price_minor": [2400, 2600], "ideal_transfer_saving_seconds": 1}
+L08-01 PASS {"role_results": ["accepted", "accepted", "forbidden"], "shipped": "policy_denied", "first_year_shared_cost_usd": 3900}
+L09-02 PASS {"effect_minor": 2400, "different_amount": "conflict", "strict_additive_compatible": false, "tolerant_additive_compatible": true}
+L10-01 PASS {"ephemeral_removed": true, "persistent_retained": true, "unsafe_cache_leak_simulated": true, "private_cache_bypassed": true, "costs_usd": [800, 630]}
+ 
+lab/b04a_labs.py 0 L15-01 PASS {'current': 14000, 'snapshot': 10000, 'unprotected_snapshot_after_edit': 12000}
+L16-01 PASS {'rejected': ['duplicate', 'orphan', 'mismatch', 'missing_qty'], 'check_only_allows_null': True, 'order_unique_indexes': 2, 'foreign_key_check': 'clean'}
+L17-01 PASS {'correct': 20000, 'fanout': 70000, 'distinct_amount': 10000, 'preaggregated': [('O1', 10000, 2, 3), ('O2', 10000, 1, 1)], 'left_join': [('A', 2, 2), ('B', 0, 1), ('C', 0, 1)], 'where_filtered': [('A', 2)], 'null_counts': (0, 1), 'bound_literal_matches': 0}
+ 
+lab/b03_labs.py 0 3.13.5
+L11-02 PASS {"shipping_cents": [500, 0, 1500], "wrong_remote_cents": 0, "cart_totals": [8700, 3900, 4800], "shared_tag": ["handmade", "sale"]}
+L12-01 PASS {"independent_stock": [3, 10], "aliased_stock": 2, "quotes_cents": [500, 1100], "wrong_failure": 0, "explicit_failure": ["unavailable", null]}
+L13-02 PASS {"last": [[true, 1024], [true, 11]], "missing": [[false, 1024], [false, 11]], "composite_key_records": 2, "break_even_queries": 10000}
+L14-01 PASS {"untrusted_field_found_order": true, "trusted_identity_found_order": false, "boundary_48h": true, "after_boundary": false, "override_changes_eligibility": true}
+ 
+lab/b06a_labs.py 0 L27-02 PASS {'provider_down_sync': (0, 0, 103), 'provider_down_projection': (100, 0, 3), 'healthy_both_confirm_checkout': True}
+L29-02 PASS {'catalog_price': 5000, 'order_snapshot': 4000, 'naive_checks_both_pass': True, 'atomic_success_count': 1, 'new_reservations': 1, 'available': 1000}
+ 
+lab/b05b_labs.py 0 L25-02 PASS {'stale': 1, 'rejected': None, 'recovered': (2, 0), 'backlog': 12000, 'drain_seconds': 600}
+L26-02 PASS {'delivery_count': 2, 'local_effects': 1, 'parameter_conflict': True, 'confirmed_reserved_available': (3000, 0, 1000), 'wrong_key_negative_total': 6000}
+ 
+lab/b04b_labs.py 124  timeout
+lab/b01_labs.py 124  timeout
+lab/b05a_labs.py 124  timeout
+lab/b06b_labs.py 0 L30-02 {'whole': 3000, 'split': 2600, 'net': -250, 'success': '0.997002999', 'snapshot': (9, 4500), 'backlog': 1200, 'catchup_seconds': 60}
+L31-02 {'sync': 'CAPTURED', 'async_result': 'PENDING', 'bad_mapping_detected': True, 'unknown_calls': ['O3'], 'old_fee': 1000, 'new_fee': 800}
+L32-02 {'sqlite': '3.46.1', 'backfill_rows': [0, 1], 'states': [('A', 'REFUNDED'), ('B', 'NEW')], 'equal_total_wrong_keys': True, 'old_reader_blocked': True}
+ 
+lab/b07a_labs.py 124  timeout
+lab/b07b2_labs.py 124  timeout
+lab/b07b_labs.py 124  timeout
+lab/b08a_labs.py 124  timeout
+lab/b08b1_labs.py 124  timeout
+lab/b09a1_labs.py 124  timeout
+lab/b08b2_labs.py 124  timeout
+lab/b09a2_labs.py 124  timeout
+lab/b09a2b_labs.py 0 L45-02 {'bad_query': 'syntax_error', 'bound_shops': ['A', 'B'], 'scoped_shops': ['A'], 'raw_tags': ['b'], 'escaped_tags': [], 'literal_text': '<b>linen</b>', 'identity_only_effects': 2, 'combined_policy_effects': 1}
+ 
+lab/b09b2a_labs.py 0 L47-02 {'approved': (True, True, True, True, True), 'disallowed_input': (True, True, False, True, False), 'unknown_key': (False, True, True, True, False), 'modified_artifact': (True, False, True, True, False), 'direct_matches': [], 'graph_matches': ['parser-C@1.4']}
+ 

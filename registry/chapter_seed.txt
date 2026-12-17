@@ -1,0 +1,75 @@
+01|1|软件工程的十二大原理|Twelve principles of software engineering|4|-|形式化/Formalization;抽象/Abstraction;工程证据/Engineering evidence;工程取舍/Engineering trade-off;生命周期成本/Lifecycle cost|把商业问题转换为有边界的技术决策
+02|1|软件究竟是什么|What software is|2|01|程序/Program;指令/Instruction;输入输出/Input and output;状态/State;确定性/Determinism|区分数据、规则与实际执行
+03|1|计算机如何运行软件|How computers run software|2|02|处理器/Processor;图形处理器/GPU;内存/Memory;持久存储/Persistent storage;操作系统/Operating system|解释计算资源竞争与限制
+04|1|从代码到运行系统|From source to running systems|3|02,03|编译/Compilation;解释执行/Interpretation;运行时/Runtime;进程/Process;线程/Thread;构建产物/Build artifact|追踪源码到运行版本
+05|1|抽象与计算思维|Abstraction and computational thinking|3|02,04|分解/Decomposition;分层/Layering;接口/Interface;表示/Representation;复杂度/Complexity|把问题拆成可验证的组成部分
+06|2|互联网如何运作|How the Internet works|3|03,04|IP地址/IP address;域名系统/DNS;TCP与UDP/TCP and UDP;HTTP与HTTPS/HTTP and HTTPS;路由/Routing;TLS/TLS|追踪请求与网络故障
+07|2|浏览器与前端|Browsers and front ends|3|06|HTML与CSS/HTML and CSS;JavaScript/JavaScript;DOM/DOM;渲染/Rendering;SPA与SSR及SSG/SPA SSR and SSG;无障碍/Accessibility|判断用户体验、SEO与渲染取舍
+08|2|后端与业务逻辑|Back ends and business logic|3|04,06|服务器/Server;请求处理器/Request handler;控制器/Controller;服务层/Service layer;中间件/Middleware|识别业务规则实际执行点
+09|2|API与系统通信|APIs and communication|4|06,08|接口契约/API contract;REST/REST;RPC/RPC;GraphQL/GraphQL;Webhook/Webhook;接口版本/API versioning|审查接口输入输出及失败语义
+10|2|云计算与基础设施|Cloud and infrastructure|3|03,06,08|虚拟机/Virtual machine;容器/Container;云服务/Cloud service;反向代理/Reverse proxy;内容分发网络/CDN;基础设施即代码/Infrastructure as code|区分部署资源及责任边界
+11|3|编程语言基础|Programming language fundamentals|3|02,05|变量/Variable;类型/Type;条件/Conditional;循环/Loop;函数/Function;作用域/Scope|人工追踪短程序执行
+12|3|程序如何组织|Program organization|3|11|类与对象/Class and object;模块/Module;包/Package;接口类型/Interface type;多态/Polymorphism;异常/Exception|阅读模块间协作
+13|3|数据结构与算法|Data structures and algorithms|2|11|数组/Array;哈希表/Hash table;树/Tree;图/Graph;搜索与排序/Search and sort;渐近复杂度/Asymptotic complexity|解释复杂度与数据规模
+14|3|阅读真实代码|Reading real code|3|08,11,12|调用图/Call graph;堆栈跟踪/Stack trace;控制流/Control flow;数据流/Data flow;配置/Configuration|跟踪输入、判断及副作用
+15|4|数据与现实映射|Data modeling|4|02,05,13|实体/Entity;属性/Attribute;关系/Relationship;基数/Cardinality;业务身份/Business identity|设计事实及责任边界
+16|4|关系型数据库|Relational databases|3|15|表/Table;主键/Primary key;外键/Foreign key;约束/Constraint;规范化/Normalization;索引/Index|识别数据完整性和冗余
+17|4|SQL与数据查询|SQL and querying|3|16|选择与过滤/Select and filter;连接/Join;聚合/Aggregation;更新与删除/Update and delete;空值/NULL;参数化查询/Parameterized query|阅读查询并验证业务数值
+18|4|数据库内部原理|Database internals|3|13,16,17|B树/B-tree;查询计划/Query plan;锁/Lock;写前日志/Write-ahead log;多版本并发控制/MVCC|判断索引、锁与存储成本
+19|4|数据生命周期|Data lifecycle and governance|4|15,16,17|数据迁移/Data migration;备份/Backup;恢复/Restore;数据血缘/Data lineage;保留与删除/Retention and deletion;模式兼容/Schema compatibility|审查数据资产生命周期
+20|4|不同类型的数据系统|Data system families|3|16,18|键值存储/Key-value store;文档数据库/Document database;搜索索引/Search index;向量数据库/Vector database;数据仓库/Data warehouse;缓存/Cache|评价不同数据存储用途
+21|5|状态与状态机|State and state machines|4|02,11,15|状态机/State machine;事件/Event;转换/Transition;守卫条件/Guard;终止状态/Terminal state|推导合法状态与转换
+22|5|业务不变量|Business invariants|4|15,21|不变量/Invariant;金额守恒/Money conservation;整数金额/Integer minor units;舍入/Rounding;时间语义/Time semantics;快照/Snapshot|验证资金、库存及规则
+23|5|数据库事务|Database transactions|4|16,17,21,22|事务/Transaction;原子性/Atomicity;一致性/Consistency;隔离性/Isolation;持久性/Durability;回滚/Rollback|解释事务边界与外部副作用
+24|5|并发与竞争条件|Concurrency and race conditions|4|04,18,23|竞争条件/Race condition;原子操作/Atomic operation;死锁/Deadlock;乐观并发/Optimistic concurrency;悲观锁/Pessimistic locking;隔离级别/Isolation level|识别并发错误与修复证据
+25|5|分布式系统|Distributed systems|3|06,09,23,24|网络分区/Network partition;消息队列/Message queue;最终一致性/Eventual consistency;CAP定理/CAP theorem;复制/Replication;一致性模型/Consistency model|评价跨系统失败与一致性
+26|5|幂等、重试与补偿|Idempotency retries and compensation|4|21,23,25|幂等性/Idempotency;退避/Backoff;补偿/Compensation;事务发件箱/Transactional outbox;去重/Deduplication;对账/Reconciliation|设计失败恢复与资金证据
+27|6|什么是软件架构|Software architecture|4|05,08,12,15|架构/Architecture;组件/Component;职责/Responsibility;边界/Boundary;架构决策记录/ADR|阅读架构视图和决策约束
+28|6|耦合与内聚|Coupling and cohesion|4|05,12,27|耦合/Coupling;内聚/Cohesion;依赖方向/Dependency direction;信息隐藏/Information hiding;共享状态/Shared state;变更传播/Change propagation|评价解耦是否真实有效
+29|6|模块化与领域建模|Modularity and domain modeling|4|15,21,28|领域驱动设计/DDD;子域/Subdomain;限界上下文/Bounded context;聚合/Aggregate;数据所有权/Data ownership;通用语言/Ubiquitous language|明确业务规则与数据的归属
+30|6|常见架构模式|Architecture patterns|4|25,27,28,29|单体/Monolith;模块化单体/Modular monolith;微服务/Microservices;事件驱动/Event-driven architecture;分层架构/Layered architecture|比较架构收益与新增成本
+31|6|设计模式与工程原则|Design patterns and principles|3|12,28,30|SOLID/SOLID;依赖倒置/Dependency inversion;适配器/Adapter;策略模式/Strategy pattern;端口与适配器/Ports and adapters;关注点分离/Separation of concerns|识别适用模式与过度抽象
+32|6|架构演进与技术债务|Evolution and technical debt|4|19,28,30|技术债务/Technical debt;重构/Refactoring;重写/Rewrite;渐进迁移/Incremental migration;绞杀者模式/Strangler fig;向后兼容/Backward compatibility|评价变更路线和可逆性
+33|7|需求工程|Requirements engineering|4|05,15,21|功能需求/Functional requirement;质量属性/Quality attribute;业务规则/Business rule;验收标准/Acceptance criteria;需求优先级/Requirements priority;边界情况/Edge case|把商业意图转成明确规格
+34|7|从PRD到技术方案|From PRD to technical design|4|27,33|产品需求文档/PRD;技术规格/Technical specification;追踪矩阵/Traceability matrix;用户故事/User story;设计评审/Design review|建立需求与证据链
+35|7|软件开发生命周期|Software development lifecycle|3|33,34|生命周期/SDLC;迭代/Iteration;敏捷/Agile;增量交付/Incremental delivery;变更控制/Change control|组织持续交付和反馈
+36|7|版本控制与协作|Version control and collaboration|3|04,14|Git/Git;提交/Commit;分支/Branch;合并/Merge;拉取请求/Pull request;冲突/Conflict|核验代码变更及历史
+37|7|构建、部署与发布|Build deployment and release|4|04,10,36|持续集成/Continuous integration;持续交付/Continuous delivery;环境隔离/Environment isolation;灰度发布/Canary release;回滚发布/Deployment rollback;特性开关/Feature flag|核验上线及回退能力
+38|8|软件正确性|Software correctness|4|22,33,34|规格/Specification;验证/Verification;确认/Validation;测试预言机/Test oracle;形式化方法/Formal methods|区分实现正确与业务正确
+39|8|测试分类与层级|Testing levels and types|4|14,34,38|单元测试/Unit test;集成测试/Integration test;端到端测试/E2E test;回归测试/Regression test;契约测试/Contract test;测试替身/Test double|选择适合的测试证据
+40|8|测试覆盖与局限|Test coverage and limits|4|13,38,39|代码覆盖率/Code coverage;等价类/Equivalence partition;边界值/Boundary value;属性测试/Property-based test;变异测试/Mutation testing;组合测试/Combinatorial testing|判断测试结果的证明范围
+41|8|工程审计|Engineering audit|4|14,36,39,40|代码审查/Code review;静态分析/Static analysis;动态分析/Dynamic analysis;证据链/Evidence chain;独立复核/Independent review|建立可重复的审计证明
+42|8|缺陷与根因分析|Defects and root cause analysis|4|38,39,41|缺陷/Defect;故障/Failure;根因分析/RCA;事故复盘/Postmortem;纠正预防措施/Corrective and preventive action|从事故推导制度修复
+43|9|软件安全基本模型|Security foundations|4|06,09,27|威胁/Threat;漏洞/Vulnerability;攻击面/Attack surface;信任边界/Trust boundary;威胁建模/Threat modeling;纵深防御/Defense in depth|识别资产、威胁、边界和控制
+44|9|身份与访问控制|Identity and access control|4|09,15,43|身份认证/Authentication;授权/Authorization;会话/Session;令牌/Token;最小权限/Least privilege;租户隔离/Tenant isolation|审查端到端资源权限
+45|9|常见应用安全风险|Application security risks|4|11,17,43,44|注入/Injection;跨站脚本/XSS;跨站请求伪造/CSRF;对象级越权/BOLA;服务端请求伪造/SSRF;输入验证/Input validation|识别风险并设计隔离验证
+46|9|密码学与敏感数据|Cryptography and sensitive data|3|06,43,44|加密/Encryption;哈希/Hashing;数字签名/Digital signature;密钥管理/Key management;密码存储/Password storage|判断安全属性及错误承诺
+47|9|供应链与安全治理|Software supply chain security|4|36,37,43,46|软件物料清单/SBOM;依赖漏洞/Dependency vulnerability;秘密管理/Secrets management;构建来源/Build provenance;安全开发框架/SSDF;签名验证/Signature verification|审查第三方与交付链风险
+48|9|隐私合规与企业责任|Privacy compliance and responsibility|4|19,43,44,47|数据分类/Data classification;数据最小化/Data minimization;隐私设计/Privacy by design;支付安全范围/PCI scope;事故响应/Incident response;知识产权/IP|识别辖区责任及升级门槛
+49|10|软件性能|Performance|4|03,13,18|延迟/Latency;吞吐量/Throughput;百分位延迟/Percentile latency;基准测试/Benchmark;瓶颈/Bottleneck;Little定律/Little's law|解释性能测量与负载
+50|10|容量规划与扩展|Capacity and scaling|4|10,20,25,49|横向扩展/Horizontal scaling;纵向扩展/Vertical scaling;负载均衡/Load balancing;排队/Queueing;背压/Backpressure;缓存失效/Cache invalidation|判断扩容方案与边际成本
+51|10|可观测性|Observability|4|09,37,49|日志/Log;指标/Metric;分布式追踪/Distributed tracing;关联ID/Correlation ID;告警/Alert;遥测/Telemetry|核验运行与故障位置
+52|10|可靠性与故障恢复|Reliability and recovery|4|19,25,49,51|SLI/SLI;SLO/SLO;SLA/SLA;错误预算/Error budget;RTO/RTO;RPO/RPO|从业务损失推导可靠性目标
+53|10|生产环境运营|Production operations|4|37,42,51,52|值班/On-call;运行手册/Runbook;故障隔离/Fault isolation;灾难恢复/Disaster recovery;熔断/Circuit breaker;演练/Drill|制定恢复路径与实证演练
+54|11|软件生产的经济学|Economics of software production|4|32,35,49|固定成本/Fixed cost;边际成本/Marginal cost;规模经济/Economies of scale;协调成本/Coordination cost;总拥有成本/TCO|评价工程资源的经济性
+55|11|技术投资决策|Technology investment decisions|4|54|净现值/NPV;机会成本/Opportunity cost;沉没成本/Sunk cost;实物期权/Real options;敏感性分析/Sensitivity analysis|在不确定性中分期投资
+56|11|自研、购买与开源|Build buy and open source|4|47,54,55|自研或购买/Build vs buy;软件即服务/SaaS;开源许可/Open-source license;供应商锁定/Vendor lock-in;退出成本/Exit cost|比较服务与自有资产
+57|11|技术债务经济学|Economics of technical debt|4|32,54,55|债务利息/Debt interest;风险敞口/Risk exposure;债务组合/Debt portfolio;偿还时点/Repayment timing;风险调整成本/Risk-adjusted cost|比较偿债与新功能机会成本
+58|11|技术资产与企业价值|Technology assets and enterprise value|4|19,48,54,56,57|技术尽调/Technical due diligence;数据资产/Data asset;可维护性/Maintainability;业务连续性/Business continuity;关键人员依赖/Key-person risk;系统退役/System retirement|评价资产质量和收购风险
+59|12|大语言模型基本原理|Large language model foundations|3|03,11,13|词元/Token;概率分布/Probability distribution;Transformer/Transformer;训练/Training;推理/Inference;上下文窗口/Context window|理解生成概率与限制
+60|12|AI如何理解和生成代码|AI and code generation|3|14,39,59|代码检索/Code retrieval;提示/Prompt;工具调用/Tool calling;上下文工程/Context engineering;生成采样/Sampling|区分生成、执行与证据
+61|12|Agent与Harness|Agents and harnesses|4|09,44,60|智能体/Agent;Harness/Harness;技能/Skill;钩子/Hook;沙箱/Sandbox;工具权限/Tool permission|明确代理工作边界
+62|12|AI软件工程的失效机制|AI engineering failure modes|4|40,41,59,61|幻觉/Hallucination;提示注入/Prompt injection;上下文污染/Context contamination;相关错误/Correlated error;虚假证据/Fabricated evidence|识别共同失效与验证策略
+63|12|AI产品的工程化|Engineering AI products|4|20,49,59,61,62|检索增强生成/RAG;嵌入/Embedding;模型路由/Model routing;模型评估/Evaluation;漂移/Drift;人工复核/Human review|设计AI产品的成本与风险评估
+64|13|AI工程团队组织设计|AI engineering team design|4|35,43,61,62|角色合同/Role contract;责任矩阵/RACI;风险分层/Risk tiering;授权边界/Delegation boundary;人机交接/Human-agent handoff|建立可审计组织职责
+65|13|上下文与组织记忆|Context and organizational memory|4|19,36,60,64|决策日志/Decision log;知识资产/Knowledge asset;上下文版本/Context version;交接包/Handoff packet;来源优先级/Source precedence|保持跨会话连续性
+66|13|多Agent协作|Multi-agent collaboration|4|24,28,64,65|任务依赖/Task dependency;并行工作/Parallel work;冲突解决/Conflict resolution;共享工件/Shared artifact;合并门禁/Merge gate|控制并行产出的协调代价
+67|13|对抗性审计与独立验证|Adversarial audit and independent verification|4|41,62,64,66|证据独立性/Evidence independence;盲审/Blind review;红队/Red team;错误相关性/Error correlation;复现实验/Reproduction|评价审计增益及风险
+68|13|工程治理与自动化授权|Engineering governance and delegation|4|37,44,47,64,67|发布门禁/Release gate;审批/Approval;分权/Separation of duties;审计轨迹/Audit trail;自动权限撤销/Revocation|明确自动操作与人工责任
+69|13|工程生产力与组织瓶颈|Engineering productivity and constraints|4|49,54,66,68|DORA指标/DORA metrics;在制品/Work in progress;返工/Rework;交付前置时间/Lead time;决策带宽/Decision bandwidth;约束理论/Theory of constraints|衡量结果与瓶颈迁移
+70|14|从零构建电商平台|Building a marketplace from zero|4|09,22,26,34,44,52|订单快照/Order snapshot;支付对账/Payment reconciliation;跨境本地化/Localization;多币种/Multi-currency;退款规则/Refund policy|综合验证双边平台
+71|14|接管遗留软件|Taking over legacy software|4|32,41,47,58|接管尽调/Takeover diligence;稳定化/Stabilization;依赖清单/Dependency inventory;基线测量/Baseline measurement;迁移计划/Migration plan|制定低风险接管路径
+72|14|严重系统事故调查|Investigating a major outage|4|42,51,52,53|事故指挥/Incident command;影响范围/Blast radius;事件时间线/Incident timeline;恢复验证/Recovery verification;客户沟通/Customer communication|从证据到恢复与治理
+73|14|评估技术创业公司|Evaluating technology ventures|4|55,56,58,63|技术可行性/Technical feasibility;商业可行性/Commercial viability;知识产权归属/IP ownership;技术护城河/Technical moat;资本效率/Capital efficiency|完成可追溯技术投资判断
+74|14|管理AI原生软件企业|Managing an AI-native software business|4|63,64,65,66,67,68,69|AI生产制度/AI production system;资源组合/Resource portfolio;治理指标/Governance metric;升级机制/Escalation mechanism;组织学习/Organizational learning|综合设计人机混合工程组织
+75|14|毕业案例：技术战略决策|Capstone technical strategy decision|4|70,71,72,73,74|约束分析/Constraint analysis;证据权衡/Evidence weighting;可逆决策/Reversible decision;停止条件/Stop condition;决策备忘录/Decision memo|独立与AI辅助两轨毕业考核

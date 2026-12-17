@@ -1,0 +1,78 @@
+lab/b01_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b01_labs.py']' timed out after 8 seconds
+lab/b02_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b02_labs.py']' timed out after 8 seconds
+lab/b03_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b03_labs.py']' timed out after 8 seconds
+lab/b04a_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b04a_labs.py']' timed out after 8 seconds
+lab/b04b_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b04b_labs.py']' timed out after 8 seconds
+lab/b05a_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b05a_labs.py']' timed out after 8 seconds
+lab/b05b_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b05b_labs.py']' timed out after 8 seconds
+lab/b06a_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b06a_labs.py']' timed out after 8 seconds
+lab/b06b_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b06b_labs.py']' timed out after 8 seconds
+lab/b07a_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b07a_labs.py']' timed out after 8 seconds
+lab/b07b2_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b07b2_labs.py']' timed out after 8 seconds
+lab/b07b_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b07b_labs.py']' timed out after 8 seconds
+lab/b08a_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b08a_labs.py']' timed out after 8 seconds
+lab/b08b1_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b08b1_labs.py']' timed out after 8 seconds
+lab/b08b2_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b08b2_labs.py']' timed out after 8 seconds
+lab/b09a1_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b09a1_labs.py']' timed out after 8 seconds
+lab/b09a2_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b09a2_labs.py']' timed out after 8 seconds
+lab/b09a2b_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b09a2b_labs.py']' timed out after 8 seconds
+lab/b09b1_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b09b1_labs.py']' timed out after 8 seconds
+lab/b09b2a_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b09b2a_labs.py']' timed out after 8 seconds
+lab/b09b2b_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b09b2b_labs.py']' timed out after 8 seconds
+lab/b10a1_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b10a1_labs.py']' timed out after 8 seconds
+lab/b10a2a_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b10a2a_labs.py']' timed out after 8 seconds
+lab/b10a2b_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b10a2b_labs.py']' timed out after 8 seconds
+lab/b10b1_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b10b1_labs.py']' timed out after 8 seconds
+lab/b10b2_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b10b2_labs.py']' timed out after 8 seconds
+lab/b11a1_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b11a1_labs.py']' timed out after 8 seconds
+lab/b11a2_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b11a2_labs.py']' timed out after 8 seconds
+lab/b11b1_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b11b1_labs.py']' timed out after 8 seconds
+lab/b11b2_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b11b2_labs.py']' timed out after 8 seconds
+lab/b11b3_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b11b3_labs.py']' timed out after 8 seconds
+lab/b12a1_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b12a1_labs.py']' timed out after 8 seconds
+lab/b12a2_labs.py: Command '['/opt/pyvenv/bin/python', 'lab/b12a2_labs.py']' timed out after 8 seconds
+lab/lab23.py: exit 0
+Python 3.13.5 SQLite 3.46.1
+Uncommitted: {'A': 6000, 'B': 0}
+After rollback: {'A': 10000, 'B': 0}
+Local records: 0 Simulated provider: {'R1': 4000}
+PASS: local rollback does not roll back independent state
+
+lab/lab28.py: exit 0
+Direct callers failing after field-name change: 2
+Both unchanged callers pass using updated adapter
+PASS: this structural change is localized; semantic changes are not tested
+
+lab/labs.py: exit 0
+L02-01 PASS [False, True, True]
+L04-01 PASS ({'version': 1}, {'version': 2})
+L05-01 PASS [45, 190]
+L09-01 PASS [True, False]
+L11-01 PASS [999, 900, 901]
+L13-01 PASS (1000, 999)
+L15-01 PASS [(1, 2), (2, 0)]
+L16-01 PASS duplicate rejected
+L17-01 PASS (3, 2, 5, 2.5)
+L18-01 PASS ('SCAN t', 'SEARCH t USING COVERING INDEX ix (k=?)')
+L19-01 PASS (9,)
+L20-01 PASS ({'price': 120}, {'price': 100})
+L21-01 PASS ['refunded', 'shipped']
+L22-01 PASS ('0.03', '0.02')
+L24-01 PASS (2, [1, 0])
+L26-01 PASS {'R1': 500, 'R2': 200}
+L26-02 PASS [0, 0]
+L32-01 PASS additive example passed; removal failed
+L38-01 PASS (True, False)
+L40-01 PASS 101 passes; 100 violates intended >=100 rule
+L44-01 PASS [True, False]
+L46-01 PASS [True, False]
+L49-01 PASS (214.0, 2000)
+L50-01 PASS [0.02, 0.05, 0.2]
+L52-01 PASS 43.2
+L55-01 PASS -6115.7
+L63-01 PASS 300.0
+L66-01 PASS 8
+L67-01 PASS [0.010000000000000002, 0.1]
+L69-01 PASS 30
+30 micro-labs passed
+

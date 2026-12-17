@@ -1,0 +1,2 @@
+L25-02 PASS {'stale': 1, 'rejected': None, 'recovered': (2, 0), 'backlog': 12000, 'drain_seconds': 600}
+L26-02 PASS {'delivery_count': 2, 'local_effects': 1, 'parameter_conflict': True, 'confirmed_reserved_available': (3000, 0, 1000), 'wrong_key_negative_total': 6000}

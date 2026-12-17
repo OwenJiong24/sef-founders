@@ -1,0 +1,2 @@
+two provider facts for O1, one missing: {'O1': 'missing', 'O2': 'missing', 'O3': 'conflict'} provider rows: 4
+additional local-only fact for O1: {'O1': 'local_only', 'O2': 'missing', 'O3': 'conflict'} distinct refs: [('P1',), ('P2',), ('P3',), ('P4',), ('P5',)]

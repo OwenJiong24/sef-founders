@@ -1,0 +1,16 @@
+Changed existing files:
+CHECKPOINT.md
+START_HERE.md
+appendices/cards_en.md
+appendices/cards_zh.md
+build.py
+publish.py
+qa/DECISIONS.md
+qa/STATE.json
+qa/STATUS.md
+qa/publication_qa4b.py
+qa/qa4d1_cross_format.py
+reader.html
+registry/cards/B12A1.tsv
+registry/chapters.tsv
+All 150 chapter sources, labs, assets and prior publication candidate bytes unchanged; no lost prior file.

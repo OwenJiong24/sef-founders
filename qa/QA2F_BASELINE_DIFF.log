@@ -1,0 +1,6 @@
+Baseline ZIP SHA256 a01f843b6f18d70c9059fb768961f53f6d884cc1db87571bfadb69897398fa89
+Baseline ZIP testzip: None
+Baseline manifest check: all entries OK
+chapters: 150 baseline files, 4 changed: SE_Founders/chapters/zh/C24.md, SE_Founders/chapters/zh/C66.md, SE_Founders/chapters/en/C24.md, SE_Founders/chapters/en/C66.md
+lab: 53 baseline files, 0 changed: 
+assets: 459 baseline files, 0 changed: 

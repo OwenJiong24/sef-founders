@@ -1,0 +1,5 @@
+lab/b13b3_labs.py baseline: 1 BASELINE fresh-key replay: allow
+lab/b13b3_labs.py repaired: 0 L68-02 {'decisions': {'allow': 2, 'approval': 3, 'approval_key': 1, 'budget_or_count': 1, 'duplicate': 2, 'environment': 1, 'expired': 1, 'key_conflict': 1, 'per_action_cap': 1, 'revoked_or_stale': 3, 'scope': 1}, 'effects': 2, 'spent_cents': 3000, 'generation': 8, 'active': False, 'manual_minutes_before_after_saved': [750, 210, 540]}
+lab/b14a1_labs.py baseline: 1 BASELINE recorded event ids: [('e1',), ('e2',)]
+lab/b14a1_labs.py repaired: 0 L70-02 {'snapshot_cents': 4280, 'stock': 0, 'capture': ['captured', 'duplicate_event', 'same_fact', 'mismatch', 'mismatch', 'payment_conflict', 'event_conflict'], 'unique_event_ids': 5, 'observations': 7, 'refund': ['recorded', 'duplicate', 'denied', 'conflict'], 'net_buyer_cents': 2390, 'seller_recovery_cents': 1575, 'contribution_after_refund_cents': 25, 'offsetting_errors': [10, -10], 'discount_allocation': [34, 33, 33], 'break_even_orders_per_day': [40, 80]}
+PASS: two baseline counterexamples reproduced, both repaired teaching scripts exit 0.

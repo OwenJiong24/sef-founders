@@ -1,0 +1,1 @@
+L47-02 {'approved': (True, True, True, True, True), 'disallowed_input': (True, True, False, True, False), 'unknown_key': (False, True, True, True, False), 'modified_artifact': (True, False, True, True, False), 'direct_matches': [], 'graph_matches': ['parser-C@1.4']}

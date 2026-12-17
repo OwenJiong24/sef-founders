@@ -1,0 +1,9 @@
+/mnt/data/SEF_v0.6_Part4A_ZH.pdf 600509
+[WARNING] Deprecated: --epub-chapter-level. use --split-level
+[WARNING] Could not load translations for zh-CN
+  data file translations/zh.yaml not found
+[WARNING] The term Abstract has no translation defined.
+/mnt/data/SEF_v0.6_Part4A_ZH.epub 37731
+/mnt/data/SEF_v0.6_Part4A_EN.pdf 416927
+[WARNING] Deprecated: --epub-chapter-level. use --split-level
+/mnt/data/SEF_v0.6_Part4A_EN.epub 35010

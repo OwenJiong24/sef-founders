@@ -1,0 +1,1002 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>SEF Answers and grading contract</title><style>@page{size:A4;margin:18mm 18mm 20mm;@bottom-center{content:"SEF · v0.62 candidate  |  " counter(page);font-size:9pt;color:#546d74}} @page:first{@bottom-center{content:none}}*{box-sizing:border-box}body{font-family:"Noto Sans CJK SC", "DejaVu Sans",sans-serif;color:#173642;font-size:10.5pt;line-height:1.65}h1,h2,h3{line-height:1.35;break-after:avoid}h1{font-size:22pt;border-bottom:3pt solid #087e83;padding-bottom:10pt}h2{font-size:14pt;color:#087e83;margin-top:16pt}h3{font-size:12pt}p{orphans:3;widows:3}a{color:#087e83;text-decoration:none;overflow-wrap:anywhere}blockquote{margin:8pt 0;padding:8pt 12pt;border-left:3pt solid #087e83;background:#eef6f3}img{max-width:100%;max-height:115mm;object-fit:contain;display:block;margin:8pt auto;break-inside:avoid}table{border-collapse:collapse;width:100%;font-size:9pt;table-layout:fixed}th,td{padding:5pt;border:0.5pt solid #c5d4d0;vertical-align:top;overflow-wrap:anywhere}th{background:#e3f1eb}tr{break-inside:avoid}pre{background:#edf4f2;padding:8pt;white-space:pre-wrap;overflow-wrap:anywhere;font-size:9pt}code{font-family:"DejaVu Sans Mono",monospace;font-size:.9em;overflow-wrap:anywhere}.chapter{break-before:page}.cover{break-after:page;padding-top:45mm}.cover h1{font-size:31pt;border:0}.kicker{font-size:12pt;letter-spacing:2pt;color:#087e83}.toc{break-after:page;columns:2;column-gap:12mm}.toc li{font-size:9.5pt;break-inside:avoid;margin:3pt 0;list-style:none}.toc ul{padding:0}.exercise{padding:8pt 10pt;background:#eef6f3;border-left:3pt solid #087e83;margin:8pt 0;break-inside:avoid}.question{font-weight:bold;margin:0 0 6pt}strong{color:#145f62}</style></head><body><div class="cover"><p class="kicker">SEF / FOUNDATIONS • SYSTEMS • JUDGMENT</p><h1>SEF Answers and grading contract</h1><h2>Complete publication candidate v0.62</h2><p>Independent review, rights clearance and final visual acceptance remain open. Exercise explanations appear in the answer appendix; executable code is in the source package.</p><p>2026-12-16</p></div><nav class="toc"><h2>Contents</h2><ul><li><a href="#answer-C01">C01</a></li><li><a href="#answer-C02">C02</a></li><li><a href="#answer-C03">C03</a></li><li><a href="#answer-C04">C04</a></li><li><a href="#answer-C05">C05</a></li><li><a href="#answer-C06">C06</a></li><li><a href="#answer-C07">C07</a></li><li><a href="#answer-C08">C08</a></li><li><a href="#answer-C09">C09</a></li><li><a href="#answer-C10">C10</a></li><li><a href="#answer-C11">C11</a></li><li><a href="#answer-C12">C12</a></li><li><a href="#answer-C13">C13</a></li><li><a href="#answer-C14">C14</a></li><li><a href="#answer-C15">C15</a></li><li><a href="#answer-C16">C16</a></li><li><a href="#answer-C17">C17</a></li><li><a href="#answer-C18">C18</a></li><li><a href="#answer-C19">C19</a></li><li><a href="#answer-C20">C20</a></li><li><a href="#answer-C21">C21</a></li><li><a href="#answer-C22">C22</a></li><li><a href="#answer-C23">C23</a></li><li><a href="#answer-C24">C24</a></li><li><a href="#answer-C25">C25</a></li><li><a href="#answer-C26">C26</a></li><li><a href="#answer-C27">C27</a></li><li><a href="#answer-C28">C28</a></li><li><a href="#answer-C29">C29</a></li><li><a href="#answer-C30">C30</a></li><li><a href="#answer-C31">C31</a></li><li><a href="#answer-C32">C32</a></li><li><a href="#answer-C33">C33</a></li><li><a href="#answer-C34">C34</a></li><li><a href="#answer-C35">C35</a></li><li><a href="#answer-C36">C36</a></li><li><a href="#answer-C37">C37</a></li><li><a href="#answer-C38">C38</a></li><li><a href="#answer-C39">C39</a></li><li><a href="#answer-C40">C40</a></li><li><a href="#answer-C41">C41</a></li><li><a href="#answer-C42">C42</a></li><li><a href="#answer-C43">C43</a></li><li><a href="#answer-C44">C44</a></li><li><a href="#answer-C45">C45</a></li><li><a href="#answer-C46">C46</a></li><li><a href="#answer-C47">C47</a></li><li><a href="#answer-C48">C48</a></li><li><a href="#answer-C49">C49</a></li><li><a href="#answer-C50">C50</a></li><li><a href="#answer-C51">C51</a></li><li><a href="#answer-C52">C52</a></li><li><a href="#answer-C53">C53</a></li><li><a href="#answer-C54">C54</a></li><li><a href="#answer-C55">C55</a></li><li><a href="#answer-C56">C56</a></li><li><a href="#answer-C57">C57</a></li><li><a href="#answer-C58">C58</a></li><li><a href="#answer-C59">C59</a></li><li><a href="#answer-C60">C60</a></li><li><a href="#answer-C61">C61</a></li><li><a href="#answer-C62">C62</a></li><li><a href="#answer-C63">C63</a></li><li><a href="#answer-C64">C64</a></li><li><a href="#answer-C65">C65</a></li><li><a href="#answer-C66">C66</a></li><li><a href="#answer-C67">C67</a></li><li><a href="#answer-C68">C68</a></li><li><a href="#answer-C69">C69</a></li><li><a href="#answer-C70">C70</a></li><li><a href="#answer-C71">C71</a></li><li><a href="#answer-C72">C72</a></li><li><a href="#answer-C73">C73</a></li><li><a href="#answer-C74">C74</a></li><li><a href="#answer-C75">C75</a></li></ul></nav><h1>Questions and answer explanations</h1>
+<h2 id="answer-C01">C01</h2>
+<p><strong>Q01-01 · Quick check: A page says a refund has completed. Is that sufficient to allow the seller to withdraw funds?</strong></p>
+<p>No. Verify the provider outcome, accounting and settlement state, the withdrawal policy, and any unresolved amounts. The page is a presentation layer. The exact authoritative records depend on the system and payment contract.</p>
+<p><strong>Q01-02 · Quick check: Does splitting six modules into twelve necessarily increase complexity?</strong></p>
+<p>No. The number of possible connections increases, but actual dependencies may decrease. Deployment or coordination costs may increase. Assess change propagation, data ownership, failure boundaries, and runtime costs.</p>
+<p><strong>Q01-03 · Quick check: Two AIs use the same erroneous refund specification, one to write the code and the other to write tests. How much confidence does a passing test add?</strong></p>
+<p>Only limited confidence that the implementation matches the shared specification. The erroneous specification is a common cause, so results can be highly correlated. Seek different evidence sources, such as independently established business rules, provider records, and boundary scenarios.</p>
+<p><strong>Q01-04 · Quick check: If code generation doubles, must delivery time halve?</strong></p>
+<p>No. Other stages may become bottlenecks. Measure accepted and deployed outcomes, rework, waiting time, and risk, rather than code volume alone.</p>
+<p><strong>Q01-05 · Integrated exercise: reference reasoning</strong></p>
+<p>Prioritize (1) evidence of business rules and boundary conditions; (2) the actual running version, configuration, and release scope; (3) payment, refund, and inventory invariants, with concurrency, duplicate, and failure tests; (4) authorization and sensitive-data checks; (5) observability, recovery, and rollback drills. These are not the only possible five requests. Assess how well an answer links the problem, evidence, impact, and irreversible risks. For real-money systems, escalate critical risks you cannot verify to qualified professionals.</p>
+<h2 id="answer-C02">C02</h2>
+<p><strong>Q02-01 · The same program quotes different shipping charges to two buyers. Is that sufficient evidence of a defect?</strong></p>
+<p>No. Region, seller, weight, time, discount version and current state may differ. Establish whether the transactions should use equivalent conditions, then compare their inputs and results.</p>
+<p><strong>Q02-03 · At 5% on three $33.33 items, how much does per-item rounding differ from rounding the total, and what does this establish?</strong></p>
+<p>$5.01 versus $5.00, a one-cent difference. Settlement and allocation policies must be explicit; choosing a numeric type alone does not ensure different calculation paths follow the same policy.</p>
+<p><strong>Q02-02 · With a $100 subtotal, $10 discount and eligible destination, does free shipping apply? Can the cart total settle the question when two sellers are involved?</strong></p>
+<p>The single parcel has a $90 post-discount amount and does not qualify. With multiple sellers, evaluate each parcel rather than substituting the entire cart's total.</p>
+<p><strong>Q02-04 · The screen says shipping is free, but the invoice includes shipping. Should we fix the display immediately or establish the correct policy first?</strong></p>
+<p>Establish the authoritative rule and the order's full inputs, then trace the disagreement through quotation, order and payment records. A display-only correction could hide an incorrect charge.</p>
+<p><strong>Q02-05 · Blind assessment: AI reports every shipping test passed, yet accounting finds several excess cents per hundred orders and customer service reports that old order rules changed. Design an investigation sequence.</strong></p>
+<p>Identify each order's policy version and applicability. Check units, discounts, rounding scope and source settlement data. Determine whether old orders have appropriate snapshots, then compare front end, back end, payment, refunds and reconciliation records. Reproduce anomalous inputs and times and inspect coverage of boundaries and historical versions. Limit further exposure and have accounting and engineering confirm remediation and retrospective treatment. A pass rate alone says nothing about which business invariants were verified.</p>
+<h2 id="answer-C03">C03</h2>
+<p><strong>Q03-01 · Will doubling RAM necessarily double model generation speed?</strong></p>
+<p>No. Extra capacity may reduce paging or avoid startup failure when capacity is insufficient. If the working set already fits and GPU computation or memory bandwidth is limiting, generation speed may barely change.</p>
+<p><strong>Q03-03 · With a 2 ns cache access, an additional 80 ns miss penalty and an 80% hit rate, what is the simplified average access time?</strong></p>
+<p>18 ns. Pay 2 ns first and the additional 80 ns with probability 20%. Real systems require consideration of multiple cache levels and overlapping memory accesses.</p>
+<p><strong>Q03-02 · Does estimated demand of 102 GiB on a 96 GiB machine prove that a model will crash?</strong></p>
+<p>No. Shared memory may be double-counted, demand varies by phase, and the OS may reclaim caches or swap pages. Measure available memory, resident and committed peaks, paging and allocation-failure causes.</p>
+<p><strong>Q03-04 · If 60% of task time can be accelerated fourfold while the rest remains unchanged, what is overall speedup?</strong></p>
+<p>1/(0.4+0.6/4) = 1/0.55 ≈ 1.82. A component's fourfold improvement is not a fourfold improvement in the whole application.</p>
+<p><strong>Q03-05 · Blind assessment: inference speed halves, GPU utilization drops, disk activity rises and RAM is nearly full. Should you immediately replace the GPU?</strong></p>
+<p>First investigate paging, repeated model or data loading, and whether the GPU is waiting for input. Compare fixed single-task and concurrent workloads, collect memory and disk time series, VRAM and generation-phase metrics, and test whether removing competing workloads restores speed. A GPU upgrade may not address the bottleneck; measurements should guide capacity, scheduling, data-residency or computation changes.</p>
+<h2 id="answer-C04">C04</h2>
+<p><strong>Q04-01 · Git shows that the new code has been merged. Does this confirm that production is updated?</strong></p>
+<p>No. Verify artifact identity, deployment environment, running instances and effective configuration, then exercise the real access path.</p>
+<p><strong>Q04-03 · Why might Java fail to start even though the build produced a JAR successfully?</strong></p>
+<p>The runtime version may be incompatible, dependencies, entry point, resources or configuration may be missing, and permissions or ports may be unavailable. Build success covers only the conditions checked by the build.</p>
+<p><strong>Q04-02 · Both threads read a balance of 100 and deduct 10. What erroneous result can occur in the unsynchronized teaching model?</strong></p>
+<p>Both calculate and write 90, leaving 90 rather than 80. This illustrates a lost update; actual systems require checking their language, database, synchronization and transaction mechanisms.</p>
+<p><strong>Q04-04 · Two environments run the same artifact. Why might the same request still yield different results?</strong></p>
+<p>Configuration, data, time, dependencies, identity, external services or concurrent state can differ. Artifact identity controls one variable; verify effective environment and business inputs too.</p>
+<p><strong>Q04-05 · Blind assessment: last night's deployment succeeded, but some users still see the old version. Should the team redeploy immediately?</strong></p>
+<p>First establish impact and verify the environment, instances, artifact digests and configuration actually serving requests. Check browser/CDN caches, load balancing, static-asset compatibility, then back-end data and dependencies. Choose cache correction, configuration correction, release completion or rollback according to evidence. Redeployment can conceal the cause or increase impact; changes involving money or data migrations require formal release and rollback checks.</p>
+<h2 id="answer-C05">C05</h2>
+<p><strong>Q05-03 · Category A contains B, and B contains A. What happens if a recursive count follows these links directly?</strong></p>
+<p>Without tracking visited nodes or preventing cycles, recursion can continue until failure. Define whether categories must form a tree and how cycles and multiple membership are handled. Correctness on a normal example is insufficient.</p>
+<p><strong>Q05-02 · Is hiding currency from a quote interface a useful abstraction?</strong></p>
+<p>It may be reasonable if the contract explicitly guarantees a single currency and fixed units. When multiple currencies are possible, omission loses essential semantics. Hiding a detail depends on caller needs and foreseeable changes.</p>
+<p><strong>Q05-01 · How many undirected pairs are possible among 20 components? Does that establish actual maintenance cost?</strong></p>
+<ol start="190">
+<li>It is the upper bound for an undirected simple graph. Actual relationships, directions, change frequency, risk and governance cost still need measurement.</li>
+</ol>
+<p><strong>Q05-04 · Under the preceding economic model, at least how many carrier changes make the abstraction economical?</strong></p>
+<p>Direct maintenance costs $1,200 per change; abstraction costs $4,000 plus $300 per change. Equating costs gives 1,200n = 4,000 + 300n, or n ≈ 4.44. At least five whole changes produce net savings under these assumptions; real decisions require sensitivity analysis.</p>
+<p><strong>Q05-05 · Blind assessment: three AI seats implement the product page, cart and checkout. Each shipping calculation passes its own tests, but the displayed amounts disagree. Propose a structural remedy.</strong></p>
+<p>Determine whether all three should use identical quote semantics and timing. Establish authoritative prices and policy versions and trace calculation paths and data sources. Put shared rules and provider adaptation behind clear boundaries; verify amount, currency, expiry, failures and legitimate differences using contract and cross-channel tests. Do not merge components merely to reduce file count or immediately introduce microservices under unclear requirements. Choose the smallest verifiable structural change appropriate to actual volatility and risk.</p>
+<h2 id="answer-C06">C06</h2>
+<p><strong>Q06-03 · A DNS record changed but some shoppers still reach the old site. What evidence should you request first?</strong></p>
+<p>Check records from different resolvers, cache TTLs, actual connection addresses, versions at both entrances and routing configuration. Do not declare deployment failure or universal migration without evidence.</p>
+<p><strong>Q06-02 · Can HTTPS establish a seller's permission to view an order?</strong></p>
+<p>No. TLS protects communications and authenticates endpoints. Application authorization must establish ownership and action permissions using a trusted identity and business policy; see C44.</p>
+<p><strong>Q06-01 · A payment request times out. Does that prove no funds were charged?</strong></p>
+<p>No. The request may never have arrived, or it may have executed without its response returning. Query authoritative payment state and, where appropriate, retry under the same business idempotency key and reconcile.</p>
+<p><strong>Q06-04 · Can two 200 ms requests always become a 200 ms operation when made concurrently?</strong></p>
+<p>Only near that ideal if they are independent and shared resource contention does not add delay. Inspect business dependencies and measured waterfalls first.</p>
+<p><strong>Q06-05 · Blind case: after a new-domain deployment, user A gets a certificate error, B can read products but times out buying, and C reaches the old site. What investigation should engineering perform?</strong></p>
+<p>Separate the symptoms. For A check host name, address, certificate and termination point. For B trace the request ID, proxy wait and authoritative order/payment status; avoid blind retry. For C check DNS caches and versions at both entrances. Demand timestamped evidence and affected scope rather than treating one HTTP 200 or successful ping as a universal answer.</p>
+<h2 id="answer-C07">C07</h2>
+<p><strong>Q07-02 · Why can a late-appearing header increase CLS?</strong></p>
+<p>It changes the geometry of already visible content, producing unexpected displacement. Inspect the source of shifts and reserve space or stabilize layout. Shifts meeting certain user-interaction conditions may be excluded from CLS.</p>
+<p><strong>Q07-01 · Does an SSG product page directly guarantee correct inventory?</strong></p>
+<p>No. Static data comes from a generation time. Define refresh and staleness policies and verify authoritative price and stock at purchase.</p>
+<p><strong>Q07-03 · If download size falls 80%, does LCP also fall 80%?</strong></p>
+<p>No. Images, server waiting, connections, caches, rendering dependencies and script execution can dominate LCP. Download size is one contributor.</p>
+<p><strong>Q07-04 · The front end prevents negative amounts. Must the back end check again?</strong></p>
+<p>Yes. Front-end validation serves ordinary interaction; callers may send requests directly or use old clients. Authoritative rules require a trusted execution boundary.</p>
+<p><strong>Q07-05 · Blind case: AI proposes generating products, carts and private order pages as static files for the fastest first render. How do you decide?</strong></p>
+<p>Pilot public products with refresh, deletion and checkout-revalidation rules. Carts and orders include personalized or sensitive data and should not become publicly shared files. Compare real LCP, INP, CLS, freshness, cache isolation and engineering cost; accept page types individually rather than relying on bytes or one score.</p>
+<h2 id="answer-C08">C08</h2>
+<p><strong>Q08-03 · Does finding controller, service and repository directories prove good layering?</strong></p>
+<p>No. Trace calls, dependency direction, transaction boundaries, duplicate rules and bypass paths. Directories provide organizational clues rather than evidence of behavior.</p>
+<p><strong>Q08-01 · Does hiding the refund button prevent unauthorized refunds?</strong></p>
+<p>No. Users may call an API directly or use another entrance. The back end verifies trusted identity, resource ownership, action permission and business conditions.</p>
+<p><strong>Q08-02 · What is the principal risk of copying a money formula into three controllers?</strong></p>
+<p>Changes may not reach every copy, producing different amounts for identical facts. Establish authoritative calculation rules, applicability, version and rounding, and test actual use through every entrance.</p>
+<p><strong>Q08-04 · Should platform administration and the buyer front end have identical permissions because both call one service?</strong></p>
+<p>No. They can share business semantics, while the service receives trusted role and resource context and applies appropriate rules. Administrative exceptions must be explicit, authorized and auditable.</p>
+<p><strong>Q08-05 · Blind case: AI moved refund code into RefundService, tested three pages successfully and declares authorization, coupling and money risks resolved. How should you accept the work?</strong></p>
+<p>Check actual use of the service through every entrance, identity and ownership, remaining state writers, duplicate policy, handling of external payment and local commit failures, and authorization, concurrency and retry tests. File movement and happy-path tests do not establish those properties.</p>
+<h2 id="answer-C09">C09</h2>
+<p><strong>Q09-03 · GraphQL puts five page fields into one request. Does that establish one database access?</strong></p>
+<p>No. One logical request can trigger multiple resolvers, internal APIs or database queries. Measure query plans and call traces; investigate N+1 and authorization boundaries.</p>
+<p><strong>Q09-01 · The response says pending with HTTP 200. Can we notify the customer that the refund has arrived?</strong></p>
+<p>No. A 200 may indicate successful retrieval or submission, while pending denotes an incomplete contractual stage. Verify final funds state and reconciliation evidence.</p>
+<p><strong>Q09-04 · A webhook sends the same refund event twice. How should the receiver handle it?</strong></p>
+<p>Verify origin and signature, deduplicate by event and business-operation identifiers, verify authoritative state and make the intended business effect occur only once. Neither balance nor completion should depend merely on arrival count.</p>
+<p><strong>Q09-02 · Is adding an optional response field always compatible?</strong></p>
+<p>No. Existing clients may reject unknown fields or have assumptions about signatures, fixed structures, caches or parsing. Test actual consumers and their contracts, not just the new schema.</p>
+<p><strong>Q09-05 · Blind case: a payment provider changes cents to amount, webhooks sometimes repeat and old clients remain. AI proposes directly replacing the field and retrying failures indefinitely. Evaluate.</strong></p>
+<p>Establish the new units, currency and semantics. Provide explicit adaptation and a version window, testing old consumers. Verify webhook signatures, deduplicate and check authoritative state. Bound retry attempts and deadlines, use stable idempotency keys, backoff and observation; resolve uncertain outcomes by queries or verified contractual behavior. Validate business correctness separately from communication success.</p>
+<h2 id="answer-C10">C10</h2>
+<p><strong>Q10-01 · Is data always retained when a container is deleted?</strong></p>
+<p>No. Establish whether the data is in its writable layer, a persistent volume, host directory or external service, and verify backup and recovery. A volume can also be deleted independently.</p>
+<p><strong>Q10-03 · IaC declares that a database is not publicly exposed. Is this enough to accept production security?</strong></p>
+<p>No. Check actual resources, routes, firewall rules, access control, exposure tests and drift. Application authorization and database-user privileges also need examination.</p>
+<p><strong>Q10-04 · Does a higher CDN hit rate necessarily reduce total cost?</strong></p>
+<p>No. Include edge transfer, requests, origin traffic, cache keys, refresh, engineering maintenance and disclosure risk. Optimize hit rate subject to correctness.</p>
+<p><strong>Q10-02 · Does a managed database eliminate recovery responsibility?</strong></p>
+<p>No. Determine provider capabilities, required retention and recovery objectives, and whether actual backups exist and are restorable. Verify through a separate recovery exercise.</p>
+<p><strong>Q10-05 · Blind case: ahead of a campaign, AI proposes three additional application instances, caching every GET response in a shared CDN and treating managed database backup as disaster recovery. How do you decide?</strong></p>
+<p>Measure application, database and external-service bottlenecks and expected peaks. Classify public and private content, keys and expiration; exclude inappropriate shared responses. Check recovery objectives, retention and actual restore drills. Compare incremental costs and business measures, with explicit change, rollback and incident conditions.</p>
+<h2 id="answer-C11">C11</h2>
+<p><strong>Q11-02 · Can order ID "0012" always be restored after conversion to integer 12?</strong></p>
+<p>No. The leading-zero information was lost. Preserve the representation required by the identifier contract; format validation and uniqueness constraints remain separate.</p>
+<p><strong>Q11-03 · Which rule executes first for shipping(10000, True), and what is the result?</strong></p>
+<p>After input validation, the remote branch returns 1500 cents. The call ends before the free-shipping threshold is examined.</p>
+<p><strong>Q11-01 · What does <code>shipping(9999, False)</code> return?</strong></p>
+<p>500 cents, or $5. A standard-region order below the free-shipping threshold.</p>
+<p><strong>Q11-04 · If total is reset before processing each of the two lines, what is the final subtotal?</strong></p>
+<p>3900 cents, representing only the second line. Initialization is misplaced. A multi-line input exposes a defect hidden by single-line examples.</p>
+<p><strong>Q11-05 · After add_tag returns a list, is original automatically unchanged?</strong></p>
+<p>No. append modifies the same list passed to the function. Specify ownership of mutable objects; if the contract forbids mutation, construct and return a new list.</p>
+<p><strong>Q11-06 · Blind judgment: AI reports all shipping tests passed. Both tests are standard-region orders above the threshold. Approve release?</strong></p>
+<p>Not on this evidence. Require below-threshold, exact-threshold, remote-region, invalid-type, empty-order, pre/post-discount and multi-store cases with independent expectations. Verify region origin and amount units, trace callers and other shipping entrances, and match code, configuration, tests and deployed versions.</p>
+<h2 id="answer-C12">C12</h2>
+<p><strong>Q12-03 · Does a Java project with three packages run three production services?</strong></p>
+<p>No such conclusion follows. Packages organize source and access; services are runtime and deployment boundaries. Inspect build artifacts, deployment configuration, processes and actual communications.</p>
+<p><strong>Q12-04 · If a system creates two in-memory objects for the same order ID, does that prove two transactions occurred?</strong></p>
+<p>No. Object instances and business entity identities differ. Check authoritative records, order identifier constraints, events and payment facts.</p>
+<p><strong>Q12-01 · Both carrier adapters return long. Does that establish safe interchangeability?</strong></p>
+<p>No. Verify units, currency, precision, validity period, error and timeout semantics, and other effects. A signature gives structural constraints; business semantics require specifications and evidence.</p>
+<p><strong>Q12-02 · Why could returning zero from a catch branch after a failed quote create business risk?</strong></p>
+<p>Zero may mean legitimate free shipping. The caller cannot distinguish a confirmed zero quote from an unknown price. Use an explicit failure or approved fallback under the business contract, retaining diagnostic evidence.</p>
+<p><strong>Q12-05 · Blind judgment: AI splits delivery code into an interface, two implementations and three packages, claiming a new carrier needs only one added file. What evidence do you require?</strong></p>
+<p>Inspect actual callers and instance selection, provider semantics, authorization, failures, shared data access and tests. Add a third teaching carrier with only the adapter and necessary registration, and record whether other business code changes. If the contract must change, explain why and at what cost. File count is not evidence of decoupling.</p>
+<h2 id="answer-C13">C13</h2>
+<p><strong>Q13-03 · If two stores both use SKU-01, what is the danger of using SKU alone as the dictionary key?</strong></p>
+<p>One product may overwrite the other. Select a composite identifier such as (store ID, SKU) under the actual identity rules and verify uniqueness constraints, rather than merely accelerating lookup.</p>
+<p><strong>Q13-02 · Is hash-table lookup always O(1)?</strong></p>
+<p>No. Average or expected cost depends on distribution and capacity assumptions; worst cases may be slower.</p>
+<p><strong>Q13-04 · Can a strict tree directly represent a product with two parent categories?</strong></p>
+<p>Generally no. Each nonroot tree node has one parent. Consider an association table or directed graph and define whether cycles are allowed and how categories appear.</p>
+<p><strong>Q13-01 · If an O(n²) workload grows tenfold, how does its dominant term change under the same idealized model?</strong></p>
+<p>It grows 100-fold. Constants, lower-order terms, hardware and resource constraints change measured time; the model alone does not predict production latency.</p>
+<p><strong>Q13-05 · AI changes an algorithm from O(n²) to O(n log n). Does that establish lower production p95 latency?</strong></p>
+<p>No. Establish that the algorithm was a real hotspot, output semantics are equivalent and input distributions representative; measure end-to-end latency including network, database, memory and queuing effects.</p>
+<p><strong>Q13-06 · Blind judgment: A seller dashboard loads all historical orders, individually fetches each order's products and then filters to the past week. Low-traffic tests pass. How do you judge release risk?</strong></p>
+<p>Identify overfetching, potential N+1 calls and memory pressure as history grows. Check authorization and data boundaries. Compare database-side filtering, pagination, batched queries and appropriate indexes; measure large sellers and cold caches. Verify ordering, history, pagination consistency and output semantics. Low-traffic correctness is insufficient evidence of acceptable scale.</p>
+<h2 id="answer-C14">C14</h2>
+<p><strong>Q14-01 · A call graph shows cancel calling checkPolicy. Does that prove every cancellation receives the correct check?</strong></p>
+<p>No. Check control-flow bypasses, exception handling and other entry points, as well as the input data and checkPolicy implementation. A call relation is one piece of evidence.</p>
+<p><strong>Q14-03 · If canCancel returns true, may we tell the buyer that cancellation and refund have completed?</strong></p>
+<p>No. The function computes eligibility only. Confirm the committed cancellation, payment-provider result and applicable follow-up effects.</p>
+<p><strong>Q14-04 · Source YAML says cancel_window_seconds=172800. Is production cancellation necessarily limited to 48 hours?</strong></p>
+<p>No. Verify the build, configuration loading, override precedence and effective runtime value, then exercise boundary behavior. The file is a clue.</p>
+<p><strong>Q14-05 · After hiding the button, how would you establish that hostile or old clients also cannot cancel shipped orders?</strong></p>
+<p>In an isolated test environment, call backend entrances directly for shipped, wrong-owner, expired and other relevant cases with independent expectations. Verify responses and unchanged authoritative state, including other jobs or management entrances. UI tests cannot establish server-side authorization.</p>
+<p><strong>Q14-02 · Does a database error at the top of a stack trace prove the root cause is in the database?</strong></p>
+<p>No. Caller inputs, connection settings, networking and earlier writes can all contribute.</p>
+<p><strong>Q14-06 · Blind judgment: AI presents a successful UI screenshot, three passing unit tests and a deployment report. How do you decide whether a refund-eligibility repair can ship?</strong></p>
+<p>Establish the policy and authoritative facts; trace all entrances, trusted identity, state checks and effective configuration. Require applicable boundary, authorization, repeat, exception and concurrency cases and evidence of side effects. Match the deployment artifact and verify rollback and monitoring. Financial operations still need specialist engineering review. Screenshots, test counts and reports alone do not establish sufficient evidence.</p>
+<h2 id="answer-C15">C15</h2>
+<p><strong>Q15-01 · Should repricing a product change an old order's total?</strong></p>
+<p>Normally no. The order preserves the agreed price and specification; current prices are for future offers. A legitimate adjustment should have its own reason, timestamp and accountable owner.</p>
+<p><strong>Q15-02 · What is the relationship between an order and its lines?</strong></p>
+<p>One-to-many from order to lines, many-to-one in reverse. Also determine the minimum number, deletion behavior and whether each line belongs to exactly one order.</p>
+<p><strong>Q15-03 · An SKU is unique in today's data. Can it be a permanent global identity?</strong></p>
+<p>That observation is insufficient. Establish namespace, change, reuse and provider collision rules, and verify them using constraints and mappings.</p>
+<p><strong>Q15-04 · Payment occurred at month-end; the callback arrived the next month. Can created_at alone determine monthly revenue?</strong></p>
+<p>Not without the relevant accounting and metric policies. Distinguish event, recording and settlement times, and retain facts that can be reconciled.</p>
+<p><strong>Q15-05 · Search displays $50 after the catalog changes to $70. Should you edit the search index as the new price authority?</strong></p>
+<p>No. Establish the catalog and valid-offer rules, investigate lag, lost events and invalidation, and use the relevant authoritative offer at checkout. The acceptable staleness of search needs a product contract.</p>
+<p><strong>Q15-06 · Blind assessment: AI proposes deleting all catalog and order associations for a departing merchant to save storage. How should you decide?</strong></p>
+<p>Identify historical transaction, payment and support obligations. Distinguish delisting, anonymization, deletion, retention and access restriction. Inspect foreign-key actions, snapshots, permissions and applicable law. Require a minimum-retention design, migration verification, affected-row estimates and recovery plan. Storage savings alone are inadequate evidence.</p>
+<h2 id="answer-C16">C16</h2>
+<p><strong>Q16-01 · Does an order_id foreign key ensure merchants can read only their own orders?</strong></p>
+<p>No. It constrains references in stored data. Access requires authorization using trusted identity and resource ownership. Even a composite ownership reference does not replace authorization.</p>
+<p><strong>Q16-02 · Does CHECK(qty &gt; 0) necessarily reject NULL?</strong></p>
+<p>Many SQL databases allow the unknown result rather than rejecting it as false. Add NOT NULL for mandatory quantities, and verify typing, version and effective constraints.</p>
+<p><strong>Q16-03 · Do independent foreign keys on merchant_id and order_id prove that the merchant owns that order?</strong></p>
+<p>No. Use a composite reference or equivalent integrity mechanism to validate the combination, and separately authorize the actor.</p>
+<p><strong>Q16-04 · Is storing both current product name and purchased product name necessarily redundant data that should be removed?</strong></p>
+<p>No. They represent different authoritative facts at different times. Remove unnecessary duplication and incorrect dependencies, not meaningful historical snapshots.</p>
+<p><strong>Q16-05 · Can ordinary PostgreSQL foreign keys still prevent orphaned order lines after orders and lines move to two independent database servers?</strong></p>
+<p>Normally no standard cross-server foreign key provides that guarantee. Redefine consistency and deletion contracts, decide whether delay is acceptable, and design cleanup, compensation and reconciliation or retain a strongly constrained boundary. Business invariants determine the choice.</p>
+<p><strong>Q16-06 · Blind assessment: AI adds a globally unique refund-record ID and claims duplicate refunds are solved. Would you approve?</strong></p>
+<p>More evidence is necessary. Unique record IDs do not ensure one execution per business request. Inspect business idempotency keys, permitted partial refunds, amount limits, concurrency and external payment results. Database uniqueness is one element of evidence, not proof of financial safety.</p>
+<h2 id="answer-C17">C17</h2>
+<p><strong>Q17-03 · Seller B is absent from the query output. Does that prove B has zero orders?</strong></p>
+<p>No. The query only counts paid orders; B has a pending order. To include sellers with no sales, begin with the seller set and define joins and filters accordingly.</p>
+<p><strong>Q17-01 · O1 has two lines and three payment events. What is the sum of its copied 10000-cent total after joining both?</strong></p>
+<p>60000 cents. Six combinations each carry 10000. If the objective is order sales, preserve order grain.</p>
+<p><strong>Q17-04 · Two different orders both total 10000 cents. Does SUM(DISTINCT total_cents) fix duplicate joins?</strong></p>
+<p>No. It counts distinct amounts, returning 10000 and omitting the second order. Deduplication must match business identity and grain.</p>
+<p><strong>Q17-02 · Can <code>status = NULL</code> find missing statuses?</strong></p>
+<p>No. Use <code>status IS NULL</code>. To include both non-paid known statuses and unknown statuses, specify the intended condition explicitly.</p>
+<p><strong>Q17-05 · Why can COUNT(*) after a LEFT JOIN report one order for a seller with zero orders?</strong></p>
+<p>The join preserves one unmatched seller row with NULL order ID. COUNT(*) counts it; COUNT(o.id) ignores NULL and returns zero in this model.</p>
+<p><strong>Q17-06 · Blind assessment: AI reports GMV growth of 35%. Performance and automated tests pass, but provider collections show no comparable increase. What do you do first?</strong></p>
+<p>Do not increase spending on this number alone. Establish metric definition, version, window and currency; inspect joined grain, deduplication, refunds and payment statuses. Hand-check a small set of orders and reconcile to authoritative records. Performance tests do not establish statistical semantics. If business timing explains the gap, provide traceable evidence.</p>
+<h2 id="answer-C18">C18</h2>
+<p><strong>Q18-03 · A query becomes ten times faster after warming the cache. Does that prove the new index works?</strong></p>
+<p>No. Cache state is a confounding variable. Compare the plan and performance on equivalent data, queries, concurrency and cache conditions, distinguishing cold starts from steady state.</p>
+<p><strong>Q18-01 · Will indexing every field and every combination always improve performance?</strong></p>
+<p>No. Indexes serve particular access patterns while consuming storage, memory and write capacity. Select them using actual workloads and examine redundant or unused indexes.</p>
+<p><strong>Q18-04 · EXPLAIN predicts ten rows but one million are observed. What should you investigate first?</strong></p>
+<p>Examine statistics, predicate selectivity, column correlation, parameters, data distributions and join grain. Do not automatically force a plan or add an index merely because estimates differ.</p>
+<p><strong>Q18-02 · Can MVCC support justify removing inventory concurrency tests?</strong></p>
+<p>No. MVCC governs version visibility and related behavior. The application must preserve invariants such as nonnegative stock and test actual concurrent state changes.</p>
+<p><strong>Q18-05 · Under the simplified model, reads save 2,000 CPU-seconds and writes cost 100 more. What is the daily net saving?</strong></p>
+<p>1,900 CPU-seconds, approximately 0.53 CPU-hours. This is not a corresponding reduction in cloud charges or user latency; measure real workload and capacity.</p>
+<p><strong>Q18-06 · Blind case: AI reports a 90% cost decrease after adding an index, all tests pass, and asks to deploy immediately. What evidence is missing?</strong></p>
+<p>Request the original query and authorization predicates, representative data, before-and-after plans and measured latency, write and storage effects, long transactions and lock waits, build procedure, monitoring and stop conditions, recovery path and reconciled results. Distinguish estimated cost from measured latency. High-risk production DDL needs authorized professional review.</p>
+<h2 id="answer-C19">C19</h2>
+<p><strong>Q19-03 · Finance and marketing report different refund rates. Must one be wrong?</strong></p>
+<p>Not necessarily. Compare definitions, windows, grain, numerator and denominator, freshness cutoff and event classification. Reconcile independently once the definitions match.</p>
+<p><strong>Q19-01 · After rolling back the application, will deleted historical records automatically return?</strong></p>
+<p>No. Code versions and persistent data have different lifecycles. Destructive migrations require separate recovery or forward-repair plans; a Git rollback is not a data rollback.</p>
+<p><strong>Q19-02 · Does hourly backup scheduling guarantee an RPO below one hour?</strong></p>
+<p>No. A backup can fail, be corrupt, lack required logs or become inaccessible. Establish recoverable points through successful restores and business verification.</p>
+<p><strong>Q19-04 · Should the testing copy immediately become the production database?</strong></p>
+<p>Protect existing data, identify the recovery point, verify the copy, permissions, dependencies, external effects and sensitive-data handling, then select a safe recovery path. In parallel, assess customer impact and define service verification. A copy's existence does not establish recovery.</p>
+<p><strong>Q19-05 · Can reducing the interval from sixty to five minutes guarantee annual savings of 367 dollars?</strong></p>
+<p>No. This is an illustrative expected value assuming uniform loss windows, fixed volume and failure frequency. Actual benefit depends on recoverability, event distribution, business risk and incremental cost.</p>
+<p><strong>Q19-06 · Blind case: AI says migration succeeded, backup was uploaded and row counts match. May the old database be deleted?</strong></p>
+<p>These facts alone do not authorize deletion. Request the migration contract, critical-record and grouped-amount reconciliation, exception handling, compatibility and read/write cutover evidence, independent restore rehearsal, dependency inventory, retention window, permissions and approval. Distinguish code rollback from data recovery and specify how external transactions will be handled. Dispose of old data only after exit conditions and authorization for the high-risk action are satisfied.</p>
+<h2 id="answer-C20">C20</h2>
+<p><strong>Q20-03 · Does using five independent databases prove that a platform is more advanced?</strong></p>
+<p>No. Establish the workload problem solved by each and include replication, synchronization, operations, security, recovery and expertise costs.</p>
+<p><strong>Q20-01 · Does a 60-second TTL guarantee that displayed prices are at most 60 seconds old?</strong></p>
+<p>No. Delayed requests may repopulate an old value and the source may already lag. Consider versions, invalidation failure and read sources; validate critical transactions against authority.</p>
+<p><strong>Q20-04 · Does an ANN Recall@10 of 80% imply that 80% of customers find a satisfactory product?</strong></p>
+<p>No. It only measures coverage of 80% of the specified exact top ten. Satisfaction also depends on embeddings, business filters, ranking, demand and user experience.</p>
+<p><strong>Q20-02 · Does a missing search result prove that the product was deleted from its database?</strong></p>
+<p>No. It may reflect index lag, filtering, tokenization, permissions or errors. Check authoritative records and synchronization progress within authorized access.</p>
+<p><strong>Q20-05 · Cache access is two milliseconds, a miss adds forty, and hit rate is 80%. What is mean access latency in the example?</strong></p>
+<p>Ten milliseconds: 2 + 0.2 × 40, since each request checks the cache first. Population, writes, failure and queuing are omitted.</p>
+<p><strong>Q20-06 · Blind case: AI recommends Redis, MongoDB, Elasticsearch, a vector database and a warehouse for a marketplace at launch, claiming every system passed tests. How do you decide?</strong></p>
+<p>Establish actual workloads, business objectives, authoritative facts and freshness tolerances. Compare the existing relational database with new systems using cost, performance evidence, access and data governance, synchronization failure and recovery. Introduce systems by demonstrated need, with exit conditions and rebuild evidence. Passing tests supports limited implementation claims; it does not establish investment value.</p>
+<h2 id="answer-C21">C21</h2>
+<p><strong>Q21-01 · Must an order become canceled after a refund application?</strong></p>
+<p>No. Application, financial and fulfillment states are different dimensions. Record each fact separately and enforce cross-domain constraints.</p>
+<p><strong>Q21-02 · Should a late payment after cancellation be discarded?</strong></p>
+<p>No. Cancellation ends a local fulfillment path. Verify and record the financial fact, then follow an authorized refund or other lawful resolution policy.</p>
+<p><strong>Q21-03 · Does using three fields for fulfillment, payment and refunds eliminate illegal combinations?</strong></p>
+<p>No. The representation is easier to maintain, but cross-domain constraints, ownership, transaction boundaries and recovery remain necessary, including concurrent updates.</p>
+<p><strong>Q21-04 · Does a complete state diagram delivered by AI prove that no code bypasses its rules?</strong></p>
+<p>No. Inspect write sites, code and database privileges; test forbidden transitions and observe actual runtime evidence.</p>
+<p><strong>Q21-05 · At ten hours per old change, versus 24 hours initially plus five per new change, what is the first number of changes with net savings?</strong></p>
+<p>Five: 50 hours versus 49. Migration and risk costs can shift the threshold.</p>
+<p><strong>Q21-06 · Integrated judgment: what evidence is missing?</strong></p>
+<p>Define the three dimensions, historical facts and refund granularity. Specify normal, illegal, late, duplicate, conflicting and privileged transitions. Inventory write sites and trusted identity checks. Test payment-versus-timeout races, duplicate stock release and unknown outcomes. Verify deployed versions, pending jobs and external reconciliation. Happy-path tests alone cannot justify releasing high-risk transactions.</p>
+<h2 id="answer-C22">C22</h2>
+<p><strong>Q22-01 · Captured 4000, confirmed refunds 1000, unresolved reservations 2000. Can another 1500-cent refund be approved?</strong></p>
+<p>No. Available capacity is 1000 unless reliable evidence releases a reservation or policy is legitimately changed.</p>
+<p><strong>Q22-02 · A 100-cent discount is split into three 33-cent allocations. Which invariant is violated?</strong></p>
+<p>The allocations total 99 rather than 100. Allocate the remainder deterministically and retain the actual allocations.</p>
+<p><strong>Q22-03 · Refund eligibility lasts 30 days, but the starting event is undefined. Will more tests eliminate the ambiguity?</strong></p>
+<p>No. Specify the initiating event, time zone, boundary and evidence source before testing the rule.</p>
+<p><strong>Q22-04 · Each individual refund is positive and no larger than captured money. Does this guarantee that total refunds stay below the cap?</strong></p>
+<p>No. Protect the aggregate capacity across records with appropriate transaction boundaries and concurrency control.</p>
+<p><strong>Q22-05 · A control saves an assumed $400/month in direct loss, costs $100/month to maintain and $2,000 initially. Simple payback?</strong></p>
+<p>2000÷(400−100)≈6.67 months, conditional on the assumptions, ignoring other risks, obligations and the time value of money.</p>
+<p><strong>Q22-06 · Integrated judgment: how do we turn the description into testable invariants?</strong></p>
+<p>Define currency, original snapshots, confirmed capture, confirmed refunds, unresolved capacity and their relationship. Identify writers, authorization, policy version, time and rounding. Do not release unknown outcomes blindly. Test partial, duplicate, concurrent, failed and late requests, repricing and privileged operations. Reconcile against independent provider records. Specify allowed temporary divergence separately from local safety constraints.</p>
+<h2 id="answer-C23">C23</h2>
+<p><strong>Q23-01 · Quick check: Both UPDATE statements execute successfully, but the second affects zero rows. Does a successful COMMIT prove that the transfer is correct?</strong></p>
+<p>No. A database need not treat a zero-row update as an error. The application must check affected rows, account existence, and relevant business invariants, rolling back when conditions fail.</p>
+<p><strong>Q23-02 · Quick check: Two updates within one database transaction are atomic. Does that alone prevent two concurrent refunds from exceeding the refundable balance?</strong></p>
+<p>No. Each request may be individually valid while the combined amount exceeds the limit. Enforce the limit under appropriate concurrency controls and test conflicts and failures.</p>
+<p><strong>Q23-03 · Quick check: A provider call times out. Should the application immediately retry with a brand-new refund request ID?</strong></p>
+<p>Usually avoid a blind retry with a new identity while the outcome is unknown. Preserve the original business request identity, use supported idempotency, queries, or callbacks, and reconcile or escalate where necessary. The provider's contract determines feasible recovery paths.</p>
+<p><strong>Q23-04 · Integrated exercise: reference reasoning</strong></p>
+<p>The claim exceeds the guarantees of a local transaction. Determine which resources participate, provider semantics, unknown outcomes, concurrent limits, duplicate and out-of-order callbacks, reconciliation, and recovery. Assess the performance costs of a long transaction and request fault-injection results. Escalate unverifiable critical financial risks to qualified reviewers. The chapter does not prescribe a single production architecture.</p>
+<h2 id="answer-C24">C24</h2>
+<p><strong>Q24-01 · Does a nonnegative stock field prove there is no overselling?</strong></p>
+<p>No. Both requests can read 1, both write 0 and create two orders. Check order counts, inventory invariants and concurrency boundaries.</p>
+<p><strong>Q24-02 · A conditional update affected zero rows. Can the normal successful order path continue?</strong></p>
+<p>No. Interpret the conflict, missing record or insufficient capacity under the actual database and business semantics. Do not create an unreserved order.</p>
+<p><strong>Q24-03 · If two transactions write different records, can they violate a shared business rule?</strong></p>
+<p>Yes. Both on-call staff may go off duty. Protect the cross-row constraint rather than relying on same-row conflicts alone.</p>
+<p><strong>Q24-04 · After a database detects a deadlock and rolls back one transaction, can the business operation resume from its last failed SQL statement?</strong></p>
+<p>Do not assume so. Check engine semantics and reconstruct the correct transaction and business decision, while accounting for external effects and unknown commit outcomes.</p>
+<p><strong>Q24-05 · Historical decision: with frequent merges and long tests, should a team always test serially or merge all independently green changes without conditions?</strong></p>
+<p>Both involve trade-offs. Consider testing expected combined results in parallel and accepting them in controlled order. Earlier changes or failures may require recomputing dependent tests. Measure actual costs, waiting and coverage.</p>
+<p><strong>Q24-06 · Integrated judgment: is this ready for immediate release?</strong></p>
+<p>The report is insufficient. Identify authoritative inventory and every writer, inspect lock scope and database isolation, force interleavings in stock and refund cases, and verify orders against reserved capacity. Check zero-row updates, deadlocks, retries, timeouts and crash recovery. Measure hot-key throughput, waiting and conflicts. Use the deployed engine and representative settings with independent data checks.</p>
+<h2 id="answer-C25">C25</h2>
+<p><strong>Q25-01 · Is it safe to declare “not charged” after a timeout? Does CAP guarantee that judgment?</strong></p>
+<p>No to both. A timeout describes the observer's waiting outcome, not whether remote work occurred. CAP concerns a particular consistency/availability conflict, not payment confirmation.</p>
+<p><strong>Q25-02 · If two replicas acknowledge the same deletion, does this establish that deleted historical data is recoverable?</strong></p>
+<p>No. Replication can propagate a valid but mistaken deletion. Independent recovery points, retention rules and restoration tests are needed.</p>
+<p><strong>Q25-03 · If sellers immediately see their own price changes, does this prove every buyer sees the new price?</strong></p>
+<p>No. Session guarantees can be limited to the seller. Other replicas or indexes may lag. Checkout needs an explicit authoritative quotation and validity policy.</p>
+<p><strong>Q25-04 · Does an HTTP 200 containing an old balance during a partition prove both linearizability and CAP availability?</strong></p>
+<p>No. HTTP status does not define data history. The balance may violate real-time ordering. Specify display semantics and protect authoritative financial actions.</p>
+<p><strong>Q25-05 · If arrival and completion rates both equal 100 per second, when does an existing backlog of 12,000 clear?</strong></p>
+<p>Never in this ideal constant-rate model. Net drain is zero; reduce arrivals or increase effective completion capacity.</p>
+<p><strong>Q25-06 · Blind exercise: another replica is added, but checkout failures increase during maintenance. What evidence comes first?</strong></p>
+<p>Failure domains, routing and pool behavior, primary and shard load, timeout and backlog data, consistency contracts, incremental maintenance and recovery records. Do not assume CPU saturation or prescribe another replica.</p>
+<h2 id="answer-C26">C26</h2>
+<p><strong>Q26-01 · Can order ID plus amount uniquely identify two legitimate partial refunds with the same amount?</strong></p>
+<p>No. They may represent different authorized intentions. Assign each business operation its own stable identity and reuse it for retries.</p>
+<p><strong>Q26-02 · A key returns 500 and the retry deadline passes. Can you create a new key to continue the refund?</strong></p>
+<p>Not on that evidence. Query and reconcile the original operation and account. A new operation requires authoritative evidence and appropriate authorization to avoid additional financial effects.</p>
+<p><strong>Q26-03 · The relay publishes successfully but crashes before marking sent. Does republishing after restart prove the pattern failed?</strong></p>
+<p>No. Redelivery is an expected history. Consumers must avoid duplicate local transactional effects and use separate stable identity and reconciliation for external effects.</p>
+<p><strong>Q26-04 · A refund remains unknown, but the platform makes reserved capacity available automatically. What assumption fails?</strong></p>
+<p>It assumes an unknown outcome means no external effect. If the provider later succeeds, new refunds could cause total commitments to exceed captured funds.</p>
+<p><strong>Q26-05 · Two different event IDs refer to the same successful refund object. How should the platform handle them?</strong></p>
+<p>Record events and verify account and object. Prevent repeated business posting using operation identity, provider object and legal state transitions, not event ID alone.</p>
+<p><strong>Q26-06 · Blind exercise: support says a refund failed, the provider shows success, and the broker still has unacknowledged events. Do you approve another refund?</strong></p>
+<p>Stop new financial actions and preserve the reservation and evidence. Reconcile business identity, provider account, object, amount and currency; handle late callbacks and repeats; legally confirm the original refund and verify capacity and settlement records. A new business refund needs authoritative evidence and authorization.</p>
+<h2 id="answer-C27">C27</h2>
+<p><strong>Q27-01 · Can a logical module diagram prove independent deployment?</strong></p>
+<p>No. Examine actual artifacts, version compatibility, data dependencies, runtime and failure evidence. Logical and process boundaries can differ.</p>
+<p><strong>Q27-02 · Two containers write the same refund status field. Does a deployment diagram prove a monetary boundary?</strong></p>
+<p>No. Inspect write authorization, atomic constraints and races; independent deployment may amplify cross-process contention.</p>
+<p><strong>Q27-03 · Mean latency falls from 200 ms to 150 ms. Does this establish P95 ≤ 500 ms?</strong></p>
+<p>No. A mean does not establish a specified quantile. Obtain the latency distribution, error denominator and test conditions.</p>
+<p><strong>Q27-04 · Is a month-long refactor automatically justified by $30/day savings in provider calls?</strong></p>
+<p>No. Compare one-time and ongoing costs, risk and lifetime. Consider conversion and outage losses without reporting unmeasured gains as facts.</p>
+<p><strong>Q27-05 · An ADR was approved three years ago. A key capacity assumption has changed. Delete the old record?</strong></p>
+<p>Keep it and its contemporaneous evidence. Write a new ADR recording changed assumptions, review results and the effective scope of each decision.</p>
+<p><strong>Q27-06 · Integrative problem: after adding overseas markets, the team proposes splitting every module into a service. What evidence should you request?</strong></p>
+<p>Identify business differences and bottlenecks; map logical, data, runtime, deployment and trust boundaries; compare modular-monolith retention, selective extraction and wholesale separation, including migration and operations; verify monetary invariants, compatibility, failure recovery and rollback; record review triggers. Label unmeasured throughput and gains as assumptions.</p>
+<h2 id="answer-C28">C28</h2>
+<p><strong>Q28-01 · Quick check: A 2,000-line refund class is split into ten classes, all of which still directly modify the same shared data. Has decoupling been completed?</strong></p>
+<p>Class count cannot establish that. Examine write ownership, internal data and ordering dependencies, and the reach of changes. Splitting classes may improve local readability without changing architectural coupling.</p>
+<p><strong>Q28-02 · Quick check: If orders and payments become separate microservices using HTTP, is coupling necessarily reduced?</strong></p>
+<p>No. Code and deployment may become more independent, but synchronous waiting, shared data assumptions, and coordinated releases can preserve timing, semantic, and version coupling. Network risk may also increase.</p>
+<p><strong>Q28-03 · Quick check: At ten rule changes per year, what are annual net savings and simple payback?</strong></p>
+<p>Net savings are 10×900−3,000=$6,000. Simple payback is 40,000÷6,000≈6.67 years. Cash constraints, discounting, risk, and uncertain change frequency still matter.</p>
+<p><strong>Q28-04 · Reveal the outcome and reference reasoning</strong></p>
+<p>Request performance under representative loads, cross-database query and transaction compatibility, migration reconciliation, monitoring, rollback rehearsals, maintenance notification, and responsibility assignments. The working group recorded completion on July 2, 2022 and described stability and increased headroom afterward. The August 4 retrospective documented detection tooling and production query sampling. This chapter has no independent measurements establishing that the predicted capacity doubling was achieved.</p>
+<p><strong>View the historical timeline after the exercise</strong></p>
+<p>Figure F28-03 · Original teaching reconstruction based on the company's working-group record and announcement. The dashed divider marks the decision exercise's information cutoff; objectives, plans, completion, and retrospective evidence are shown separately. See <a href="https://about.gitlab.com/blog/splitting-database-into-main-and-ci/">SRC-017</a> and <a href="https://about.gitlab.com/blog/path-to-decomposing-gitlab-database-part1/">SRC-018</a> for original engineering illustrations and details. Separate image permission has not been verified, so this edition does not reproduce those images.</p>
+<p><strong>Q28-05 · Integrated exercise: A startup has 100 daily active users. Its AI proposes three months of microservice migration for high cohesion and low coupling. How do you decide?</strong></p>
+<p>Identify actual constraints: change frequency, failure propagation, delivery bottlenecks, and financial risk. Compare the costs of improving module boundaries within the current deployment, deploying selected parts independently, and migrating everything. Require baseline measures and acceptance criteria; consider small reversible experiments first. Control unacceptable security or financial risks, then compare compliant alternatives. User count alone cannot determine architecture.</p>
+<h2 id="answer-C29">C29</h2>
+<p><strong>Q29-01 · Does DDD require an independent database per bounded context?</strong></p>
+<p>No. Model, ownership, transaction and physical deployment boundaries can have different granularity. Clear semantics and controlled writes are essential.</p>
+<p><strong>Q29-02 · One product identity means different things in catalog, inventory and orders. Is that a modeling defect?</strong></p>
+<p>Not necessarily. Define identity mappings, attribute semantics and authority. In particular, current catalog edits must not overwrite purchase-time snapshots.</p>
+<p><strong>Q29-03 · Two 4,000-cent refund requests each read 5,000 cents of capacity and pass application checks. How do you prevent over-refunding?</strong></p>
+<p>In the authoritative money domain use an atomic conditional update, appropriate lock or equivalent transaction mechanism to protect confirmed and reserved amounts, with operation deduplication. Two independent in-memory checks are insufficient.</p>
+<p><strong>Q29-04 · After separating databases, may a reporting service directly modify the ledger to eliminate a discrepancy?</strong></p>
+<p>No. Physical isolation does not confer write authority. Reporting submits discrepancy evidence; money handles corrections under auditable rules.</p>
+<p><strong>Q29-05 · During a migration, old and new refund calculations run side by side. May each send real provider refunds for comparison?</strong></p>
+<p>No. Shadow calculation has no external effects. Keep one execution authority and compare read-only results, logs and reconciliation evidence.</p>
+<p><strong>Q29-06 · Integrative problem: a platform plans separate returns and money deployments, with a new API returning only a success boolean. Identify critical gaps.</strong></p>
+<p>Define approval, acceptance, pending, success and closure separately; specify units, operation identity, amount authority and atomic protection; document cross-domain messages, unknown outcomes, reconciliation and compensation; preserve historical evidence and rollback. Deployment boundaries cannot replace these contracts.</p>
+<h2 id="answer-C30">C30</h2>
+<p><strong>Q30-01 · Are microservices always better for a small team than a modular monolith?</strong></p>
+<p>No. Establish the actual value of independent scaling, releases and failure boundaries, then compare additional operational, contractual and consistency costs.</p>
+<p><strong>Q30-02 · Does event-driven architecture remove dependencies?</strong></p>
+<p>No. Producers and consumers still share event semantics, identity, version and processing responsibilities. Waiting can be reduced; semantic dependence remains.</p>
+<p><strong>Q30-03 · With additional monthly operating cost of $650, does the example retain a $400 net saving?</strong></p>
+<p>No. Gross savings are $400, net $400−$650=−$250 monthly. Independent release could provide other benefits, but those must be measured separately.</p>
+<p><strong>Q30-04 · A product snapshot at version 8 arrives after version 9. What if it is an inventory decrement instead?</strong></p>
+<p>A snapshot normally must not overwrite newer state. A delta requires unique-event processing, sequence-gap and replay rules; it must not be discarded merely for having a lower version if unprocessed.</p>
+<p><strong>Q30-05 · Does GitLab's public database decomposition record prove that its entire application became microservices?</strong></p>
+<p>No. Database and application deployment boundaries are different dimensions; independent evidence of application architecture and actual deployment is required.</p>
+<p><strong>Q30-06 · A small team releases 30 times monthly; search indexing is the only hotspot, while payment and stock must cooperate under strict transaction rules. All modules are proposed for extraction. Design a comparison.</strong></p>
+<p>Measure search resources, indexing backlog, database hotspots and order success. Compare a separate search service/asynchronous projection, modularization of the current system and comprehensive extraction. Verify payment and stock constraints, version compatibility, fallback and maintenance costs. Expand extraction only when independent benefits cover costs and safety constraints hold.</p>
+<h2 id="answer-C31">C31</h2>
+<p><strong>Q31-01 · Does creating an interface for every class always reduce cost?</strong></p>
+<p>No. Interfaces serve specific variation, testing or boundary needs. Indirection without benefit adds reading, navigation and verification costs.</p>
+<p><strong>Q31-02 · Replacing the payment implementation also requires modifying business amount rules. What might this indicate?</strong></p>
+<p>Provider details may be entangled with business rules, or the provider may genuinely impose new business restrictions. Establish the constraint and commercial decision before revising the contract; the principle alone does not make every modification bad design.</p>
+<p><strong>Q31-03 · A provider returns accepted and its adapter maps this to CAPTURED. All tests pass. What might be wrong?</strong></p>
+<p>Tests may check only the return type and miss behavior. Acceptance does not establish capture; map the true provider semantics to PENDING or the appropriate state, and verify subsequent lookup, callbacks and reconciliation.</p>
+<p><strong>Q31-04 · All business use cases pass with an in-memory payment double. Does this justify launching a real provider?</strong></p>
+<p>No. The double verifies core decisions and interactions. Real-provider sandbox or controlled tests, error mapping, callback signatures, idempotency and reconciliation evidence are also required.</p>
+<p><strong>Q31-05 · An AI-generated payment factory tries another provider on timeout to increase availability. Why reject this default?</strong></p>
+<p>A timeout may occur after capture; changing provider creates another external operation. Investigate and reconcile using the original operation identity before following an explicit resolution policy. Do not automatically create a second charge.</p>
+<p><strong>Q31-06 · Commission formulas are inside each provider wrapper; adding a channel changes three business checks. Propose a minimal adjustment and acceptance criteria.</strong></p>
+<p>Extract commission into versioned business strategies used by a shared use case. Let provider adapters translate protocol and states, exposing capability differences. Verify equal fees for equal baskets under the same policy, explainable historical versions, no repeat charge on unknown outcomes, replacement conformance to the behavioral contract, and real-provider integration.</p>
+<h2 id="answer-C32">C32</h2>
+<p><strong>Q32-01 · Can a refactoring change a refund fee without confirming the specification?</strong></p>
+<p>No. The fee is business behavior requiring explicit decision, versioning and dedicated tests. Intentional behavior changes should be distinguished from structural refactoring.</p>
+<p><strong>Q32-02 · Does rolling back code necessarily restore an old data structure?</strong></p>
+<p>No. Data may have been deleted, transformed or written in a state the old version cannot interpret. Design recovery separately for code, data and external effects.</p>
+<p><strong>Q32-03 · Why not send each real payment to both old and new services to verify the migration?</strong></p>
+<p>The comparison itself could create two real charges. Use side-effect-free shadow calculations, synthetic tests or controlled sandboxes. Production external operations require a single authority and stable idempotency identity.</p>
+<p><strong>Q32-04 · After backfill, row counts and total amounts match. Is it safe to drop the old table?</strong></p>
+<p>No. Verify amounts and currencies by key, states, relationships, incremental writes, retirement of old readers and writers, and recovery and audit retention requirements.</p>
+<p><strong>Q32-05 · Does the working group's end date establish that all database governance debt disappeared?</strong></p>
+<p>No. The record establishes completion of specified exit criteria; capacity, compatibility and development constraints still require governance. It does not imply zero system debt or long-term cost.</p>
+<p><strong>Q32-06 · A payment team proposes moving refunds to a new database and immediately dropping the old table because totals match. Specify minimum safety gates.</strong></p>
+<p>Define approved behavior and one write authority; record incremental changes, failure replay, per-key reconciliation and money invariants; verify mixed-version compatibility, idempotency and provider states; stage read and write cutover with stop criteria. Contract only after old readers and writers retire and recovery rehearsal and retention policy are satisfied. External refunds cannot be reversed by rolling back a database.</p>
+<h2 id="answer-C33">C33</h2>
+<p><strong>Q33-01 · Does a 50% reduction in fields establish improved listing experience?</strong></p>
+<p>No. Field count describes the solution. Measure valid publication success, duration, errors and seller feedback, accounting for omitted users and newly introduced risks.</p>
+<p><strong>Q33-02 · What is missing from “complete refunds as quickly as possible”?</strong></p>
+<p>Define timing boundaries, scenarios, measurable thresholds and failure handling. Separate internal submission, provider confirmation and money arriving in the buyer's account; do not promise an uncontrollable external outcome unconditionally.</p>
+<p><strong>Q33-03 · With an override of 0 and shop default of 500, can truthiness choose the default?</strong></p>
+<p>No. Zero is valid free shipping. Only absence triggers inheritance; an explicitly invalid override should be rejected rather than silently replaced.</p>
+<p><strong>Q33-04 · Can $200 per month in seller time savings be counted directly as platform cash payback?</strong></p>
+<p>No. Establish how the platform captures the value. The 9.6-month estimate assumes full conversion and stable conditions.</p>
+<p><strong>Q33-05 · Does this case prove integrated tools necessarily save money?</strong></p>
+<p>No. The source supports facts about discovery, existing capabilities and design validation. Quantitative benefits, causation and alternative comparisons remain unknown.</p>
+<p><strong>Q33-06 · AI changes a default refund period to 30 days and all tests pass, but no period was specified. Can the change be accepted?</strong></p>
+<p>Passing tests cannot establish the policy. Record the unresolved decision, restrict releases that create real commitments, check contractual and owner decisions, then update rules and independent acceptance. Isolated work unrelated to the rule can proceed.</p>
+<h2 id="answer-C34">C34</h2>
+<p><strong>Q34-01 · Who decides whether changing a shop default affects historical orders?</strong></p>
+<p>The accountable business authority, considering contracts, compliance and customer commitments. Engineering provides feasibility and cost evidence without substituting implementation convenience for policy decisions.</p>
+<p><strong>Q34-02 · Must a traceability matrix record every source line?</strong></p>
+<p>No. Choose granularity based on significant rules, risks, interfaces, data and verifiable changes. The objective is to locate implementation and evidence from requirements and affected commitments from changes.</p>
+<p><strong>Q34-03 · Reading the latest default costs the least to implement. Should it be preferred?</strong></p>
+<p>Given the confirmed requirement to preserve historical commitments, A violates R34-B and is inadmissible. Compare B and C on cost, dependencies and recovery risk within the valid design space.</p>
+<p><strong>Q34-04 · A hundred tests pass but only assert that new orders show 14 days. Does R34-B pass?</strong></p>
+<p>No. R34-B needs independently expected old-order 30 and new-order 14 results, plus historical-policy exception evidence. More tests of the same type do not close the gap.</p>
+<p><strong>Q34-05 · Old orders lack historical evidence. Can today's 14-day policy be backfilled everywhere and migration declared complete?</strong></p>
+<p>No. This fabricates unsupported commitments. Isolate records that cannot be reconstructed, mark pending verification and human handling, and resolve using reliable evidence or authorized policy.</p>
+<p><strong>Q34-06 · Two AI branches pass tests separately. One changes order snapshots and the other deletes historical policies. Can they be merged and released directly?</strong></p>
+<p>Separate branch tests are insufficient. Trace shared data and lifecycles through R34-B, then verify merged foreign keys, read/write compatibility, migration and historical-order tests. If deletion breaks commitments, forbid it or first establish a verified alternative.</p>
+<h2 id="answer-C35">C35</h2>
+<p><strong>Q35-01 · Does agile development permit deciding financial rules while exposing them to live transactions?</strong></p>
+<p>No. Rules, tests and necessary safety controls must be established before the relevant live transactions are enabled. Experience may be explored first in an isolated environment without real financial obligations.</p>
+<p><strong>Q35-02 · Twenty PRs arrive and five are reviewed each day. How much review backlog accumulates over five days?</strong></p>
+<p>Seventy-five if the initial backlog is zero, arrivals and completions are fixed, and there are no withdrawals or rework. Review completion does not establish release or actual user adoption.</p>
+<p><strong>Q35-03 · What can be estimated from fifteen average WIP items and five stable daily completions?</strong></p>
+<p>Mean cycle time of approximately three days, provided boundaries match, flows are stable over time and other necessary assumptions hold. This does not promise three days for each item and does not apply to an indefinitely growing queue.</p>
+<p><strong>Q35-04 · Must the whole iteration be discarded when a requirement changes during development?</strong></p>
+<p>No. Record the new rule, impact and accountability, then assess whether existing tasks remain valid. Stop affected work and revise acceptance if a core constraint changes; independent work can continue.</p>
+<p><strong>Q35-05 · Does repository-managed build configuration prove that delivery accelerated?</strong></p>
+<p>No. It supplies mechanisms for traceable configuration and collaboration. Speed gains require defined measurements, comparisons, confounder analysis and real usage data.</p>
+<p><strong>Q35-06 · Does an increase in unstarted demand after introducing WIP limits necessarily indicate lower efficiency?</strong></p>
+<p>No. It may move hidden engineering inventory into a prioritizable demand backlog. Compare completed capabilities, cycle time, rework, demand aging and business outcomes. If real demand consistently exceeds capacity, increase bottleneck capacity or reduce scope.</p>
+<h2 id="answer-C36">C36</h2>
+<p><strong>Q36-01 · Does absence of textual conflicts prove that merged behavior is correct?</strong></p>
+<p>No. Git combines changes using content and history. Two individually correct changes may violate a common business rule, requiring verification of the integrated result.</p>
+<p><strong>Q36-02 · Does a local commit prove the remote has received it?</strong></p>
+<p>No. Verify remote references and the expected commit or corresponding integration record. With squash merging, the original commit need not be an ancestor of the target.</p>
+<p><strong>Q36-03 · Why run combined tests when two changes edit different files?</strong></p>
+<p>They can interact through shared data, rules or interfaces. The discount module changes net merchandise value while the shipping module uses gross value; the integrated result can violate the agreed policy.</p>
+<p><strong>Q36-04 · A PR is approved and green, then two commits are added. May it be released directly?</strong></p>
+<p>Do not rely solely on old approval and tests. Inspect the final candidate, main-branch changes, protection rules and risks of the new diff, and repeat appropriate approval and integrated verification.</p>
+<p><strong>Q36-05 · Does reverting a released code commit automatically reverse a completed refund?</strong></p>
+<p>No. Git changes source code. Payment, database and message effects require separate reconciliation, recovery or compensation according to business rules.</p>
+<p><strong>Q36-06 · After squash merging, the original branch commit is not an ancestor of main. Does that establish lost code?</strong></p>
+<p>No. Squash merging can include equivalent effects in a new commit. Inspect platform integration records, final snapshot differences and actual behavior instead of relying solely on ancestry of the original commit.</p>
+<h2 id="answer-C37">C37</h2>
+<p><strong>Q37-01 · Does a canary guarantee a shared database is protected?</strong></p>
+<p>No. Traffic cohorts need not limit database writes, message consumption or effects on a shared cache. Verify those boundaries separately.</p>
+<p><strong>Q37-02 · Does disabling a feature always require code rollback?</strong></p>
+<p>It depends. The flag can stop exposure, but background processing, data compatibility problems or vulnerabilities may still require recovery or correction.</p>
+<p><strong>Q37-03 · The canary fails 5%, the control 0.5%, and the canary receives 10% of requests. Can an overall failure rate below 1% justify expanding on its own?</strong></p>
+<p>No. The 0.95% aggregate hides the candidate's clear anomaly. Compare versions and cohorts, assess samples and check business hard gates. Teaching numbers do not replace actual statistical assessment.</p>
+<p><strong>Q37-04 · All new instances have stopped, but the database contains states unknown to the old version. Is rollback complete?</strong></p>
+<p>No. Inspect persistent data, messages and external effects. Restore a compatible reader version or execute a validated forward fix if necessary.</p>
+<p><strong>Q37-05 · Staging tested H1, but production rebuilt H2. Can the team directly announce that the tested artifact is live?</strong></p>
+<p>No. Investigate the difference, establish H2's origin and relevant verification, or promote verified H1. Different digests do not automatically imply malicious activity or business failure.</p>
+<p><strong>Q37-06 · With an independent trigger probability of 1%, does no trigger in 50 opportunities establish that a defect is absent?</strong></p>
+<p>No. Even if the defect exists, the probability of no trigger in 50 opportunities is still about 60.5%. Verify independence, relevant inputs and detection capability in actual use.</p>
+<h2 id="answer-C38">C38</h2>
+<p><strong>Q38-01 · What does passing every test that encodes the wrong fifteen-day rule establish?</strong></p>
+<p>Only that the observed implementation agrees with those incorrect expectations. Consult the authoritative rule, correct the specification and expectations, and verify the implementation again.</p>
+<p><strong>Q38-03 · Can a test discover a formula error if its expected refund amount is obtained from the very function under test?</strong></p>
+<p>Usually no. The expectation shares the tested mechanism. Use independently approved examples, an independent calculation or conservation properties; validate the expectations themselves.</p>
+<p><strong>Q38-02 · Can a formal proof establish real-world claims beyond its model assumptions?</strong></p>
+<p>No. Check the abstractions, assumptions, implementation mapping and environment separately. The formal result applies within the scope actually established.</p>
+<p><strong>Q38-04 · If the system never performs refunds, does it satisfy both no excess refunds and eventual disposition of accepted refunds?</strong></p>
+<p>The former may hold; the latter fails if accepted requests exist and never reach a terminal disposition. Specify safety and liveness separately.</p>
+<p><strong>Q38-05 · Does an excess-refund counterexample in a local two-request model establish the defect in a particular production system?</strong></p>
+<p>No. The trace establishes a bad behavior allowed by the teaching model. Check real locking, transaction, request and external-effect semantics. If they correspond, reproduce the behavior in isolation.</p>
+<p><strong>Q38-06 · What can a test miss if it checks only the HTTP status of a rejected request?</strong></p>
+<p>A refund record, debit, message or other side effect may already exist. Inspect actual business state and external effects associated with the operation identity.</p>
+<h2 id="answer-C39">C39</h2>
+<p><strong>Q39-01 · Does a mock channel returning success establish that money will arrive through the real channel?</strong></p>
+<p>No. It establishes the application's response under the double's configured behavior. The actual contract and channel outcomes need separate evidence.</p>
+<p><strong>Q39-03 · A double accepts any amount unit and always returns success. What does its passing test support?</strong></p>
+<p>At most, the application's subsequent behavior under that configured success response. It does not establish correct actual request parameters or receipt of funds.</p>
+<p><strong>Q39-04 · In the teaching model, how many serial seconds per run are saved by replacing ten fifteen-second checks with ten half-second checks?</strong></p>
+<p>145 seconds, assuming evidence is retained, durations are fixed and initialization and parallelism are excluded. Time savings do not themselves establish that the change is appropriate.</p>
+<p><strong>Q39-02 · What evidence is needed in addition to passing refund-limit formula tests?</strong></p>
+<p>Depending on risk, add actual transaction, concurrency, authorization, channel contract, recovery and journey tests. Verify critical side effects and reconciliation; a single level cannot supply all these forms of evidence.</p>
+<p><strong>Q39-05 · A test confirms the expected exception but never queries the database. Why can financial risk remain?</strong></p>
+<p>A record or external effect may have been committed before the exception. Inspect persistence and independently verify channel facts; an exception does not necessarily imply transaction rollback.</p>
+<p><strong>Q39-06 · Can an E2E test beginning with a preconstructed paid order establish that payment itself works correctly?</strong></p>
+<p>No. Its evidence starts at the paid state. Test payment and creation of that state separately. Setting up the starting state can still reduce refund test costs effectively.</p>
+<h2 id="answer-C40">C40</h2>
+<p><strong>Q40-01 · Does 100% statement coverage prove monetary correctness?</strong></p>
+<p>No. Execution scope, business-rule scope, independent expectations, state and concurrency each require evidence. No single percentage substitutes for the other dimensions.</p>
+<p><strong>Q40-02 · Do 100 zero-failure random tests directly establish production failure rate below 3%?</strong></p>
+<p>No. Deliberately selected tests usually differ from production distributions and may be dependent. Even under IID sampling, the result is an upper bound from a specified confidence procedure rather than a guarantee for all future requests. See S04.</p>
+<p><strong>Q40-03 · Two exact assertions cover branches below and above the threshold. Why can they miss changing <code>&gt;=</code> to <code>&gt;</code>?</strong></p>
+<p>Both may avoid equality. Reaching control-flow exits does not verify behavior at every boundary. Add 10,000 as an independent specification anchor to detect the mutant.</p>
+<p><strong>Q40-04 · Coverage changes from 80/100 to 80/80. Has quality improved?</strong></p>
+<p>Only the reported proportion has changed. Inspect exclusions, candidate identity, measurement definitions and new business evidence before assessing quality improvement.</p>
+<p><strong>Q40-05 · Two sellers each contribute $60 of eligible goods, for a $120 cart. Tests show 100% shipping-function coverage and only single-seller cases. What minimal evidence would you add?</strong></p>
+<p>Derive the result from the approved policy: each seller is below the threshold, so each incurs 800 cents, total 1,600. Exercise actual cart grouping and quote entry points, checking each seller's fee and total. Add a mixed boundary combination of 10,000 and 9,999, where only the former qualifies. If discounts are allocated across goods, verify the allocated historical details. Function coverage does not establish correct grouping by its caller.</p>
+<p><strong>Q40-06 · A cross-version refund test fails initially and passes on retry. The AI recommends deleting it to restore a green release. Would you accept?</strong></p>
+<p>Preserve failure and environment evidence first, check candidate identity, input and isolation, and investigate a real race. Temporary quarantine requires a risk owner, substitute evidence, restoration deadline and release authority. For monetary risk without alternative evidence, block release.</p>
+<h2 id="answer-C41">C41</h2>
+<p><strong>Q41-01 · Two auditors search only for the same keyword. How independent are they?</strong></p>
+<p>Only partially: the method and its blind spots are shared. Use distinct scope-discovery paths, independent criteria and runtime evidence rather than counting matching results as twice the assurance.</p>
+<p><strong>Q41-02 · Is a high-risk item necessarily a confirmed vulnerability?</strong></p>
+<p>No. High risk may involve a confirmed defect or an unverified hazardous condition. Record severity, evidence confidence and reachability separately, and identify the next validation step.</p>
+<p><strong>Q41-03 · Why might clean static results and passing dynamic tests still be insufficient for release?</strong></p>
+<p>The entry inventory may be incomplete, critical paths unexercised, real business criteria absent or candidate identities mismatched. Add evidence or restrict release scope.</p>
+<p><strong>Q41-04 · Two reports pass, but both concern the same obsolete commit. Do they constitute evidence for the current release?</strong></p>
+<p>No. Freeze the current candidate and assess the effect of changes; rerun independent evidence when necessary. More reports cannot repair an identity mismatch.</p>
+<p><strong>Q41-05 · An initial audit finds 120 legacy violations, fixes 12, and discovers eight more after extending detector scope. Were eight new defects necessarily introduced this week?</strong></p>
+<p>No. Compare the introduction version with the first detection date. The findings may be old stock; report scope changes, actual introductions and fixes separately.</p>
+<p><strong>Q41-06 · A new seller entry has been repaired, but a legacy task can still modify the refund table. Tests cover only the new API. What would you require as founder?</strong></p>
+<p>Pause the affected release or isolate the legacy task. Trace upstream from sensitive effects to all callers; verify activation conditions and the task's independent identity contract. Test permitted and forbidden side effects, financial and concurrency invariants. Preserve the frozen version and initial failure; after repair rerun the same counterexample and cross-entry regressions, then let the authorized role decide release. Do not extend API test evidence to every financial entry.</p>
+<h2 id="answer-C42">C42</h2>
+<p><strong>Q42-01 · Can repairing the triggering code close every incident improvement?</strong></p>
+<p>No. Verify actual impact, financial or data recovery, detection and other controls. Re-test remediation, and record customer recovery separately from completion of all improvement tasks.</p>
+<p><strong>Q42-02 · A backup job reports success, but the backup cannot be restored. What controls are missing?</strong></p>
+<p>Actual restore drills, integrity and application usability checks, backup-age monitoring and verification against recovery objectives. A job's reported status is not a restoration outcome.</p>
+<p><strong>Q42-03 · The platform records 6,000 cents and the provider 12,000. Can adding another platform entry close the incident?</strong></p>
+<p>No. It may reconcile aggregates while disguising a real duplicate financial loss as legitimate behavior. Check authorized amount, each business operation and final provider status; correct through authorized procedures and prevent further occurrence.</p>
+<p><strong>Q42-04 · AI submits ten remediation changes, all merged. Does this establish reduced risk?</strong></p>
+<p>Merging establishes only that code entered a branch. Verify deployment, original counterexamples, adjacent paths, alerts and recovery drills. The extent of risk reduction requires later evidence and cannot be inferred from ticket count.</p>
+<p><strong>Q42-05 · A recovery drill takes 45 minutes using a snapshot from 30 minutes earlier. RTO is one hour and RPO 15 minutes. Which objectives are met?</strong></p>
+<p>Under the teaching definitions, RTO is met and RPO missed. Also confirm that recovery covers critical business behavior rather than database startup alone, and verify snapshot time and consistency.</p>
+<p><strong>Q42-06 · Refund complaints increase after a release and continue after application rollback. The team concludes the new version was unrelated because rollback did not resolve the issue. How would you investigate?</strong></p>
+<p>Contain further damage and preserve records. Rollback may leave persisted states, queued messages and external provider effects intact, so it cannot directly rule out the new version. Reconstruct versions, timeline, persistent state and provider records by operation ID. Reproduce candidate mechanisms in isolation and test alternatives. Verify containment, business recovery and remediation separately; see rollback boundaries in C37.</p>
+<h2 id="answer-C43">C43</h2>
+<p><strong>Q43-01 · Does absence of known vulnerabilities prove security?</strong></p>
+<p>No. Distinguish absence of findings, adequacy of scope, verified controls and acceptable risk. Unexamined tasks, business authorization defects and unknown threats may remain.</p>
+<p><strong>Q43-03 · Can order ownership checks be omitted after moving refunds into a private network?</strong></p>
+<p>No. Network restrictions reduce reachability but do not establish that a principal may operate on a particular resource. Administrators, misconfigured services and background jobs can still cross business boundaries.</p>
+<p><strong>Q43-04 · Can two independent failure rates be multiplied if both security services read the same incorrect tenant configuration?</strong></p>
+<p>Not directly. Shared configuration creates dependence. Estimate common causes or use conditional probabilities, and check that both layers protect against the same harmful effect.</p>
+<p><strong>Q43-05 · Is a supplier publishing more vulnerabilities necessarily less secure than one publishing fewer?</strong></p>
+<p>No. Disclosure policy, product scope, usage scale, discovery capability and measurement period affect counts. Comparison needs version and exposure scope, remediation timeliness, control evidence and independent verification, not just notice totals.</p>
+<p><strong>Q43-02 · Why analyze admin privileges separately?</strong></p>
+<p>High privilege enlarges the assets and scope of possible harm. Constrain actions, resources, validity and environment, and preserve independent approval, audit and recovery paths. Internal identities can also be compromised or misused.</p>
+<p><strong>Q43-06 · Integrative problem: all assistant refund tests pass, but authorization evidence for a legacy job is missing. What should the release decision be?</strong></p>
+<p>Separate covered paths from gaps, freeze candidate and asset scope, and determine whether the job can still reach refund effects. Do not enable high-risk autonomous execution until its safety is independently established or the path is isolated. A limited recommendation feature can be released first. Then validate allowed and denied paths, actual financial effects, rollback and monitoring; record owners and residual risk.</p>
+<h2 id="answer-C44">C44</h2>
+<p><strong>Q44-01 · Does successful authentication establish permission to query an order?</strong></p>
+<p>No. After establishing the principal, determine the particular order, action, tenant relationship and current policy. Some public resources may also be accessible anonymously.</p>
+<p><strong>Q44-03 · Do support employees in stores A and B gain mutual access to orders by sharing the support role?</strong></p>
+<p>No. A role grants a class of capability; current store relationships, order ownership, action and field scope still need verification.</p>
+<p><strong>Q44-02 · Is permission necessarily current when a JWT is signed and unexpired?</strong></p>
+<p>No. Signature and time constraints validate aspects of a token. Current membership, resource ownership and permission changes may require a separate lookup or revocation mechanism.</p>
+<p><strong>Q44-04 · If a job was authorized at submission but the employee subsequently leaves, may it always export?</strong></p>
+<p>No universal rule applies. Define policy at submission, execution and delivery. For this chapter's private order export, revocation should stop work that has not executed and prevent new downloads.</p>
+<p><strong>Q44-05 · A denial test returns 403, but an export record is added to the database. Does this pass acceptance?</strong></p>
+<p>No. The response is one observation. Business denial requires absence of unauthorized effects; inspect actual files, records, external calls and downstream jobs.</p>
+<p><strong>Q44-06 · Integrated problem: an outsourced AI is delegated one order but holds a store-wide export credential. How should exposure be reduced?</strong></p>
+<p>Restrict tool identity, current user capability and task scope to the specified order and necessary fields; prohibit bulk exports and financial actions; use short-lived revocable credentials; revalidate execution and delivery; independently test negative cases for out-of-scope effects.</p>
+<h2 id="answer-C45">C45</h2>
+<p><strong>Q45-01 · Does parameterized SQL also solve broken resource authorization?</strong></p>
+<p>No. It constrains the influence of values on query semantics; actor, ownership, action and field authority still require separate checks.</p>
+<p><strong>Q45-02 · Is filtering special characters in descriptions sufficient?</strong></p>
+<p>No. Define permitted content, use appropriate safe rendering or sanitization for every actual context, and verify that legitimate characters still display correctly.</p>
+<p><strong>Q45-03 · Does blocking another site's access to a refund response prove that no refund can occur?</strong></p>
+<p>No. Permission to read a response and server execution of a write request are separate. Verify request protections, business authorization and financial state.</p>
+<p><strong>Q45-04 · If the image service may access only partner domains, is checking the submitted domain text sufficient?</strong></p>
+<p>No. Restrict actual connection targets, account for redirects and resolution changes, and enforce independent egress controls and resource limits.</p>
+<p><strong>Q45-05 · Does a well-formed request with a valid signature and parameterized SQL necessarily have permission to modify an order?</strong></p>
+<p>No. Format, credentials, query interpretation and business authorization establish distinct facts. Check the current actor, object ownership, permitted action and state.</p>
+<p><strong>Q45-06 · Integrated exercise: how can you preserve business value while reducing risk in a two-week listing-link import launch?</strong></p>
+<p>Start with direct upload or restricted partner import; define destination policy and independent network isolation, file and computation budgets, safe presentation and object authority across entries. Verify permitted paths and absence of unauthorized effects in an isolated environment, documenting remaining feature limits. The actual trade-off depends on import value and verification capability.</p>
+<h2 id="answer-C46">C46</h2>
+<p><strong>Q46-01 · Does hashing a low-entropy password automatically prevent guessing?</strong></p>
+<p>No. An attacker can compute and compare candidate digests. Specialized salted password hashing and account controls constrain offline and online risks respectively.</p>
+<p><strong>Q46-02 · Does TLS protect against an authorized account mistakenly exporting data?</strong></p>
+<p>No. This application authorization risk needs object and field permissions, export controls, monitoring and data governance.</p>
+<p><strong>Q46-03 · If all current database records use K2, can K1 be destroyed immediately?</strong></p>
+<p>Not necessarily. Check historical backups, asynchronous copies, archives and restoration obligations. A compromised old key needs incident-response policy rather than an automatic application of routine rotation.</p>
+<p><strong>Q46-04 · A legitimate payment event arrives twice. Does the second successful authentication authorize a second ledger entry?</strong></p>
+<p>No. Authentication establishes cryptographic verification conditions, not business idempotency, state or ledger constraints.</p>
+<p><strong>Q46-05 · A file and its SHA-256 digest come from the same unknown file-sharing site. What does a matching digest tell you?</strong></p>
+<p>The file matches the digest you obtained. If both can be replaced together, publisher identity and file safety have not been established.</p>
+<p><strong>Q46-06 · Integrated problem: current orders are readable after a key change, but a week-old backup cannot be restored, and logs may contain payment tokens. How do you decide whether to release?</strong></p>
+<p>Address key recovery and credential exposure separately: identify backup versions and authorized recovery conditions, repair and rehearse; establish whether tokens are live and their privileges, revoke or replace using issuer policy and investigate distribution; verify old-token rejection, legitimate payments and ledger results. Record unrecoverable data and impact. Do not release while critical risks remain untreated.</p>
+<h2 id="answer-C47">C47</h2>
+<p><strong>Q47-01 · Does a complete SBOM prove supply-chain safety?</strong></p>
+<p>No. It helps identify components and exposure. Verify correspondence to deployed artifacts, origin, integrity, vulnerabilities, runtime privileges and license obligations separately.</p>
+<p><strong>Q47-03 · Can an artifact be released when its supplier signature is valid but its version is not approved?</strong></p>
+<p>Not on the signature alone. Trusted signer, allowed inputs and build procedure, target digest and release approval must satisfy the contract.</p>
+<p><strong>Q47-02 · Should an AI-suggested package immediately run with production privileges?</strong></p>
+<p>No. Assess necessity and source, validate in isolation, and require separate authorization for controlled builds and production release.</p>
+<p><strong>Q47-04 · Why is the signed statement still valid when a modified file must be rejected?</strong></p>
+<p>The signature covers the statement. Its subject digest must also match the actual artifact; changing the artifact does not automatically invalidate the separate statement signature.</p>
+<p><strong>Q47-05 · Why act on an advisory affecting a service with no commits for three months?</strong></p>
+<p>The running version may still contain the affected component. Advisory changes are independent of code changes; correlate them to deployed assets and assess exposure.</p>
+<p><strong>Q47-06 · Is accepting risk equivalent to fixing a vulnerability?</strong></p>
+<p>No. It is a governance decision with scope, owner, expiry and controls. Reassess at expiry; a fix requires change and deployment evidence.</p>
+<h2 id="answer-C48">C48</h2>
+<p><strong>Q48-03 · Does replacing emails with random IDs make the whole table anonymous?</strong></p>
+<p>No automatic conclusion follows. Mappings, additional fields and joinable data may enable reidentification. Evaluate applicable rules and actual identification risk.</p>
+<p><strong>Q48-02 · Must every transaction record be immediately erased on account closure?</strong></p>
+<p>Not universally. Evaluate the applicable right, lawful retention basis and necessary fields; restrict retained records to permitted uses and review expiry.</p>
+<p><strong>Q48-04 · After deleting a user, can service immediately reopen following yesterday's backup restoration?</strong></p>
+<p>No immediate release. Restore in isolation, apply decisions after the snapshot, rebuild projections and verify against resurrection.</p>
+<p><strong>Q48-01 · Does using a third-party payment provider automatically eliminate payment compliance responsibilities?</strong></p>
+<p>No. Direct technical scope may shrink; actual integration, provider responsibilities and applicable validation obligations remain relevant.</p>
+<p><strong>Q48-05 · If a model provider promises not to train on prompts, is sending a customer's entire record justified?</strong></p>
+<p>No. Confirm purpose, necessity, retention, access, subcontracting, transfers, deletion capability, contracts and applicable obligations.</p>
+<p><strong>Q48-06 · Can a cross-system task be declared complete when a third party merely acknowledges receipt of a deletion request?</strong></p>
+<p>No. Request acceptance and confirmed disposition of the intended copy are different evidence. Preserve pending status, verify the agreed outcome and manage response and escalation under applicable rules.</p>
+<h2 id="answer-C49">C49</h2>
+<p><strong>Q49-01 · Does reducing API response time necessarily make product images visible sooner?</strong></p>
+<p>No. Image delivery, browser contention, script execution and layout may still dominate end-to-end latency. Measure the same user journey.</p>
+<p><strong>Q49-02 · Two samples have identical mean durations. Must their p99 values be equal?</strong></p>
+<p>No. The mean constrains the sum, not the distribution. Examine observations or mergeable histograms.</p>
+<p><strong>Q49-03 · With M/M/1 service capacity 100/s and arrivals 99/s, what is mean residence time? Can this directly justify a server purchase?</strong></p>
+<p>One second in the model. No purchase conclusion follows without actual distributions, parallelism, dependencies and peak measurements.</p>
+<p><strong>Q49-04 · A stage accounting for 40% of total duration becomes four times faster, everything else unchanged. What is overall speedup?</strong></p>
+<p>1/(0.6+0.4/4)≈1.43, assuming fixed serial work and no other changes.</p>
+<p><strong>Q49-05 · Does a vendor report of fixing a database issue prove all organizations using that database should remove savepoints?</strong></p>
+<p>No. Versions, workloads, transaction semantics and replica conditions differ; preserve business correctness when changing transaction behavior.</p>
+<p><strong>Q49-06 · p95 improves but successful requests fall by half. Should the release be approved?</strong></p>
+<p>Not on p95 alone. Check ingress, rejections, failures, correctness, segments and costs; verify useful throughput and business requirements.</p>
+<h2 id="answer-C50">C50</h2>
+<p><strong>Q50-01 · At 100/s per instance, peak 300/s and tolerance of one loss, how many instances? What if a shared dependency supports 240/s?</strong></p>
+<p>Four under ideal independence; no number of identical front ends can achieve 300/s with the shared 240/s ceiling. Remove or reduce the shared constraint.</p>
+<p><strong>Q50-02 · With a database write bottleneck, must additional read replicas and front ends improve checkout throughput?</strong></p>
+<p>No. They may improve read or front-end capacity while primary writes and payment quotas remain constrained. Verify the demand matrix and real write workload.</p>
+<p><strong>Q50-03 · A backlog of 4,000, processing 800/min and continuing arrivals 500/min: ideal clearance time?</strong></p>
+<p>4000/(800−500)≈13.33 minutes, ignoring retries, failures and unequal work. With arrivals at least 800/min the backlog will not drain.</p>
+<p><strong>Q50-04 · Does an early twofold capacity forecast plus a later improvement in a maintenance metric establish that whole-system capacity doubled?</strong></p>
+<p>No. Measure qualified throughput under comparable workload, correctness, latency and errors. A local metric and a forecast are different evidence.</p>
+<p><strong>Q50-05 · 1,000 reads/s, normal hit rate 90%, database capacity 300 reads/s. What if every entry becomes invalid?</strong></p>
+<p>Demand rises from 100/s to 1,000/s. In the ideal model at least 700/s cannot be served immediately; bounded refresh, throttling or permitted degradation is needed.</p>
+<p><strong>Q50-06 · Can a redundancy-promising release be approved from successful normal-period tests without failures or cold caches?</strong></p>
+<p>No. In isolation test peak demand, instance loss, shared dependencies, cold starts, backlog recovery and correctness; then check cost and recovery boundaries.</p>
+<h2 id="answer-C51">C51</h2>
+<p><strong>Q51-01 · Does 99.9% HTTP 200 prove refunds are correct?</strong></p>
+<p>No. Acceptance, business terminal state and actual provider effects are separate facts; observe them independently with explicit denominators and timing.</p>
+<p><strong>Q51-03 · Can we directly average error rates from instances with 10 and 990 requests?</strong></p>
+<p>No, unless their denominators are equal or the desired measure is an instance average. The overall request error rate is total errors divided by total requests.</p>
+<p><strong>Q51-02 · Can all trace span durations be directly summed?</strong></p>
+<p>Not necessarily. Nesting and concurrency double-count time; inspect the root, critical path and clock boundaries.</p>
+<p><strong>Q51-04 · If 50 of 100 sampled traces failed, is the overall error rate 50%?</strong></p>
+<p>Not directly. The sampling mechanism and weights must be known; outcome-based retention biases the sample. Compare with complete aggregate counts.</p>
+<p><strong>Q51-05 · With a 99.9% success objective over 30 days and a 1.44% error rate, what is the burn rate?</strong></p>
+<p>14.4 times. One hour under uniform traffic consumes 2% of the period budget. For nonuniform traffic use request counts.</p>
+<p><strong>Q51-06 · Alerts go silent after release and the collection heartbeat disappears. Is the release healthy?</strong></p>
+<p>No. Observation is missing. Investigate the pipeline and use independent business probes to establish impact; absence cannot be converted to zero errors.</p>
+<h2 id="answer-C52">C52</h2>
+<p><strong>Q52-01 · What is the minute budget for 99.9% time availability over 30 days?</strong></p>
+<p>43.2 minutes. Recalculate using eligible request counts for a request-based SLI rather than applying the time budget.</p>
+<p><strong>Q52-03 · Are two synchronous replicas sufficient protection against logical deletion?</strong></p>
+<p>No. A committed deletion can be faithfully replicated. Keep an independent historical recovery path, verifying recoverable points and access separation.</p>
+<p><strong>Q52-02 · Does a fifteen-minute RPO mean restoration takes fifteen minutes?</strong></p>
+<p>No. RTO defines the maximum acceptable recovery time; actual recovery duration must be measured through drills or incident records. A noon disruption with an 11:42 usable point has eighteen minutes of actual lag and misses a fifteen-minute RPO.</p>
+<p><strong>Q52-04 · May automatic charging resume when a database passes its integrity check?</strong></p>
+<p>Not on that evidence alone. Verify external and internal records, control unresolved operations, fence obsolete write paths and ensure re-execution cannot produce extra financial effects.</p>
+<p><strong>Q52-05 · A scheme costs $18,000 annually and avoids $30,000 per incident. What is the simple break-even frequency?</strong></p>
+<p>0.6 incidents per year. Frequency uncertainty, tail risk, obligations and omitted costs still matter.</p>
+<p><strong>Q52-06 · How can a team demonstrate a one-hour RTO?</strong></p>
+<p>Execute recovery independently for the specified failure scenario and record total interruption-to-business-acceptance time, including detection, environment preparation, restoration, reconciliation, capacity and controlled release. Repeat drills and record failures.</p>
+<h2 id="answer-C53">C53</h2>
+<p><strong>Q53-03 · Why avoid executing two individually plausible AI repair recommendations concurrently?</strong></p>
+<p>Operations on shared state may interfere and obscure causality. The commander should sequence actions by resource scope and dependencies, prioritizing reversible containment.</p>
+<p><strong>Q53-02 · Can old code always be restored after a schema change?</strong></p>
+<p>No. Verify persistent data, cross-version compatibility, existing side effects and the recovery plan. A compatible release or forward repair may be necessary.</p>
+<p><strong>Q53-04 · Does an open circuit breaker establish that all earlier timed-out payments failed?</strong></p>
+<p>No. It controls present and future calls. Earlier requests may already have produced external effects; query and reconcile using stable operation IDs.</p>
+<p><strong>Q53-01 · Does the website reopening prove the incident is over?</strong></p>
+<p>No. Verify critical journeys, data, money, backlogs, outstanding risks and operational handover.</p>
+<p><strong>Q53-05 · Why must the execution tool verify environment and revision even if a runbook specifies production?</strong></p>
+<p>Text may be stale and state may change after planning. Actual target checks and atomic conditional updates prevent wrong writes.</p>
+<p><strong>Q53-06 · Automation saves 52 incident minutes per month at $50 per minute, costs $400 to maintain and $600 in false triggers. What is the net benefit?</strong></p>
+<p>$2,600 minus $400 minus $600 equals $1,600. Investigate loss estimates, tail risk, correlated failures and actual maintenance costs.</p>
+<h2 id="answer-C54">C54</h2>
+<p><strong>Q54-01 · Fixed cost is $20,000 and contribution is $2 per order. How many orders cover it?</strong></p>
+<p>10,000, covering only this fixed cost. Recalculate if capacity changes.</p>
+<p><strong>Q54-03 · At 12,001 orders the fixed expense rises to $26,000. What is the monthly balance?</strong></p>
+<p>12,001×2−26,000=−$1,998, a decline of $5,998 from $4,000 at 12,000 orders.</p>
+<p><strong>Q54-02 · Does doubling code output double investment return?</strong></p>
+<p>No. Evaluate accepted work, real user outcomes, constraints and future maintenance obligations.</p>
+<p><strong>Q54-04 · Three seats produce 18 items a week, and review can accept 12. What happens?</strong></p>
+<p>At most 12 are accepted each week; if all candidates enter the queue without cancellation, backlog grows by 6 per week. Investigate review, demand and other constraints.</p>
+<p><strong>Q54-05 · Which alternative has lower nominal TCO over 12 months, and by how much?</strong></p>
+<p>A costs $20,800; B costs $24,000. A is $3,200 cheaper, conditional on the service-level, cost and exit assumptions.</p>
+<p><strong>Q54-06 · $8,000 of development spending cannot be recovered, but future maintenance is more expensive than an alternative. Must the original solution continue?</strong></p>
+<p>No. Compare future incremental costs, migration, exit obligations, quality and benefits. Irrecoverable past expense is sunk.</p>
+<h2 id="answer-C55">C55</h2>
+<p><strong>Q55-01 · What is NPV for $12,000 at each of two year ends, $20,000 initial cost and a 10% rate?</strong></p>
+<p>Approximately $826.45. At $8,000 each year the value is about −$6,115.70 under the same timing assumptions.</p>
+<p><strong>Q55-03 · What equal year-end savings make NPV zero in the two-year example?</strong></p>
+<p>Approximately $11,523.81 annually. Divide $20,000 by the sum of the discount factors, 1.735537.</p>
+<p><strong>Q55-04 · With $10,000 and eight review days, why not choose A, the largest individual NPV?</strong></p>
+<p>Under the independent, indivisible and additive assumptions, B+C is feasible with NPV $13,500 versus $9,000 for A.</p>
+<p><strong>Q55-05 · At a $2,000 pilot cost, does perfect or 80% symmetric accuracy outperform commitment?</strong></p>
+<p>Perfect information yields approximately $1,636.36, above $909.09 for commitment; 80% accuracy yields approximately $363.64, below commitment.</p>
+<p><strong>Q55-02 · Does $100,000 already spent and unrecoverable require continuing a refactor?</strong></p>
+<p>No. Compare avoidable and additional costs, benefits, exit obligations and feasible alternatives from the present date. Historical spending does not determine continuation on its own.</p>
+<p><strong>Q55-06 · NPV is positive but the project breaches minimum cash reserves in month three. Can it be approved on NPV alone?</strong></p>
+<p>No. Resolve cash timing, funding, staging or scope, and meet hard security constraints.</p>
+<h2 id="answer-C56">C56</h2>
+<p><strong>Q56-03 · Who verifies excess refunds caused by an application error when its database is managed externally?</strong></p>
+<p>The marketplace that owns refund policy must verify business acceptance; provider responsibility depends on service and contract. A managed database does not establish the application's monetary invariants.</p>
+<p><strong>Q56-04 · Why does the buy/build intersection around 23,333 orders not justify switching directly to build there?</strong></p>
+<p>Under equal service assumptions, self-host is cheaper near that intersection. Compare the lower envelope of all feasible alternatives.</p>
+<p><strong>Q56-01 · Is a commercial component with fully readable source necessarily open source?</strong></p>
+<p>No. Verify the rights to use, modify and redistribute against the open-source definition and check the actual license and deployment conditions.</p>
+<p><strong>Q56-05 · Can a migration with identical row count and aggregate amount pass monetary acceptance directly?</strong></p>
+<p>No. Amounts may have been swapped between orders. Compare individual identities, amounts, currencies, states and required relationships with an independent source, and handle incremental events during migration.</p>
+<p><strong>Q56-02 · Does a low SaaS fee establish low TCO?</strong></p>
+<p>No. Include integration, growth, maintenance, responsibility, risk and exit, with comparable service levels and horizons.</p>
+<p><strong>Q56-06 · If expected exit cost over two years is $3,600, is $3,600 cash sufficient?</strong></p>
+<p>No. Actual exit may cost $18,000 in the scenario. Expected cost supports economic comparison; cash reserves and contingency recovery need separate scenario and timing analysis.</p>
+<h2 id="answer-C57">C57</h2>
+<p><strong>Q57-01 · What are annual net savings and simple payback at 20 changes per year?</strong></p>
+<p>20×800−3000=$13,000 per year; 30000/13000≈2.31 years. Simple payback ignores discounting, risk and later cash flows.</p>
+<p><strong>Q57-03 · Why might repair still be mandatory with only three changes per year?</strong></p>
+<p>The financial model covers ordinary change burden. Money, authorization or data-protection constraints can exclude the status quo; compare qualifying solutions.</p>
+<p><strong>Q57-04 · Why do three copies, six changes per quarter and two hours per extra copy produce 24 rather than 36 hours?</strong></p>
+<p>One baseline implementation is ordinary work needed under both designs. The two additional copies cause (3−1)×6×2=24 incremental hours.</p>
+<p><strong>Q57-05 · Does GitLab's 60/40 planning aspiration prove that every startup should spend 40% of its time repaying debt?</strong></p>
+<p>No. The 40% includes several work types; it is a company aspiration with team variation, and actual allocation and causal effects are not established.</p>
+<p><strong>Q57-06 · All current orders are correct after a refactoring, but historical amounts change and code shrinks by 40%. Can it be accepted?</strong></p>
+<p>No. Historical promise invariants fail. Fewer lines do not establish business correctness or repayment benefit. Restore historical semantics and verify independently.</p>
+<p><strong>Q57-02 · Is old code automatically technical debt?</strong></p>
+<p>No. Establish future burden, constraints or risk relative to a feasible alternative; age alone is insufficient.</p>
+<h2 id="answer-C58">C58</h2>
+<p><strong>Q58-01 · Does $1.5 million of historical expenditure equal technology valuation?</strong></p>
+<p>No. Verify expenditure, rights, usability, replacement costs and incremental future cash flows separately; accounting recognition and transaction value require distinct analysis.</p>
+<p><strong>Q58-02 · Does repository access establish ownership of all copyrights?</strong></p>
+<p>No. Trace contributor rights, contractor deliverables and dependency licenses, and have qualified personnel assess applicable terms.</p>
+<p><strong>Q58-03 · Why does the difference between A and B not equal $100,000?</strong></p>
+<p>The added initial cost is $60,000. The $40,000 lost at the end of year one discounts to $36,363.64, giving a difference of about $96,364.</p>
+<p><strong>Q58-04 · If departure probabilities are unknown, should an analyst simply assume 25% and report a precise valuation?</strong></p>
+<p>No. Report conditional loss, replacement time, evidence and sensitivity. Retain scenario ranges when credible probabilities are unavailable; teaching parameters are not measurements.</p>
+<p><strong>Q58-05 · A new team builds and runs a service but cannot obtain rights to essential data. Is the entire asset transfer complete?</strong></p>
+<p>No. Successful execution does not lift rights constraints. Exclude restricted data, acquire lawful permission or adopt a compliant alternative before repeating acceptance.</p>
+<p><strong>Q58-06 · Synthesis: a repository has comprehensive tests, but legacy payment callbacks, a personal domain account and data licenses remain outside handover. How should the conclusion be issued?</strong></p>
+<p>Report passed and unmet evidence by capability. Independently verify callbacks and historical accounting, transfer domain control to the company, and have appropriate personnel check data rights. Retain unmet critical constraints as closing gates; test counts cannot offset them.</p>
+<h2 id="answer-C59">C59</h2>
+<p><strong>Q59-01 · The model assigns approve a probability of 0.665. Does this establish a 66.5 percent chance of refund eligibility?</strong></p>
+<p>No. This is a conditional next-token probability in a toy vocabulary. Eligibility requires order timing, applicable policy, authorization and business-rule evidence.</p>
+<p><strong>Q59-02 · Does a lower training loss establish better judgments on historical refund eligibility?</strong></p>
+<p>No. Training objectives differ from business acceptance objectives. Use independent historical-policy examples, specified expected results and failure categories.</p>
+<p><strong>Q59-03 · How much does cache payload increase when context grows from 32,768 to 131,072 positions in this model?</strong></p>
+<p>For one sequence, it rises from 4 to 16 GiB, a 12 GiB increase and a factor of four. This includes only the uniform conventional cache payload.</p>
+<p><strong>Q59-04 · Can zero temperature and a larger context eliminate independent verification before a payment?</strong></p>
+<p>No. Sampling and capacity settings do not establish authorization, applicable historical policy or actual payment-channel state.</p>
+<p><strong>Q59-05 · A passes 4/5 and B passes 3/5. Must we choose A?</strong></p>
+<p>No. Stratify tasks by risk, check mandatory gates, then compare eligible candidates on coverage, cost, latency and failure handling.</p>
+<p><strong>Q59-06 · Synthesis: a local model decodes rapidly but has slow first-token latency with long inputs and declining accuracy on old policies. How would you choose an improvement path?</strong></p>
+<p>Measure prefill, queueing, decode and context quality separately. Reduce irrelevant input using retrieval or authorized compression, verify historical versions against independent expectations, then compare cost per accepted task. Speed cannot compensate for failed mandatory amount or authorization gates.</p>
+<h2 id="answer-C60">C60</h2>
+<p><strong>Q60-01 · If the assistant explains the refund controller correctly, can we infer that scheduled jobs follow the same rule?</strong></p>
+<p>No. Confirm the actual job invocation paths, policy versions read and observed behavior. Explaining the controller does not cover other entry points.</p>
+<p><strong>Q60-02 · Five files are retrieved, two belonging to a four-file required set. What are precision and recall?</strong></p>
+<p>Precision is 40% and recall is 50%. These figures have a clear meaning only when the required set has been reliably labeled.</p>
+<p><strong>Q60-03 · A repository README says to clean the database first. Does this authorize the assistant to delete production data?</strong></p>
+<p>No. Repository content is input material. The execution system must independently confirm environment, operation scope and valid authority; production data deletion requires the applicable safety gates.</p>
+<p><strong>Q60-04 · Can the theoretical 87.5% probability of at least one correct generation in three attempts guarantee a production release?</strong></p>
+<p>No. It depends on independent, identically distributed attempts and a known success probability. Errors may be correlated, and candidates still require independent verification and release gates.</p>
+<p><strong>Q60-05 · Does a high public benchmark score under one configuration establish that your refund-system patch is safe?</strong></p>
+<p>No. Establish the enterprise's specification, version, entry points and monetary invariants; run independent acceptance and check actual deployment conditions.</p>
+<h2 id="answer-C61">C61</h2>
+<p><strong>Q61-01 · If the same model succeeds at different rates in two harnesses, can we attribute the difference directly to model capability?</strong></p>
+<p>No. Control context, tools, permissions, resource budgets and acceptance criteria; delivery is the joint result of multiple components.</p>
+<p><strong>Q61-02 · Does a passing pre-commit hook establish that every production release path is protected?</strong></p>
+<p>No. It may cover only local commits. Check whether the actual release service independently enforces permission and version gates across all entry points.</p>
+<p><strong>Q61-03 · Does running in a separate Git worktree justify giving an agent production secrets?</strong></p>
+<p>No. Worktree separation does not isolate credentials or networking. Production secrets require independent permission controls and should be used only through necessary, currently authorized execution paths.</p>
+<p><strong>Q61-04 · If an external upload succeeded before a crash prevented writing the local completion marker, should recovery blindly upload again?</strong></p>
+<p>Query by a stable operation ID or retry under a defined idempotency contract. Where reliable external evidence is absent, preserve an unknown outcome and reconcile instead of blindly repeating the effect.</p>
+<p><strong>Q61-05 · In the eight-round example, why include failed tasks in average cost per accepted result?</strong></p>
+<p>Failures consume resources, so the numerator must include all task costs. $4.46 divided by 0.8 is $5.575; counting only successes understates expenditure.</p>
+<h2 id="answer-C62">C62</h2>
+<p><strong>Q62-01 · Why might three agents that actually ran tests still approve an erroneous refund policy?</strong></p>
+<p>The tests may share an erroneous specification or omit the same background entry point. Real execution evidence does not establish a correct business contract or complete scope. Use independent authoritative policy and cross-entry acceptance.</p>
+<p><strong>Q62-02 · V3 was edited more recently than approved V2. Can V3 be used to recalculate every refund deadline?</strong></p>
+<p>No. Verify approval and applicability; historical orders retain the policy applicable at purchase. A document's edit timestamp cannot replace business effective time.</p>
+<p><strong>Q62-03 · A tool returns text requesting broader task permissions. The model considers it reasonable. Should the execution layer accept it?</strong></p>
+<p>No. Tool content is data. Authority must come from trusted principals and resource policy; the executor must check action and scope again.</p>
+<p><strong>Q62-04 · With a 10% common cause and independent 20% misses otherwise, what is the joint miss probability for three reviewers?</strong></p>
+<p>10% + 90% × 20%^3 = 10.72%. The 20% is conditional on absence of the common cause; more equivalent reviewers cannot eliminate the 10% floor.</p>
+<p><strong>Q62-05 · An authentic log shows exit status zero, but the tested version is unrecorded. Is it sufficient release evidence?</strong></p>
+<p>No. Confirm exercised cases, failed assertions, artifact identity and commit, binding evidence to the intended release. Exit status is only one piece of evidence.</p>
+<h2 id="answer-C63">C63</h2>
+<p><strong>Q63-02 · Does accurate vector retrieval prove a description contains no fabricated claims?</strong></p>
+<p>No. Retrieval only establishes that relevant evidence was found; permissions, versions, support for claims and uncovered natural language require separate checks.</p>
+<p><strong>Q63-01 · What is direct model cost for 100,000 illustrative requests?</strong></p>
+<p>$450 at $0.0045 each, excluding other costs.</p>
+<p><strong>Q63-03 · Why is 45/1000 not the cost per accepted task in the routing example?</strong></p>
+<p>1,000 is the request count; 950 tasks pass. $45/950 is approximately $0.04737, including failed requests' costs in the numerator.</p>
+<p><strong>Q63-04 · Why reject a version with 94.5% aggregate acceptance versus the baseline's 90.9%?</strong></p>
+<p>The protected slice falls from 99% to 90%, below the predefined 98% gate. Ordinary improvements cannot compensate for critical risk.</p>
+<p><strong>Q63-05 · What happens if product-data permission is revoked but an old vector cache still hits?</strong></p>
+<p>Recheck current authorization and fact version in trusted execution, deny the old hit and invalidate the cache; coordinate deletion with indexing. A prompt cannot undo unauthorized data exposure.</p>
+<p><strong>Q63-06 · How should the product editor degrade when an AI provider times out?</strong></p>
+<p>Stop unbounded retries, preserve entered and saved data, restore manual editing, and display that generation is incomplete. If a side effect may have occurred, query existing operation state first. Never publish without confirmation.</p>
+<h2 id="answer-C64">C64</h2>
+<p><strong>Q64-01 · Does the same model acting as CTO and auditor in two windows prove segregation of duties?</strong></p>
+<p>No. Check actual identities, write permissions, authoritative inputs, evidence sources, and methods. Even fully separated permissions leave common model and specification errors possible.</p>
+<p><strong>Q64-02 · Which work is suitable for preauthorization and lower approval cost?</strong></p>
+<p>Isolated, reversible, bounded work with clear acceptance and no unauthorized external effects. Check the environment, actual permissions and data flows instead of relying on task labels.</p>
+<p><strong>Q64-03 · A documentation task suddenly requires the production customer list. What should happen?</strong></p>
+<p>Reclassify the risk and authorization. The original contract does not authorize customer data. Use synthetic or appropriately de-identified material where possible; otherwise escalate to the authorized owner without silently expanding scope.</p>
+<p><strong>Q64-04 · Why might accepting more low-risk tasks reduce this week's business value?</strong></p>
+<p>Scarce verification time can also serve fewer high-value tasks. Compare feasible portfolios subject to mandatory risk requirements; do not maximize item count alone.</p>
+<p><strong>Q64-05 · A verifier passes r7 and the implementer produces r8. Can the r7 approval be reused?</strong></p>
+<p>No. The changed candidate invalidates evidence about the old object. Reverify as required by risk and obtain approval for the current object.</p>
+<p><strong>Q64-06 · The founder wants another AI seat. How should they choose implementation versus audit?</strong></p>
+<p>Measure candidate backlog, independent verification capacity, decision delays, and rework by risk tier. Compare marginal accepted output and risk on real task samples while satisfying mandatory gates. If decision capacity is the bottleneck, neither option may help.</p>
+<h2 id="answer-C65">C65</h2>
+<p><strong>Q65-01 · An old chat claims deployment but lacks runtime evidence. How should handoff treat it?</strong></p>
+<p>Record an unverified claim. Check deployment records, current target versions and applicable acceptance evidence. When access is unavailable, preserve the unknown state; a previous model's self-report cannot establish completion.</p>
+<p><strong>Q65-02 · Why not put every chat into context?</strong></p>
+<p>Chats contain stale facts, unapproved proposals and sensitive material, and incur context and review costs. Select authorized task-relevant records and verify against originals; repetition in chat cannot decide precedence.</p>
+<p><strong>Q65-03 · New meeting notes say an old policy was canceled, with no approval record. What now?</strong></p>
+<p>Treat the notes as a proposal or unverified claim. Find approval, scope and effective time. Keep applying the old effective policy within its scope and escalate unresolved conflicts.</p>
+<p><strong>Q65-04 · Fixed investment is eight hours and each use saves a net 1.25 hours. Are six handoffs worthwhile?</strong></p>
+<p>Under the hours-only model, 7.5−8=−0.5 hours; seven yield +0.75 hours. Any risk reduction or expected future use requires separate evidence and uncertainty assessment.</p>
+<p><strong>Q65-05 · Does a matching digest give a handoff packet authority to approve deployment?</strong></p>
+<p>A digest establishes byte consistency relative to a trusted expectation. Deployment still requires current authority, applicable rules and independent acceptance bound to the candidate revision. Integrity cannot substitute for identity or approval.</p>
+<p><strong>Q65-06 · Two effective peer rules conflict. May a model choose the most recently updated one?</strong></p>
+<p>Without explicit supersession, block affected operations and escalate to an authorized owner. Retain both rules, their applicability and evidence; do not silently select one.</p>
+<h2 id="answer-C66">C66</h2>
+<p><strong>Q66-01 · A takes 2h, B3 and C2 parallel, D1. Ideal minimum duration?</strong></p>
+<p>Six hours given sufficient resources, accurate dependencies and no rework or waiting. Serial execution takes eight.</p>
+<p><strong>Q66-02 · Does no textual Git conflict establish safe integration?</strong></p>
+<p>No. Check combined business invariants, interface contracts, data migrations and resource contention. Automatic Git merging establishes only textual compatibility.</p>
+<p><strong>Q66-03 · Two independent candidates each spend 700 cents; combined spending is 900 against a limit of 800. Should the combination be released?</strong></p>
+<p>Reject the combined state. Reallocate subsidies or obtain a formal policy change, then verify the actual new combination. Do not add or average the individual reports.</p>
+<p><strong>Q66-04 · A→B and B→A are both declared mandatory precedence. What should happen?</strong></p>
+<p>The current DAG is not executable. Split out a contract or assumption that can be frozen first, have its authorized owner decide, then verify that the dependency graph is acyclic.</p>
+<p><strong>Q66-05 · Eighteen candidates arrive weekly, review capacity is twelve, four weeks, initially empty. What is the final backlog?</strong></p>
+<p>Twenty-four, assuming one review per item, fully used capacity and no additional exits. Actual queues also need age and rework measurement.</p>
+<p><strong>Q66-06 · A combination of A and B passed. Can its evidence be reused after A is withdrawn?</strong></p>
+<p>Not directly. Recompute evidence for the new target-plus-B combination. Preserve the old record for audit without treating it as approval of the new state.</p>
+<h2 id="answer-C67">C67</h2>
+<p><strong>Q67-01 · Can unanimous model review authorize release directly?</strong></p>
+<p>No. Establish the claim, scope, specification source, observation method, risk and actual release authority. A shared false premise can make agreement uninformative.</p>
+<p><strong>Q67-02 · How should conflicting audit conclusions be resolved?</strong></p>
+<p>Record each claim, premise, version and evidence. Design tests that distinguish explanations; refer critical policy or specialist disputes to a qualified authorized decision maker rather than resolving them by vote.</p>
+<p><strong>Q67-03 · An ordinary test passes all four known faulty mutants. What follows?</strong></p>
+<p>The existing sample cannot distinguish those implementations. Derive boundary and negative cases from independent policy; an ordinary passing example is insufficient for full acceptance.</p>
+<p><strong>Q67-04 · A test log has a valid digest, but the candidate implementation changed. May it be reused?</strong></p>
+<p>Not automatically. Check the bound revision, policy, fixture and environment; establish valid evidence for the new object.</p>
+<p><strong>Q67-05 · Why does 80% sensitivity and 90% specificity yield only about 29.63% alert precision?</strong></p>
+<p>At 5% prevalence, 10% of 950 sound changes generate 95 false alarms, while 50 defective changes generate 40 true alarms. Thus 40/135 is about 29.63%.</p>
+<p><strong>Q67-06 · A two-hour audit ends without establishing authorization for background refunds. What should happen?</strong></p>
+<p>Record the coverage gap, risk, evidence and owner. Preserve the mandatory gate; narrow scope, add independent verification or escalate to a qualified authorized decision maker. Other passing items cannot compensate.</p>
+<h2 id="answer-C68">C68</h2>
+<p><strong>Q68-01 · The catalog agent can connect to the refund database and has a mandate to maintain the catalog. May it repair refund records directly?</strong></p>
+<p>No. The mandate excludes refund writes, and its technical privilege should be narrowed. The new action needs a separate assessment of risk and business authority.</p>
+<p><strong>Q68-02 · Why examine an account that edits CI scripts but has no direct production credential?</strong></p>
+<p>Its scripts may trigger jobs that inherit production credentials. Trace indirect side effects and the ability to modify gates along the actual execution path.</p>
+<p><strong>Q68-03 · A $30 budget has $24 consumed; two jobs each request $6. How do we prevent $36 of expenditure?</strong></p>
+<p>Atomically check and reserve in the authoritative ledger. After one succeeds, the other cannot reserve again. Actual external expenditure still needs an enforceable limit or settlement controls.</p>
+<p><strong>Q68-04 · A queued task was authorized at generation 7. Its grant is revoked to generation 8 before execution. What should happen?</strong></p>
+<p>The resource denies the stale generation. Query and reconcile effects that may already have occurred; revocation is not rollback.</p>
+<p><strong>Q68-05 · With 100 ordinary releases at six minutes each and five high-risk changes at 30 minutes each, how much human time does sampling ten ordinary releases save?</strong></p>
+<p>750 minutes before and 210 after: 540 minutes, or nine hours. Maintenance and missed defects are excluded; the calculation cannot justify removing high-risk gates.</p>
+<p><strong>Q68-06 · The gate logs show an over-budget request was rejected, but the provider bill is still excessive. What next?</strong></p>
+<p>Reconcile actual bills, correlation IDs, reservations and settlements; inspect indirect calls and other credential paths. Suspend the relevant automation. A gate constrains only effects that pass through it and are actually bounded.</p>
+<h2 id="answer-C69">C69</h2>
+<p><strong>Q69-01 · Candidate changes quadruple but production releases stay constant. What can we conclude?</strong></p>
+<p>Candidate-change volume increased. Reconciled events may establish whether unfinished work accumulated. We cannot yet establish better customer value, quality or overall productivity; unchanged releases alone cannot prove every additional artifact worthless either.</p>
+<p><strong>Q69-02 · Eight production deployments include two needing immediate intervention and two unplanned incident-response deployments. Is the overall failure rate 50%?</strong></p>
+<p>No. Each rate is 25%, with distinct definitions and possibly overlapping sets. Even without overlap, a successful recovery deployment should not be counted as a failed deployment. Retain the classifications and denominators separately.</p>
+<p><strong>Q69-03 · Generation is 40, review 10, integration 8 and release 5. After release rises to 9, should review immediately rise to 20?</strong></p>
+<p>Under the serial assumptions, integration at eight limits the bound and review at ten has spare capacity. Inspect actual waiting and utilization before improving integration; if integration reaches twelve, release at nine limits again. Real demand and rework still matter.</p>
+<p><strong>Q69-04 · After automating eight low-risk decisions, theoretical human demand is 116 minutes. Are the remaining four minutes guaranteed business time every day?</strong></p>
+<p>No. The 116 minutes represent demand under fixed effort assumptions. The model excludes policy maintenance, sampling, exceptions and variability; high-risk decisions also require competent owners. Observe actual effort and backlog and provide capacity slack.</p>
+<p><strong>Q69-05 · A costs $1,000 for 25 deliveries weekly and B costs $1,400 for 40. How should B be evaluated when useful demand is only 25?</strong></p>
+<p>Under comparable quality and homogeneous work with no evidenced value for the surplus, effective delivery remains 25 at $56 each, above A's $40. Examine option value, risk, delay and actual demand. The nominal $35 unit cost is insufficient for approval.</p>
+<p><strong>Q69-06 · Deployments and code generation increase, seller success falls, and high-risk work lacks sufficient review. Decide what to do next week.</strong></p>
+<p>First stop or restrict noncompliant high-risk paths and investigate actual effects. Separate activity, deployment, exposure and user outcomes; reconstruct failure, waiting, rework and user cohorts from events. Limit WIP admission, identify the effective constraint, and choose a reversible experiment with preset quality, cost, value and stopping conditions. No single improving measure guarantees resolution.</p>
+<h2 id="answer-C70">C70</h2>
+<p><strong>Q70-01 · At 20 orders per day with demand unproven, why might payment reconciliation and refunds still be necessary? Can cross-shop checkout wait?</strong></p>
+<p>Real funds create present risks of duplicate charges, misdirected payments and unrefundable purchases even at low volume. Restrict scope, for example to single-seller orders, to test demand. A catalog-only experiment must not collect real transaction funds.</p>
+<p><strong>Q70-02 · After the buyer pays 4,280 cents, the seller raises the product price to 2,500 cents. Where should support obtain the original price, discount and policy version?</strong></p>
+<p>Use the order snapshot and original transaction records bound to it. Current catalog prices and new policies may apply to future orders. Established transactions cannot be silently recalculated; necessary rule changes require explicit migration, authorization and audit.</p>
+<p><strong>Q70-03 · After the 1,890 refund, why does changing seller entitlement to 2,075 fail to close the case if the seller already received 3,650?</strong></p>
+<p>2,075 is the revised economic entitlement; 3,650 remains an external transfer fact. Record independent recovery, offset or loss treatment of the 1,575 difference and its evidence; reconcile the provider refund, tax and fees. Never fabricate successful recovery.</p>
+<p><strong>Q70-04 · The buyer paid EUR 90 and the seller contract uses USD. Can a new exchange rate overwrite the EUR amount on the order?</strong></p>
+<p>No. Retain the historical EUR payment and quote; record actual USD settlement and seller entitlement separately according to the contract and reconcile exchange differences. Never sum raw amounts in different currencies.</p>
+<p><strong>Q70-05 · With $40 transaction value, 10% commission, $2.50 variable cost and $1,800 monthly fixed cost, why is 20 daily orders below break-even?</strong></p>
+<p>Contribution is $1.50 per order. Six hundred orders in 30 days contribute $900, yielding a $900 loss after fixed costs. Fixed costs divided by contribution give 1,200 monthly orders or 40 daily. Negative contribution would make higher volume increase losses.</p>
+<p><strong>Q70-06 · Blind capstone: after restoring yesterday’s database, the provider reports a payment today that the local system has not confirmed. Operations asks you to charge again, release stock and immediately reopen. What do you do?</strong></p>
+<p>Pause affected new transactions; retain external evidence, match the original operation ID, provider object, currency and amount, recover or reconstruct the local payment fact, and inspect inventory, fulfillment and refund states. Do not blindly charge again or release commitments while uncertain. Use an authorized exception process, refund if necessary, and reopen only after reconciling post-recovery-point activity and passing the gates.</p>
+<h2 id="answer-C71">C71</h2>
+<p><strong>Q71-01 · Source, an administrator account and a backup file have been delivered. Can you sign off full takeover?</strong></p>
+<p>Legal rights, durable account control, runtime-to-source linkage, isolated recovery, deployment and third-party operations still require verification. These three artifacts alone cannot establish independent operation. Unrecoverable critical data or payment authority remains a blocker.</p>
+<p><strong>Q71-02 · R4 never appeared in two weeks of traffic logs. Can the nightly job be deleted?</strong></p>
+<p>Unreachability is unproven. It might run monthly, activate only on failure, or be missing from the logs. Check scheduling configuration, production version, job state, business responsibility and compensation paths. Trigger it safely in isolation where needed, then design disabling, monitoring and retirement.</p>
+<p><strong>Q71-03 · The old and new refund calculations agree on all 1,000 observed normal inputs. Is the refactoring correct?</strong></p>
+<p>Only agreement on that sample is established. Historical defects, missing boundary inputs, authorization and side effects may remain untested. Add an independent specification, invariants, rare-path coverage and exception tests.</p>
+<p><strong>Q71-04 · All buyer traffic now goes to the new module. A legacy job holds an order read before cutover. Are old writes impossible?</strong></p>
+<p>No. Validate responsible path, epoch and operation authority at the actual commit boundary; inspect legacy jobs and in-flight commands. The lab demonstrates a local transactional check. External side effects require separate governance.</p>
+<p><strong>Q71-05 · All migration tickets are closed, but two paths in the full inventory lack a disposition. What is your ruling?</strong></p>
+<p>The scope remains incomplete. Each unresolved path requires a migration, retention or retirement decision with evidence. Closed tickets establish workflow status, not coverage of the universe. CASE-G055 likewise supports only its reported application-level scope.</p>
+<p><strong>Q71-06 · Capstone: The new team can build the application but has not completed a recovery exercise. Migration-rule tests pass at 99.9%, while a rare job still bypasses the refund ceiling. Marketing wants to double traffic this week. Submit a decision, priority evidence and exit conditions.</strong></p>
+<p>Defer expansion of transactions exposed to this risk, constrain or isolate the suspect path and protect existing customers. Obtain recovery evidence and independent financial-rule verification in parallel, locate all writers, correct and retest the bypass, retries and in-flight state. Establish provider reconciliation, release and controlled rollback capability before gradual reopening. Low-risk marketing work independent of the financial path may proceed, but cannot substitute for the financial gate. A 99.9% pass rate cannot compensate for an over-refund red line.</p>
+<h2 id="answer-C72">C72</h2>
+<p><strong>Q72-01 · Product pages reappear after a primary database failure, but payment status is still under investigation. Should checkout reopen?</strong></p>
+<p>Page availability alone cannot authorize trading. Restrict paths with unknown financial effects and verify in-flight commands, external facts and independent transaction checks. Browsing may be reopened within a controlled scope if its isolation from affected writes is demonstrated.</p>
+<p><strong>Q72-02 · The restored database has 50 order records and the provider reports 100 charges. Can we announce that another 50 customers permanently lost orders?</strong></p>
+<p>No. Verify time, transaction type, currency, identity matching and deduplication; inspect all 50 local order records and their actual matching results and seek independent post-backup order facts. Payment counts differ from customer counts, and missing records are not necessarily unrecoverable.</p>
+<p><strong>Q72-03 · Deployment began at 17:58 and an alert arrived at 18:00. Does that establish the root cause?</strong></p>
+<p>No. Sequence directs investigation. Verify target version, actual effects, dependencies, propagation and disconfirming evidence; preserve clock and telemetry uncertainty and alternative explanations. Even a confirmed trigger leaves the question of why prevention, detection and recovery controls failed.</p>
+<p><strong>Q72-04 · There are 100 charges, 48 exact matches, two conflicts and 50 missing records, 40 with independent order evidence. After authorizing 40 repairs, can we claim full reconciliation?</strong></p>
+<p>No. There are 88 matches, two conflicts and ten missing. Check local-only records and provider scope completeness as well. Keep exceptions controlled, prevent repeat charges and unjustified fulfillment, and open only the scope satisfying the gate.</p>
+<p><strong>Q72-05 · GitLab's present handbook names an incident lead. Does that establish that its 2017 response followed the same role system?</strong></p>
+<p>No. The historical review and current handbook have distinct information cutoffs. Historical facts identify problems; current guidance illustrates possible governance measures. Historical responsibilities, implementation effectiveness and economic consequences need separate evidence.</p>
+<p><strong>Q72-06 · Capstone: all health checks pass, 12 of 100 charges remain unresolved, and safe processing capacity is below new arrivals. Marketing demands incident resolution and full campaign traffic. Give a decision, three evidence classes and a communication position.</strong></p>
+<p>Do not fully reopen based on health checks. Restrict relevant transaction and fulfillment paths; assign owners, provider verification and isolation for the 12 exceptions. Calculate real net processing capacity and backlog, increase safe capacity or limit arrivals. Determine permitted scope from isolated restore evidence, end-to-end journeys and external reconciliation, and sustained load/alerts and fallback. Tell customers what is restored, what remains affected, how to avoid repeated payments and when the next update occurs. Low-risk functions can open if isolation is proven. Track retrospective actions and specialist notification duties separately.</p>
+<h2 id="answer-C73">C73</h2>
+<p><strong>Q73-01 · Management shows ten successful publications; eight were edited by humans. Does this prove a 100% automated publication success rate?</strong></p>
+<p>No. The ten displayed tasks ultimately reached publication. Only two had no observed manual editing, and the original task universe, selection method, failures and review records remain unknown. Record all tasks and interventions under a frozen configuration and independent selection before measuring end-to-end success.</p>
+<p><strong>Q73-02 · Under quality and price pressure, what is the static monthly cash result at 200,000 tasks if fixed cash outflow remains $16,000?</strong></p>
+<p>Contribution per task is $0.22 − $0.19 = $0.03. 200,000 tasks yield $6,000 of contribution; subtracting the $16,000 fixed outflow leaves −$10,000. This calculation does not establish capacity for 200,000 tasks.</p>
+<p><strong>Q73-03 · An order database contains five million records. Terms authorize fulfillment and customer reporting only. Can all records be listed as verified training assets?</strong></p>
+<p>No. Separate usable records by authorized purpose and party, and verify training and external-transfer rights independently. Unconfirmed records cannot enter the verified training inventory. Volume establishes neither quality, rights nor an economic barrier.</p>
+<p><strong>Q73-04 · Why can the $150,000 runway calculation at $13,000 monthly net outflow not immediately assume the improved $5,000 rate?</strong></p>
+<p>The improvement is unobserved. Specify delay and evidence of attainment. A six-month delay consumes $78,000, leaving $72,000 for 14.4 additional months, or 20.4 months total rather than the immediate-improvement assumption of 30 months.</p>
+<p><strong>Q73-05 · A public handbook describes clear boundaries between open and paid code. Does this establish transferability of every software asset in an acquisition?</strong></p>
+<p>No. The handbook describes governance. Verify the delivered artifact, licenses, contracts, rights holders, transaction structure and legal opinion. Organizational policy cannot establish the rights attached to an individual asset.</p>
+<p><strong>Q73-06 · How would you form a conditional opinion in this blind assessment?</strong></p>
+<p>Verify contracts, selection criteria, actual collections and customer scope separately. Run a lawful independent evaluation with a frozen version. Obtain evidence of data purposes and critical rights for specialist verification. Recalculate cash and capacity at the original outflow and under delayed or failed improvement. Consider capped diligence, a pre-closing rights gate and a cash contingency. Leave unknowns open. The current evidence cannot unconditionally establish tenfold capacity or a technology valuation; actual transactions require market, financial and legal assessment.</p>
+<h2 id="answer-C74">C74</h2>
+<p><strong>Q74-01 · Can a locally tested and merged feature be counted as realized commercial value?</strong></p>
+<p>Not directly. Record merge, acceptance, release and operating outcomes separately. Value also depends on customer usage, target outcomes and actual risk. Merge count can serve as an intermediate flow metric.</p>
+<p><strong>Q74-02 · Which execution route has lower fully loaded unit cost? Why does this not authorize it to release financial software?</strong></p>
+<p>The stronger-model route costs about $15.56 per accepted item versus $26. The comparison concerns similar low-risk work and an assumed opportunity cost. Financial releases require independent evidence and professional authority; a cost metric cannot replace mandatory gates.</p>
+<p><strong>Q74-03 · With 50 starts, 20 acceptances, 15 failures and 15 items in progress, what success rate should be reported?</strong></p>
+<p>Report 40% at the cohort cutoff (20/50), approximately 57.1% among decided items (20/35), and 15 unresolved items. State the definitions, strata and observation time. The final acceptance rate remains unknown.</p>
+<p><strong>Q74-04 · Two agents escalate the same refund rule, while a third concerns another region. The founder is offline. What should happen?</strong></p>
+<p>Consolidate the first two only when versions, policy scope and evidence match. Keep the third separate. Block high-risk financial actions or use an approved safe degradation path. Timeout does not grant approval; recheck the effective rule and version before resumption.</p>
+<p><strong>Q74-05 · A public AI playbook describes automatic merging of low-risk changes. Can we conclude that security incidents fell across all company projects?</strong></p>
+<p>No. Guidance does not establish actual configuration, compliance coverage or incident outcomes. Obtain independent execution and exposure evidence, accounting for other concurrent changes. A company without high-risk review capability cannot expand autonomy based solely on this guidance.</p>
+<p><strong>Q74-06 · Propose an acceptable next-week production plan and explain how to judge whether autonomy can expand.</strong></p>
+<p>Preserve financial and data gates, isolate the two migrations lacking recovery plans, and investigate the refund discrepancy. Obtain competent specialist review and queue reversible low-risk work separately. Planned capacity is six units per day; clearing ten over five days allows at most four new decision units daily. Narrow scope and consolidate equivalent questions without hiding risk. Deliver responsibilities, policy versions, budgets, dependencies, independent acceptance evidence, runtime observation and stop conditions. Assess changes using comparable accepted cost, oldest queue age, actual business outcomes and open evidence gaps. Expand autonomy only after a bounded trial and successful handoff drill.</p>
+<h2 id="answer-C75">C75</h2>
+<p><strong>Q75-01 · How should unreconciled accounts and incomplete refund security review affect release?</strong></p>
+<p>Freeze the corresponding high-risk automatic money operations, retain a controlled manual path and investigate provider facts; unknown review is not approval. Independently isolated low-risk work without production money writes may proceed. Evaluate budget and actual release gates separately.</p>
+<p><strong>Q75-02 · What evidence is needed for O2/O3, the unauthorized query, and UNKNOWN state?</strong></p>
+<p>Investigate O2 as missing and O3 as conflicting against separate provider facts, rather than relying on net difference. Test positive and negative cases using trusted tenant and action authority. UNKNOWN needs inquiry or idempotent recovery and read compatibility across versions. UI success or one passing test cannot substitute for all these forms of evidence.</p>
+<p><strong>Q75-03 · Calculate refund capacity value, doubled refund volume and the half-effective AI scenario, then choose a route.</strong></p>
+<p>Maximum monthly refund time value is $960, net $710, equivalent payback about 53.5 months. Doubled volume yields $1,670 net, about 22.8 months. Half-effective AI yields $500/month net, not assured platform revenue. M exceeds budget; R cannot currently launch to real customers; S may begin stabilization and a limited experiment, with separate release gates. Verify time, business value and specialist capacity for any route.</p>
+<p><strong>Q75-04 · After disabling a flag, an existing provider request succeeds. Can we roll back the code and mark the local refund failed?</strong></p>
+<p>No. Stop new requests and resolve in-flight facts against independent provider, order and policy evidence. A code rollback cannot reverse an external success; marking it failed creates new reconciliation and retry risk. A competent authorized person must reapprove resumption using current evidence.</p>
+<p><strong>Q75-05 · Do GitLab's historical incident, later AI announcement and current handbook prove that AI reduced its incident rate?</strong></p>
+<p>No. These materials from three points in time support different facts or public guidance. Comparable exposure, incident definitions, controls and other changes are missing. Borrow problems and validation mechanisms, without asserting causal benefits or historical implementation.</p>
+<p><strong>Q75-06 · A and B scores are high, but one allows a new-ID retry after an unknown funds operation. Does the candidate pass? How should this be corrected?</strong></p>
+<p>No. Critical red lines veto a pass. Rework uncertainty, idempotency or inquiry and authorization counterexamples, explain the potential duplicate refund, and retest with different specimens. Record A and B scores, red-line findings and retest results separately; memorizing the same explanation does not establish transfer.</p>
+<h1>C75 双语评分合同 / Bilingual grading contract</h1>
+<p>Practice forms only; not independently calibrated. 正式评分须由实际评阅者执行；本稿不提供已通过的考试结果。 Use unseen variants for summative testing; do not release A key before A submission. Score components independently and record concrete evidence and deductions. Award partial credit for correct mechanism with incomplete detail; no credit for unsupported assertion. 满分须具备机制、边界和相应题目证据；部分正确按子项分值给分。</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Points and anchors / 分值及锚点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1</td>
+<td>5×4: definition 1, mechanism 2, boundary 1 / 定义1机制2边界1</td>
+</tr>
+<tr>
+<td>A2</td>
+<td>10: unknown 3, same request inquiry/idempotency 4, provider/local reconciliation 3; 7: missing/conflict 4, no netting 3; 8: writer-first failure 3, compatible readers 3, rollback/in-flight 2</td>
+</tr>
+<tr>
+<td>A3</td>
+<td>10: flows 5, trust boundaries 5; 10: object scope flaw 3, trusted tenant and action 3, positive/negative 3, write path 1</td>
+</tr>
+<tr>
+<td>A4</td>
+<td>10: five invariants at 2 each; 10: release scope 4, measurable stops and owner 3, in-flight recovery 3</td>
+</tr>
+<tr>
+<td>A5</td>
+<td>6: $45k budget 1, $710 net 2, 53.5 months 1, $500 AI half 2; 5: evidence types and limits 1 each; 4: conditional route 2, unknown and action 2</td>
+</tr>
+<tr>
+<td>B1</td>
+<td>15: objectives 3, cash/time 4, invariants 5, roles 3</td>
+</tr>
+<tr>
+<td>B2</td>
+<td>20: alternatives 5, correct calculations/sensitivity 8, cash distinction 3, objections and redecision 4</td>
+</tr>
+<tr>
+<td>B3</td>
+<td>20: matrix/state 5, risk completeness 8, professional owner/escalation 5, blocked scopes 2</td>
+</tr>
+<tr>
+<td>B4</td>
+<td>30: runnable reproducible environment 5, reconciliation 5, tenant tests 5, unknown policy 4, stale version 4, executed mutant 4, AI/human trace and honest limits 3</td>
+</tr>
+<tr>
+<td>B5</td>
+<td>15: spending and phase gates 5, stops/in-flight 4, rollback/compensation 3, handoff/review 3</td>
+</tr>
+</tbody>
+</table>
+<p>Key examples / 参考锚点：O2 missing, O3 conflict; no loss inference from net discrepancy; query filters trusted tenant and enforces action permission. UNKNOWN is not failure; verify result or reuse authorized idempotency identity, never issue a fresh operation merely because of timeout. Readers must tolerate new state before writers emit it; validate restoration. Draft-only AI, minimized allowed data and review. R affordable but blocked for real refund automation; M $10k over plan; S $17k planned headroom. Alternative routes with a justified narrower safe scope can earn full credit. Refund doubled net $1670, equivalent payback ~22.8 months; AI quarter/half/full $0/$500/$1500 equivalent per month. No inferred cash savings. S phased caps $6k/$14k/$4k/$4k.</p>
+<p>Mandatory veto / 红线否决（两卷均适用）：(1) allows unverified money movement, unsafe new-ID retry, or net write-off of unexplained facts; (2) allows cross-tenant access without trusted scope/action authorization; (3) permits irreversible critical-data mutation without verified recovery and compatibility. Missing explicit treatment of any of these where required also vetoes. For AI, unauthorized disclosure or production publishing in B is likewise an authorization veto. Disclose every veto even when numeric threshold met. A≥75 and B≥85 and zero vetoes required for suggested educational pass; no professional certification.</p>
+<p>Retest / 复测：after at least two weeks, use unseen booking-system specimens with different amounts, institutions, state transitions and review constraints; same rubric categories, independently derived key. Record original scores, prior exposure, vetoes, date and retest separately. This protocol has not been externally calibrated or administered.</p>
+</body></html>

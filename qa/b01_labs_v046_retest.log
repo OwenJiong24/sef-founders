@@ -1,0 +1,6 @@
+3.13.5
+L02-02 PASS {"per_item": "5.01", "aggregate": "5.00", "binary_sum": "0.30000000000000004", "decimal_sum": "0.3", "missing_is_zero": false, "boundary_cases": 5}
+L03-01 PASS {"cache_ns": [6.0, 18.0], "one_gpu_ms": 32, "ten_gpu_ms": 50, "ten_cpu_ms": 200, "speedup": [3.571, 1.818]}
+L04-02 PASS {"source_and_release_before": ["v2", "v1"], "release_after": "v2"}
+L05-02 PASS {"stable_contract": {"amount_minor": 850, "currency": "USD"}, "invalid_quotes_rejected": 2, "six_change_saving_usd": 1400}
+b01_labs exit=0

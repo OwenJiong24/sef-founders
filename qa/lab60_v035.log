@@ -1,0 +1,1 @@
+L60-02 {'candidate_1': [True, True, False, False], 'candidate_2': [False, True, False, True], 'expected': [False, True, False, True], 'candidate_1_pass': 2, 'candidate_2_pass': 4, 'precision_recall': [[0.4, 0.5], [0.5, 1.0]], 'cost_per_acceptance': [12.5, 7.6], 'independent_three_attempts': 0.875}

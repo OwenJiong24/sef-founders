@@ -1,0 +1,19 @@
+Base SHA256 d28e98430d0137d1ab6ed3eb1280b886a9a04cbb386ad02693534028126b1c30
+Modified original files before manifest refresh:
+CHECKPOINT.md
+START_HERE.md
+lab/b09b2b_labs.py
+lab/b11b3_labs.py
+lab/b12b1_labs.py
+lab/b13b3_labs.py
+lab/b14a1_labs.py
+lab/b14b1_labs.py
+lab/b14b2_labs.py
+lab/b14b3_labs.py
+qa/DECISIONS.md
+qa/STATE.json
+qa/STATUS.md
+qa/qa4d3_pdf_sync.py
+qa/qa4d5c_output_parity.py
+qa/qa4d5c_registered_labs.py
+No missing files; chapters, assets, appendices, registry, exports and reader unchanged.

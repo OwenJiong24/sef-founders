@@ -1,0 +1,42 @@
+{
+  "release": "0.66-QA4D3",
+  "status": "publication candidate; no final acceptance",
+  "current": [
+    {
+      "path": "reader.html",
+      "bytes": 6490688,
+      "sha256": "3f7d1d69691d6c89abcf4c6478c22a893fb7e85e4ace39b4c17f70e6c2788200"
+    },
+    {
+      "path": "exports/candidate/SEF_v0.66_candidate_ZH.pdf",
+      "bytes": 15952061,
+      "sha256": "85bca79a3f78d6d6b807fbcf32b7a0e418dea8a59e72a33fafdf3070eb92b640"
+    },
+    {
+      "path": "exports/candidate/SEF_v0.66_candidate_EN.pdf",
+      "bytes": 12086620,
+      "sha256": "5dcbbfa9b6502d696ae9971facdab4ac744cfe15fc70deab98b2821817ea7636"
+    },
+    {
+      "path": "exports/candidate/SEF_v0.66_candidate_ZH.epub",
+      "bytes": 1180557,
+      "sha256": "dd2e28b59629d0abcfb099220d7bb0b8248002c15346aa2d718e8355a32ea26f"
+    },
+    {
+      "path": "exports/candidate/SEF_v0.66_candidate_EN.epub",
+      "bytes": 1101369,
+      "sha256": "4ab66445d02d040a11b8117ae835557a08a06b37a11cd7b978d0432482fadaae"
+    },
+    {
+      "path": "exports/candidate/SEF_v0.62_answers_ZH.pdf",
+      "bytes": 736586,
+      "sha256": "d5709ef0733521e1294cd5606300015f3255833e820e4c66da6569130092b1d5"
+    },
+    {
+      "path": "exports/candidate/SEF_v0.62_answers_EN.pdf",
+      "bytes": 488112,
+      "sha256": "6c343cd661ec6b56d7acb590a3de9e71e82983f57edab5e22bfcb3955a0591a8"
+    }
+  ],
+  "historical": "Earlier PDF/EPUB candidates are retained for reproducibility, not current deliverables. PDF_QA_zh.json and PDF_QA_en.json describe v0.63 base; current validation is qa/QA4D3_PDF_VALIDATE.log and QA4D3_PDF_DIFF.log. Answer books unchanged since v0.62."
+}

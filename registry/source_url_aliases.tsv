@@ -1,0 +1,5 @@
+canonical_id	alias_id	url
+SRC-011	SRC-126	https://www.postgresql.org/docs/18/transaction-iso.html
+SRC-018	SRC-096	https://about.gitlab.com/blog/path-to-decomposing-gitlab-database-part1/
+SRC-036	SRC-097	https://www.postgresql.org/docs/18/ddl-constraints.html
+SRC-036	SRC-125	https://www.postgresql.org/docs/18/ddl-constraints.html

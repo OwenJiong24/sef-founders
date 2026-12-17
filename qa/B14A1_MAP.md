@@ -1,0 +1,2 @@
+# C70 section map
+S01 market hypothesis, roles and launch scope (F70-01, Q70-01); S02 order snapshot and authority (K70-01, F70-02, Q70-02); S03 payment/reconciliation/refunds (K70-02/05, F70-03, Q70-03, L70-02); S04 localization and currencies (K70-03/04, Q70-04); S05 economics and GitLab quote-to-cash evidence (CASE-G054, Q70-05); S06 launch evidence and integrated exercise (Q70-06). All money figures are teaching assumptions, no production approval. Prerequisites C09/22/26/34/44/52 reviewed via existing chapter titles and mechanisms; cross-references C46/48/55/68.

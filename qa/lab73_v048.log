@@ -1,0 +1,1 @@
+L73-02 {'initial': 'BLOCK missing B', 'stale_and_unverified': 'BLOCK', 'latest_failure': 'BLOCK D', 'new_version': 'BLOCK missing A', 'all_verified': 'PASS v2', 'expiry_and_new_unverified': 'BLOCK', 'cash_usd': [-11000, -2000, -13000, 2000], 'break_even_tasks': 120000, 'review_hours': '1250/3', 'gap_hours': '530/3', 'delayed_runway_months': '102/5'}

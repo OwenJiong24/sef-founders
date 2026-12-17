@@ -1,0 +1,1 @@
+L68-02 {'decisions': {'allow': 2, 'approval': 3, 'approval_key': 1, 'budget_or_count': 1, 'duplicate': 2, 'environment': 1, 'expired': 1, 'key_conflict': 1, 'per_action_cap': 1, 'revoked_or_stale': 3, 'scope': 1}, 'effects': 2, 'spent_cents': 3000, 'generation': 8, 'active': False, 'manual_minutes_before_after_saved': [750, 210, 540]}

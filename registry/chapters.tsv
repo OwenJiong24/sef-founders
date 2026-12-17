@@ -1,0 +1,76 @@
+id	part	title_zh	title_en	target_k_ceiling	prereq	learning_outcome_zh	status
+C01	1	软件工程的十二大原理	Twelve principles of software engineering	K4		把商业问题转换为有边界的技术决策	LOCAL_QA
+C02	1	软件究竟是什么	What software is	K3	C01	区分数据、规则与实际执行	EXPANDED_B01_AUTHOR_QA_PENDING_INDEPENDENT
+C03	1	计算机如何运行软件	How computers run software	K3	C02	解释计算资源竞争与限制	EXPANDED_B01_AUTHOR_QA_PENDING_INDEPENDENT
+C04	1	从代码到运行系统	From source to running systems	K3	C02,C03	追踪源码到运行版本	EXPANDED_B01_AUTHOR_QA_PENDING_INDEPENDENT
+C05	1	抽象与计算思维	Abstraction and computational thinking	K3	C02,C04	把问题拆成可验证的组成部分	EXPANDED_B01_AUTHOR_QA_PENDING_INDEPENDENT
+C06	2	互联网如何运作	How the Internet works	K3	C03,C04	追踪请求与网络故障	EXPANDED_B02_AUTHOR_QA_PENDING_INDEPENDENT
+C07	2	浏览器与前端	Browsers and front ends	K3	C06	判断用户体验、SEO与渲染取舍	EXPANDED_B02_AUTHOR_QA_PENDING_INDEPENDENT
+C08	2	后端与业务逻辑	Back ends and business logic	K3	C04,C06,C07	识别业务规则实际执行点	EXPANDED_B02_AUTHOR_QA_PENDING_INDEPENDENT
+C09	2	API与系统通信	APIs and communication	K4	C05,C06,C08	审查接口输入输出及失败语义	EXPANDED_B02_AUTHOR_QA_PENDING_INDEPENDENT
+C10	2	云计算与基础设施	Cloud and infrastructure	K3	C03,C06,C08	区分部署资源及责任边界	EXPANDED_B02_AUTHOR_QA_PENDING_INDEPENDENT
+C11	3	编程语言基础	Programming language fundamentals	K3	C02,C05	人工追踪短程序执行	EXPANDED_B03_AUTHOR_QA_PENDING_INDEPENDENT
+C12	3	程序如何组织	Program organization	K3	C05,C11	阅读模块间协作	EXPANDED_B03_AUTHOR_QA_PENDING_INDEPENDENT
+C13	3	数据结构与算法	Data structures and algorithms	K2	C03,C11	解释复杂度与数据规模	EXPANDED_B03_AUTHOR_QA_PENDING_INDEPENDENT
+C14	3	阅读真实代码	Reading real code	K3	C08,C11,C12	跟踪输入、判断及副作用	EXPANDED_B03_AUTHOR_QA_PENDING_INDEPENDENT
+C15	4	数据与现实映射	Data modeling	K4	C02,C05,C13	设计事实及责任边界	EXPANDED_B04A_AUTHOR_QA_PENDING_INDEPENDENT
+C16	4	关系型数据库	Relational databases	K3	C15	识别数据完整性和冗余	EXPANDED_B04A_AUTHOR_QA_PENDING_INDEPENDENT
+C17	4	SQL与数据查询	SQL and querying	K3	C15,C16	阅读查询并验证业务数值	EXPANDED_B04A_AUTHOR_QA_PENDING_INDEPENDENT
+C18	4	数据库内部原理	Database internals	K3	C13,C16,C17	判断索引、锁与存储成本	EXPANDED_B04B_AUTHOR_QA_PENDING_INDEPENDENT
+C19	4	数据生命周期	Data lifecycle and governance	K4	C15,C16,C17	审查数据资产生命周期	EXPANDED_B04B_AUTHOR_QA_PENDING_INDEPENDENT
+C20	4	不同类型的数据系统	Data system families	K3	C16,C18	评价不同数据存储用途	EXPANDED_B04B_AUTHOR_QA_PENDING_INDEPENDENT
+C21	5	状态与状态机	State and state machines	K4	C02,C11,C15	推导合法状态与转换	EXPANDED_B05A_AUTHOR_QA_PENDING_INDEPENDENT
+C22	5	业务不变量	Business invariants	K4	C02,C15,C16,C21	验证资金、库存及规则	EXPANDED_B05A_AUTHOR_QA_PENDING_INDEPENDENT
+C23	5	数据库事务	Database transactions	K4	C16,C17,C21,C22	解释事务边界与外部副作用	LOCAL_QA
+C24	5	并发与竞争条件	Concurrency and race conditions	K4	C18,C21,C22,C23	识别并发错误与修复证据	EXPANDED_B05A_AUTHOR_QA_PENDING_INDEPENDENT
+C25	5	分布式系统	Distributed systems	K3	C06,C09,C23,C24	评价跨系统失败与一致性	EXPANDED_B05B_AUTHOR_QA_PENDING_INDEPENDENT
+C26	5	幂等、重试与补偿	Idempotency retries and compensation	K4	C21,C22,C23,C25	设计失败恢复与资金证据	EXPANDED_B05B_AUTHOR_QA_PENDING_INDEPENDENT
+C27	6	什么是软件架构	Software architecture	K4	C05,C08,C12,C15	阅读架构视图和决策约束	EXPANDED_B06A_AUTHOR_QA_PENDING_INDEPENDENT
+C28	6	耦合与内聚	Coupling and cohesion	K4	C05,C12,C27	评价解耦是否真实有效	LOCAL_QA
+C29	6	模块化与领域建模	Modularity and domain modeling	K4	C15,C21,C28	明确业务规则与数据的归属	EXPANDED_B06A_AUTHOR_QA_PENDING_INDEPENDENT
+C30	6	常见架构模式	Architecture patterns	K4	C25,C27,C28,C29	比较架构收益与新增成本	EXPANDED_B06B_AUTHOR_QA_PENDING_INDEPENDENT
+C31	6	设计模式与工程原则	Design patterns and principles	K3	C12,C28,C30	识别适用模式与过度抽象	EXPANDED_B06B_AUTHOR_QA_PENDING_INDEPENDENT
+C32	6	架构演进与技术债务	Evolution and technical debt	K4	C19,C28,C30	评价变更路线和可逆性	EXPANDED_B06B_AUTHOR_QA_PENDING_INDEPENDENT
+C33	7	需求工程	Requirements engineering	K4	C05,C15,C21	把商业意图转成明确规格	EXPANDED_B07A_AUTHOR_QA_PENDING_INDEPENDENT
+C34	7	从PRD到技术方案	From PRD to technical design	K4	C27,C33	建立需求与证据链	EXPANDED_B07A_AUTHOR_QA_PENDING_INDEPENDENT
+C35	7	软件开发生命周期	Software development lifecycle	K3	C33,C34	组织持续交付和反馈	EXPANDED_B07B1_AUTHOR_QA_PENDING_INDEPENDENT
+C36	7	版本控制与协作	Version control and collaboration	K3	C04,C14	核验代码变更及历史	EXPANDED_B07B1_AUTHOR_QA_PENDING_INDEPENDENT
+C37	7	构建、部署与发布	Build deployment and release	K4	C04,C10,C36	核验上线及回退能力	EXPANDED_B07B2_AUTHOR_QA_PENDING_INDEPENDENT
+C38	8	软件正确性	Software correctness	K4	C22,C33,C34	区分实现正确与业务正确	EXPANDED_B08A_AUTHOR_QA_PENDING_INDEPENDENT
+C39	8	测试分类与层级	Testing levels and types	K4	C14,C34,C38	选择适合的测试证据	EXPANDED_B08A_AUTHOR_QA_PENDING_INDEPENDENT
+C40	8	测试覆盖与局限	Test coverage and limits	K4	C13,C38,C39	判断测试结果的证明范围	EXPANDED_B08B1_AUTHOR_QA_PENDING_INDEPENDENT
+C41	8	工程审计	Engineering audit	K4	C14,C36,C39,C40	建立可重复的审计证明	EXPANDED_B08B2_AUTHOR_QA_PENDING_INDEPENDENT
+C42	8	缺陷与根因分析	Defects and root cause analysis	K4	C38,C39,C41	从事故推导制度修复	EXPANDED_B08B2_AUTHOR_QA_PENDING_INDEPENDENT
+C43	9	软件安全基本模型	Security foundations	K4	C06,C09,C27	识别资产、威胁、边界和控制	EXPANDED_B09A1_AUTHOR_QA_PENDING_INDEPENDENT
+C44	9	身份与访问控制	Identity and access control	K4	C09,C15,C43	审查端到端资源权限	EXPANDED_B09A2_AUTHOR_QA_PENDING_INDEPENDENT
+C45	9	常见应用安全风险	Application security risks	K4	C11,C17,C43,C44	识别风险并设计隔离验证	EXPANDED_B09A2B_AUTHOR_QA_PENDING_INDEPENDENT
+C46	9	密码学与敏感数据	Cryptography and sensitive data	K3	C06,C43,C44	判断安全属性及错误承诺	EXPANDED_B09B1_AUTHOR_QA_PENDING_INDEPENDENT
+C47	9	供应链与安全治理	Software supply chain security	K4	C36,C37,C43,C46	审查第三方与交付链风险	EXPANDED_B09B2a_AUTHOR_QA_PENDING_INDEPENDENT
+C48	9	隐私合规与企业责任	Privacy compliance and responsibility	K4	C19,C43,C44,C47	识别辖区责任及升级门槛	EXPANDED_B09B2b_AUTHOR_QA_PENDING_INDEPENDENT
+C49	10	软件性能	Performance	K4	C03,C13,C18	解释性能测量与负载	EXPANDED_B10A1_AUTHOR_QA_PENDING_INDEPENDENT
+C50	10	容量规划与扩展	Capacity and scaling	K4	C10,C20,C25,C49	判断扩容方案与边际成本	EXPANDED_B10A2a_AUTHOR_QA_PENDING_INDEPENDENT
+C51	10	可观测性	Observability	K4	C09,C37,C49,C50	核验运行与故障位置	EXPANDED_B10A2b_AUTHOR_QA_PENDING_INDEPENDENT
+C52	10	可靠性与故障恢复	Reliability and recovery	K4	C19,C25,C49,C51	从业务损失推导可靠性目标	EXPANDED_B10B1_AUTHOR_QA_PENDING_INDEPENDENT
+C53	10	生产环境运营	Production operations	K4	C37,C42,C51,C52	制定恢复路径与实证演练	EXPANDED_B10B2_AUTHOR_QA_PENDING_INDEPENDENT
+C54	11	软件生产的经济学	Economics of software production	K4	C32,C35,C49	评价工程资源的经济性	EXPANDED_B11A1_AUTHOR_QA_PENDING_INDEPENDENT
+C55	11	技术投资决策	Technology investment decisions	K4	C32,C50,C54	在不确定性中分期投资	EXPANDED_B11A2_AUTHOR_QA_PENDING_INDEPENDENT
+C56	11	自研、购买与开源	Build buy and open source	K4	C47,C54,C55	比较服务与自有资产	EXPANDED_B11B1_AUTHOR_QA_PENDING_INDEPENDENT
+C57	11	技术债务经济学	Economics of technical debt	K4	C32,C54,C55	比较偿债与新功能机会成本	EXPANDED_B11B2_AUTHOR_QA_PENDING_INDEPENDENT
+C58	11	技术资产与企业价值	Technology assets and enterprise value	K4	C19,C48,C54,C56,C57	评价资产质量和收购风险	EXPANDED_B11B3_AUTHOR_QA_PENDING_INDEPENDENT
+C59	12	大语言模型基本原理	Large language model foundations	K3	C03,C11,C13,C49,C50	理解生成概率与限制	EXPANDED_B12A1_AUTHOR_QA_PENDING_INDEPENDENT
+C60	12	AI如何理解和生成代码	AI and code generation	K3	C14,C39,C59	区分生成、执行与证据	EXPANDED_B12A2_AUTHOR_QA_PENDING_INDEPENDENT
+C61	12	Agent与Harness	Agents and harnesses	K4	C09,C44,C60	明确代理工作边界	EXPANDED_B12B1_AUTHOR_QA_PENDING_INDEPENDENT
+C62	12	AI软件工程的失效机制	AI engineering failure modes	K4	C40,C41,C59,C61	识别共同失效与验证策略	EXPANDED_B12B2_AUTHOR_QA_PENDING_INDEPENDENT
+C63	12	AI产品的工程化	Engineering AI products	K4	C20,C49,C59,C61,C62	设计AI产品的成本与风险评估	EXPANDED_B12B3_AUTHOR_QA_PENDING_INDEPENDENT
+C64	13	AI工程团队组织设计	AI engineering team design	K4	C35,C43,C61,C62	建立可审计组织职责	EXPANDED_B13A1_AUTHOR_QA_PENDING_INDEPENDENT
+C65	13	上下文与组织记忆	Context and organizational memory	K4	C19,C36,C60,C64	保持跨会话连续性	EXPANDED_B13A2_AUTHOR_QA_PENDING_INDEPENDENT
+C66	13	多Agent协作	Multi-agent collaboration	K4	C24,C28,C64,C65	控制并行产出的协调代价	EXPANDED_B13B1_AUTHOR_QA_PENDING_INDEPENDENT
+C67	13	对抗性审计与独立验证	Adversarial audit and independent verification	K4	C41,C62,C64,C66	评价审计增益及风险	EXPANDED_B13B2_AUTHOR_QA_PENDING_INDEPENDENT
+C68	13	工程治理与自动化授权	Engineering governance and delegation	K4	C37,C44,C47,C64,C67	明确自动操作与人工责任	EXPANDED_B13B3_AUTHOR_QA_PENDING_INDEPENDENT
+C69	13	工程生产力与组织瓶颈	Engineering productivity and constraints	K4	C49,C54,C66,C68	衡量结果与瓶颈迁移	EXPANDED_B13B4_AUTHOR_QA_PENDING_INDEPENDENT
+C70	14	从零构建电商平台	Building a marketplace from zero	K4	C09,C22,C26,C34,C44,C52	综合验证双边平台	EXPANDED_B14A1_AUTHOR_QA_PENDING_INDEPENDENT
+C71	14	接管遗留软件	Taking over legacy software	K4	C32,C41,C47,C58	制定低风险接管路径	EXPANDED_B14A2_AUTHOR_QA_PENDING_INDEPENDENT
+C72	14	严重系统事故调查	Investigating a major outage	K4	C42,C51,C52,C53	从证据到恢复与治理	EXPANDED_B14A3_AUTHOR_QA_PENDING_INDEPENDENT
+C73	14	评估技术创业公司	Evaluating technology ventures	K4	C55,C56,C58,C63	完成可追溯技术投资判断	EXPANDED_B14B1_AUTHOR_QA_PENDING_INDEPENDENT
+C74	14	管理AI原生软件企业	Managing an AI-native software business	K4	C63,C64,C65,C66,C67,C68,C69	综合设计人机混合工程组织	EXPANDED_B14B2_AUTHOR_QA_PENDING_INDEPENDENT
+C75	14	毕业案例：技术战略决策	Capstone technical strategy decision	K4	C70,C71,C72,C73,C74	独立与AI辅助两轨毕业考核	EXPANDED_B14B3_AUTHOR_QA_PENDING_INDEPENDENT

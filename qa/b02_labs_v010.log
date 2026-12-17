@@ -1,0 +1,6 @@
+3.13.5
+L06-01 PASS {"same_client_observation": "timeout", "possible_prior_ledger_amounts": [0, 2400], "deduplicated_retry_amount_minor": 2400, "serial_ms": 700}
+L07-01 PASS {"shell_text": [], "static_text": ["Blue mug", "$24.00"], "price_minor": [2400, 2600], "ideal_transfer_saving_seconds": 1}
+L08-01 PASS {"role_results": ["accepted", "accepted", "forbidden"], "shipped": "policy_denied", "first_year_shared_cost_usd": 3900}
+L09-02 PASS {"effect_minor": 2400, "different_amount": "conflict", "strict_additive_compatible": false, "tolerant_additive_compatible": true}
+L10-01 PASS {"ephemeral_removed": true, "persistent_retained": true, "unsafe_cache_leak_simulated": true, "private_cache_bypassed": true, "costs_usd": [800, 630]}

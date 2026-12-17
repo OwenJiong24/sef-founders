@@ -1,0 +1,43 @@
+id	asset	source	license_status	use
+AS-001	GitLab architecture diagram	SRC-024,SRC-029	doc directory general CC BY-SA 4.0; exact artifact not acquired	link-only pending exact asset version and rights
+AS-002	GitLab Main/CI blog diagrams	SRC-018	individual image permission unverified	link-only; sample uses independently authored conceptual schematic
+AS-003	GitLab outage postmortem images	SRC-015	permission unverified	link-only
+AS-004	all Fxx SVG files	original teaching artwork	original generated for project	local inline and editable; verify visual rendering
+AS-005	Computer motherboard.jpg	https://commons.wikimedia.org/wiki/File:Computer_motherboard.jpg	CC0 (Kurt Kaiser); Commons file description checked	link only; image downloaded failed (DNS and download tool)
+AS-006	Rear of rack at NERSC data center - closeup.jpg	https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg	CC0 (Derrick Coetzee); Commons file description checked	link only; image download failed (DNS and download tool)
+AS-007	GitLab 2019 delivery transition article graphics	SRC-156	Individual image permission not verified	Link only; original F37 diagrams use synthetic examples
+AS-008	GitLab Maintenance Mode testing article images	SRC-158	Individual image permission not verified	Link only; F38/F39 original synthetic diagrams
+AS-009	GitLab 2019 testing article images	SRC-161	exact asset rights not checked	link-only; not embedded
+AS-B09A1-001	GitLab security bugs article imagery	SRC-165	exact asset rights not verified	link-only; no reproduction
+AS-B09A2-001	GitLab custom roles article imagery	SRC-167	exact asset rights not verified	link-only; no reproduction
+AS-B09A2B-001	GitLab security advisory and CERT-EU notice	SRC-173,SRC-174	external images not acquired; rights not verified	text source links only; original diagrams F45-01–03
+AS-C46-G037	GitLab 2024-06-24 Secret Push Protection article images	SRC-179	individual image rights not verified	link-only; original C46 diagrams independently authored
+AS-C47-G038	GitLab 2026-05-26 SBOM scanning article images	SRC-182	individual image rights not verified	link-only; C47 diagrams independently authored
+AS-C48-G039	GitLab terms announcement cover image	SRC-186	individual image rights not verified	link-only; original C48 diagrams independently authored
+AS-C49-G040	GitLab PostgreSQL subtransaction article figures	SRC-188	individual image rights not verified	link-only; original C49 diagrams independently authored
+AS-C50-G015	GitLab database decomposition part 2 figures	SRC-190	individual image rights not verified	link-only; original C50 diagrams independently authored
+AS-C51-G041	GitLab monitoring article screenshots	SRC-194,SRC-195	individual image rights not verified	link-only; C51 diagrams original
+AS-C52-G005	GitLab incident and AWS recovery objective illustrations	SRC-015,SRC-197	individual image rights not verified	link-only; C52 diagrams original
+AS-C53-G042	GitLab handover article images	SRC-199	individual image rights not verified	link-only; C53 diagrams original
+AS-C54-G043	GitLab prospectus artwork	SRC-012	individual image rights not verified	link-only; C54 diagrams original
+AS-C55-G012	GitLab database design retrospective artwork	SRC-018	individual image rights not verified	link-only; C55 diagrams original
+AS-C56-G044	GitLab original materials	SRC-012,SRC-202	individual image rights not verified	link-only; C56 diagrams original
+AS-C57-G045	GitLab and Fowler source materials	SRC-203,SRC-204,SRC-205	individual image rights not verified	link-only; C57 diagrams original
+AS-C58-G046	GitLab filings and IFRS overview	SRC-012,SRC-020,SRC-206	individual image rights not verified	link-only; C58 diagrams original
+AS-C59-G047	GitLab model validation and gateway diagrams	SRC-208,SRC-209	individual image rights not verified	link-only; C59 diagrams original
+AS-C60-G048	GitLab Code Suggestions contextual awareness	SRC-210	individual image rights not verified	link-only; C60 diagrams original
+AS-C61-G021	GitLab Agent Platform announcement and execution documentation	SRC-022,SRC-213	individual image rights not verified	link-only; C61 diagrams original
+AS-C62-G049	GitLab security research collaboration article and threat documentation	SRC-214,SRC-215	individual image rights not verified	link-only; C62 diagrams original
+AS-C63-G021	GitLab Duo data usage and announcements	SRC-021,SRC-022,SRC-217	individual image rights not verified	link-only; C63 diagrams original
+AS-C64-G023	GitLab product development and decision handbook	SRC-023,SRC-218,SRC-219	individual image rights not verified	link-only; C64 diagrams original
+AS-C65-G050	GitLab handbook usage and support documentation	SRC-220,SRC-221	individual image rights not verified	link-only; C65 diagrams original
+AS-C66-G027	GitLab merge trains and project pipelines	SRC-134,SRC-223	individual image rights not verified	link-only; C66 diagrams original
+AS-C67-G051	GitLab PSIRT public process and verification runbooks	SRC-224,SRC-225	individual image rights not verified	link-only; C67 diagrams original
+AS-C68-G052	GitLab current deployment and infrastructure governance documentation	SRC-227,SRC-228,SRC-229	individual image rights not verified	link-only; C68 diagrams original
+AS-C69-G053	GitLab review value-stream article and current handbook	SRC-231,SRC-232	individual image rights not verified	link-only; C69 diagrams original
+AS-C70-G054	GitLab subscription announcement and Q2C handbook images	SRC-235,SRC-236,SRC-237	individual image rights not verified	link-only; C70 diagrams original
+AS-C71-G055	GitLab rate limiting retrospective and migration documentation images	SRC-238,SRC-239,SRC-240	individual image rights not verified	link-only; C71 diagrams original
+AS-C72-G005	GitLab historical postmortem and current incident handbook images	SRC-015,SRC-241,SRC-242	individual image rights not verified	link-only; C72 diagrams original
+AS-C73-G046	GitLab prospectus, 10-K and handbook images	SRC-012,SRC-020,SRC-202,SRC-243	individual image rights not verified	link-only; C73 diagrams original
+AS-C74-G021	GitLab announcement and handbook images	SRC-022,SRC-023,SRC-219,SRC-244	individual image rights not verified	link-only; C74 diagrams original
+AS-C75-G005	GitLab historical review, announcement and current handbook	SRC-015,SRC-022,SRC-023,SRC-219	individual image rights not verified	link-only; C75 diagrams original

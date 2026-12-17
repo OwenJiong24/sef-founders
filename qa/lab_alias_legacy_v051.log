@@ -1,0 +1,8 @@
+L15-02 PASS [(1, 2), (2, 0)]
+L16-02 PASS duplicate rejected
+L17-02 PASS (3, 2, 5, 2.5)
+L18-02 PASS ('SCAN t', 'SEARCH t USING COVERING INDEX ix (k=?)')
+L19-02 PASS (9,)
+L20-02 PASS ({'price': 120}, {'price': 100})
+L26-03 PASS [0, 0]
+7 micro-labs passed

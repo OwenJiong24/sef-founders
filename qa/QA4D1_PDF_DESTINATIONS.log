@@ -1,0 +1,3 @@
+zh {'exact chapter label': 1003, 'appendix/capstone label': 8, 'tight rectangle resolved': 12}
+en {'exact chapter label': 1003, 'appendix/capstone label': 8, 'tight rectangle resolved': 12}
+All 2022 labels match bookmark destinations; 24 wide extraction collisions resolved using exact annotation rectangles. This does not test every PDF viewer.

@@ -1,0 +1,32 @@
+LOG_DIR /tmp/sef71_fresh_logs
+L58-02 lab/b11b3_labs.py 0 True
+L59-02 lab/b12a1_labs.py 0 True
+L60-02 lab/b12a2_labs.py 0 True
+L61-02 lab/b12b1_labs.py 0 True
+L62-02 lab/b12b2_labs.py 0 True
+L63-01 lab/labs.py 0 True
+L63-02 lab/b12b3_labs.py 0 True
+L64-02 lab/b13a1_labs.py 0 True
+L65-02 lab/b13a2_labs.py 0 True
+L66-01 lab/labs.py 0 True
+L66-02 lab/b13b1_labs.py 0 True
+L67-01 lab/labs.py 0 True
+L67-02 lab/b13b2_labs.py 0 True
+L68-02 lab/b13b3_labs.py 0 True
+L69-01 lab/labs.py 0 True
+L69-02 lab/b13b4_labs.py 0 True
+L70-02 lab/b14a1_labs.py 0 True
+L71-02 lab/b14a2_labs.py 0 True
+L72-02 lab/b14a3_labs.py 0 True
+L73-02 lab/b14b1_labs.py 0 True
+L74-02 lab/b14b2_labs.py 0 True
+L75-02 lab/b14b3_labs.py 0 True
+LAB_TREE_SHA256 3232fbd85efdc8f707170aa200a31e5588d6c9583cf0790aaba1e20e97194470
+REGISTERED_ID_COMMANDS 22 / 22
+javac -version 0 javac 21.0.12.1
+ 
+javac lab/CancelSpecimen.java 0  
+java CarrierSpecimen 0 PASS flat=500 weight=1100
+ 
+java CancelSpecimen 0 PASS boundary, owner, shipped, negative elapsed
+ 

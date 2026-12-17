@@ -1,0 +1,121 @@
+id	case_id	claim_zh	evidence_status	sources	boundary
+CL-001	CASE-G005	2017年1月31日主数据库数据被误删除，托管服务长时间中断，部分数据无法恢复	checked	SRC-015	公司复盘；不推断全部客户或收入损失
+CL-002	CASE-G005	该复盘指出日常备份未正常工作且恢复依赖其他数据副本	checked	SRC-015	历史事故配置非现行配置
+CL-003	CASE-G012	数据库工作组2021年比较水平分片与功能分解；目标包含10M DAU与自托管复杂度	checked	SRC-016	目标不是实际DAU
+CL-004	CASE-G015	工作组记录2022-07-02完成Main与CI分解；随后称稳定、余量改善	checked	SRC-016,SRC-018	公司观测描述，未独立验证量化收益
+CL-005	CASE-G016	工程博客列出跨库join检测、跨库事务检测和生产查询指标	checked	SRC-018	不是所有风险都检测得到
+CL-006	CASE-G014	拆分公告预期容量约增至2倍	checked	SRC-017	预测而非实测
+CL-007	CASE-G013	IPO于2021-10-18完成，净募资约654.6M美元（扣承销费用，未扣递延发行费用）	checked	SRC-027	不能推断分解项目资金来源
+CL-008	CASE-G021	GitLab于2026-01-15宣布Duo Agent Platform GA	checked	SRC-022,SRC-020	发布不代表采用率或成功
+CL-009	CASE-S001	Shopify公开描述模块化单体路线及2020后续调整	checked	SRC-025,SRC-026	非通用架构处方
+CL-010	CASE-G014	2022-06-02公告拟7月2日拆库，预期最长两小时服务中断；公开跨团队演练及渐进部署	checked	SRC-017	计划不等于实际停机；演练为公司报告
+CL-011	CASE-G007	2018年10月11日公司回顾称Gitaly达到v1.0后，GitLab.com在9月初关闭worker fleet的Git NFS挂载	opened_company_report_replacement	SRC-246	公司回顾，仅GitLab.com worker fleet的Git访问；不证明全部部署迁移或隔离因果收益；SRC-019原文仍重定向，旧主张见QA2F。
+CL-012	CASE-G018	2023年公司公告Duo Code Suggestions正式可用	source_anchor_checked	SRC-046	公告不证明用户采用
+CL-013	CASE-G019	2024-08-22公司宣布Duo Enterprise正式可用	source_anchor_checked	SRC-047	与5月公告分开，非业绩证据
+CL-014	CASE-G020	GitLab 18.7发布文章描述AI自动化功能	source_anchor_checked	SRC-048	产品版本公告非内部人员调度证据
+CL-015	CASE-G023	现行产品流程说明产品、工程、设计合作与发现、交付过程	source_anchor_checked	SRC-023,SRC-049	现行流程不能证明早年执行方式
+CL-016	CASE-G003	2015-12-14文章回顾GitLab 8.0将独立CI应用集成至主产品	opened_checked	SRC-055	公司产品文献；不证明实际客户节约量
+CL-017	CASE-G003	2015文章描述Runner执行构建并回传结果，构建可与提交/合并请求关联	opened_checked	SRC-055	当年描述不等同现代所有执行器能力
+CL-018	CASE-G007	Gitaly v0.6.0项目说明将Git仓库操作通过RPC处理并以大型实例性能为目标	search_checked	SRC-058	目标不等于已达成效果
+CL-019	CASE-G007	现行Gitaly文档描述高层RPC协调Git仓库存储与获取	search_checked	SRC-059	现行能力不等同2018完成状态
+CL-020	CASE-G024	2016回顾记录GitLab 7.14以feature flag推出早期组件，8.0成为必要组件	opened_checked	SRC-068	回顾性自述，不是独立性能测量
+CL-021	CASE-G024	8.2围绕Git LFS与CI artifacts的文件传输需求，工程贡献者发现重复工作并合并实现	opened_checked	SRC-068	内部预算及完整组织调度未知
+CL-022	CASE-G024	8.3将HTTP请求经Workhorse路由，8.4与8.5功能复用该能力	opened_checked	SRC-068	未量化收入、故障率或性能改善
+CL-023	CASE-G024	文章结尾仍指出认证授权技术债及缓冲问题，并希望扩大贡献者范围	opened_checked	SRC-068	当时公开作者观点，非今日状态
+CL-024	CASE-G025	2017-05-02 GitLab文章描述issue组织产品讨论、MR组织代码讨论，产品、设计、工程参与	opened_checked	SRC-089	公司同期自述，不保证无例外
+CL-025	CASE-G025	2020-10-13文章指出assignee被同时用于作者/审查者，难以识别角色及进度；更新说明功能改至13.7	opened_checked	SRC-090	文章发布日期不等于正式发布日；计划描述与后来版本记录区分
+CL-026	CASE-G025	GitLab后续文章确认13.7添加merge request reviewers	search_checked	SRC-095	不证明真实采用量或节省工时
+CL-027	CASE-G026	分解回顾描述CI对项目和命名空间依赖，保留必要列镜像并周期检查修复差异	checked	SRC-096,SRC-101	公司公开工程文章；不推断收益或当前运行细节；现行镜像表文档禁止将最终一致镜像作为授权决策最终依据，非2022实现证据
+CL-028	CASE-G026	分解后普通外键不跨服务器；GitLab采用异步关联清理	checked	SRC-096,SRC-100	适用延迟一致性；不推广到强资金不变量
+CL-029	CASE-G026	现行数据库审查指南要求旧表加外键前处理孤儿记录并审查查询与迁移证据	checked_current_only	SRC-102	现行指导非2022年实际组织执行证据
+CL-030	CASE-G005	2017复盘指出测试环境存储速度是恢复瓶颈，借助测试数据副本恢复	checked	SRC-015	仅描述历史恢复路径；不推断收入影响
+CL-031	CASE-G005	2017复盘记载公开恢复进展及对外沟通	checked	SRC-015	具体人员调度及客户留存未知
+CL-032	CASE-G027	2019年6月20日12.0发布材料列出Merge Trains	search_checked	SRC-131	产品公告不是实际使用率证据
+CL-033	CASE-G027	GitLab年度回顾转载2019-07-22发布消息，列出12.1并行合并列车	QA2F_opened_alternative_primary	SRC-245	原SRC-132重定向保留；不推断实际节省时长
+CL-034	CASE-G027	公司回顾称12.0发布后内部使用并收集反馈	search_checked	SRC-133	自述；人员、预算和因果收益未知
+CL-035	CASE-G028	工单描述计划维护失败后副本损坏，查询转主库且站点出现500	opened_checked	SRC-136	公司WIP工单；不推断确切根因
+CL-036	CASE-G028	工单讨论连接池争用和请求积压，并质疑主库机器过载证据	opened_checked	SRC-136	候选解释非独立根因确认
+CL-037	CASE-G028	工单提出逐副本维护、测试脚本及第二人审查等问题	opened_checked	SRC-136	提问不是整改完成证据
+CL-038	CASE-G029	MR !121520于2023-05-23提出模块化单体设计文档，描述降低现有紧耦合的方向	opened_checked	SRC-141	Overview lines 34–48; proposal only
+CL-039	CASE-G029	MR链接先前讨论并有风险审查清单	opened_checked	SRC-141	Overview lines 48–53; not proof all checks performed
+CL-040	CASE-G029	现行Handbook描述明确边界及在收益明确时独立部署的演进目标	search_checked_reference	SRC-142,SRC-143	Live policy, no historical inference
+CL-041	CASE-G012	工作组记录2021-03-15成立、2022-07-18结束，横向分片和垂直分解验证列在退出条件表	reopened_checked	SRC-016	Attributes and Exit Criteria; retrospective record, not proof all details available at inception
+CL-042	CASE-G015	2022-08-04文章回顾单主写入约束以及Main和CI两个独立数据库迁移完成	reopened_checked	SRC-018	How it began and introduction; company report, not application microservices evidence
+CL-043	CASE-G030	2020-11-03文章记载访谈开发者、SRE、DevOps，并组织客户SIG进行告警设计的个别任务测试	opened_checked	SRC-146	Validating the problem / solution; company report, no independent effect size
+CL-044	CASE-G030	文章描述在既有问题单、MR与部署能力上补齐告警接收与事故升级	opened_checked	SRC-146	What’s changed / Validating the problem; no complete technical specification
+CL-045	CASE-G003	2015年12月14日文章描述CI从8.0起集成并通过仓库YAML与Runner执行，在MR和提交界面显示构建状态	checked	SRC-055	公司历史技术介绍，不推断所有安装迁移、实际审查制度或量化收益
+CL-046	CASE-G003	2015年6月8日公司文章回顾并说明将UI定义CI作业改为仓库根目录YAML配置的方案及兼容迁移计划	opened_company_report_replacement	SRC-247	当时的设计和迁移计划，不证明全部部署完成；5月6日SRC-149原文仍重定向，旧主张见QA2F。
+CL-047	CASE-G031	公司2019年10月3日文章称GitLab.com在2019年5月约部署7次，8月35次	opened_checked	SRC-156	The results; company report, no independent causal or financial inference
+CL-048	CASE-G031	文章描述先利用现有基础设施自动化发布，再推进Kubernetes迁移；专门Delivery团队及开发者验证参与	opened_checked	SRC-156	Our unique approach / Our new method; not present-day policy or all alternatives
+CL-049	CASE-G032	2021-03-17公司文章称维护模式影响多个产品阶段，团队先优先执行人工验证并将部分自动化推迟	opened_checked	SRC-158	Why was testing this feature hard?；未推断全部行为正确
+CL-050	CASE-G032	文章称向13个阶段发讨论请求，每阶段征询三个优先功能，产品经理与工程师参与测试和文档	opened_checked	SRC-158	Crowdsourcing discussion; company self-report, not measured outcome
+CL-051	CASE-G033	访谈报告测试运行约一小时，提出半小时目标及增加运行资源、去重等方向	checked	SRC-161	公司访谈；目标不是达成结果
+CL-052	CASE-G033	现行文档说明不健康测试的隔离、调查与责任流程	checked	SRC-162	仅现行指导，不能证明2019年的实施
+CL-053	CASE-G016	2022-08-04回顾记载例外清单、新违规门禁、查询监测万分之一采样，以及原型工作拆分给相关团队	opened_checked	SRC-018	公司自述；采样覆盖与独立因果收益未知
+CL-054	CASE-G005	2017-02-10复盘区分托管数据库变更丢失与Git仓库/Wiki不可用但未丢失；提出恢复流程、备份监控和责任改进	opened_checked	SRC-015	仅历史公开事实与计划；未推断全部措施完成
+CL-055	CASE-G034	当前可读公司文章区分托管服务部署修复与自托管客户更新责任	opened_checked_live	SRC-165	公司自述；非所有客户安装证据；原始历史版本未固定
+CL-056	CASE-G034	文章描述外部报告途径和内部安全团队参与	opened_checked_live	SRC-165	不证明特定历史响应时长或漏洞覆盖率
+CL-057	CASE-G035	2024文章报告15.9初版允许Guest增加代码读取并保留所述席位安排	opened_company_report	SRC-167	不推断现行计费或收入影响
+CL-058	CASE-G035	当前开发者文档描述自定义角色在基础权限上增加能力，组层级继承	opened_live_docs	SRC-168	不倒推15.9全部实现细节
+CL-059	CASE-G036	2024-06-26公告列出三个修复版本并报告三类高严重度应用问题	opened_checked	SRC-173,SRC-174	供应商报告和机构转述；不证明独立复现或实际损失
+CL-060	CASE-G036	公告记录漏洞奖励报告者及内部成员报告搜索授权问题	opened_checked_company_report	SRC-173	不推断审查时长、人员规模或成本
+CL-061	CASE-G037	GitLab在2024-06-24公告中称Secret Push Protection面向Ultimate和Dedicated客户GA，并介绍高置信度秘密阻止及流水线补充	company_report_checked	SRC-179	原文How Secret Push Protection works；不推断全覆盖或现行套餐
+CL-062	CASE-G037	公告称跨团队在关键内部项目启用该功能，并介绍例外与审计事件	company_report_checked	SRC-179	原文Audit events及Dogfooding；未知节约工时或客户效果
+CL-063	CASE-G038	2026-05-26公告描述19.0 SBOM依赖扫描GA，面向Ultimate客户；输出CycloneDX与漏洞报告	opened_company_report	SRC-182	公告第105–127、149–153行；厂商自述，不推断采用率或当前套餐
+CL-064	CASE-G038	公告说明缺少支持锁文件或依赖图时回退声明解析，覆盖降低；提出集中策略及并行迁移	opened_company_report	SRC-182	Supported languages and file formats; Configure dependency scanning once; Get started; 不推断独立准确性或治理成效
+CL-065	CASE-G039	2018公告拟采用显式接受；Web先行，计划5月23日扩展至API及Git访问。	opened_company_report	SRC-186	公告第26–38行；仅计划，不证明已实际执行或法律同意。
+CL-066	CASE-G039	当前支持手册按请求类型区分流程，含隐私中心、GitLab账户与营销数据等范围。	opened_company_guidance	SRC-187	现行公开指导；不倒推2018或推断真实完成率。
+CL-067	CASE-G040	2021年文章报告间歇性数据库停滞、CI积压及副本复现实验。	opened_company_report	SRC-188	公司公开历史报告；非现行数据库所有版本结论。
+CL-068	CASE-G040	文章比较消除子事务、消除长事务及补丁方案，并选择第一种。	opened_company_report	SRC-188	公司描述的决策；不主张普遍消除保存点。
+CL-069	CASE-G015	2022-08-04迁移回顾报告选择计划停机以降低回退复杂性；迁移实际耗时93分钟。	opened_company_report	SRC-190	公司历史报告；迁移耗时不等于所有业务不可用时间。
+CL-070	CASE-G015	公司报告迁移后两个数据库vacuum饱和度约15%；未证明整体容量恰好翻倍。	opened_company_report	SRC-190	局部观测，未独立量化整体吞吐或商业收益。
+CL-071	CASE-G041	2017年1月5日监控愿景初稿提出将内部使用的Prometheus纳入自托管产品，并连接发布与监控。	opened_company_report	SRC-194	愿景和演示不等于已交付功能。
+CL-072	CASE-G041	12.8时期公司文章描述集中日志收集与从指标图进入日志查询保留上下文，并邀请公开反馈。	opened_company_report	SRC-195	公司产品说明；无独立采纳、收益或现行支持证明。
+CL-073	CASE-G005	2017复盘报告备用库重建期间主库误删除，计划逻辑备份失败，错误邮件未送达。	opened_company_report	SRC-015	历史公司报告；当前架构与整改效果未知。
+CL-074	CASE-G005	公司报告采用约六小时前的测试快照；数据复制约18小时。	opened_company_report	SRC-015	复制耗时不等同RTO或RPO；不推断财务影响。
+CL-075	CASE-G042	2018文章描述八名生产工程师分布于三个时区，每周30分钟交接。	opened_company_report	SRC-199	历史自报；不推断当前安排。
+CL-076	CASE-G042	公司描述报告程序汇集PagerDuty、Grafana和GitLab的信息。	opened_company_report	SRC-199	不推断实际节约或可靠性增益。
+CL-077	CASE-G043	截至2020与2021年1月31日的财年研发费用分别为5936.4万和10664.3万美元；2021财年毛利13371.3万美元，两个财年毛利率约88%。	opened_sec_company_filing	SRC-012	公司历史财务披露；不等同现金支出或边际成本。
+CL-078	CASE-G043	2021年招股说明书报告平均研发人数增长87%，描述内部研发与开源社区贡献共同推进产品的策略。	opened_sec_company_filing	SRC-012	不推断社区贡献的美元价值或因果商业效果。
+CL-079	CASE-G012	工作组退出标准记录2021年春两种拆分方案的评估与PoC，并记录2022年7月2日完成Main/CI拆分。	opened_company_report	SRC-016	公司历史记录；不推断NPV或因果收益。
+CL-080	CASE-G012	2022年8月4日设计回顾称2021年8月PoC未合并，阻塞问题拆为更小的后续事项。	opened_company_report	SRC-018	回顾性公司记录；原型成本和反事实收益未知。
+CL-081	CASE-G044	2021招股书描述免费层、付费订阅、社区贡献及自托管/SaaS选项。	opened_company_report	SRC-012	历史公司披露；不推断转化或因果收益。
+CL-082	CASE-G044	现行stewardship手册区分开源代码承诺和托管服务限制。	opened_company_report	SRC-202	现行可变政策，不倒推2021实践。
+CL-083	CASE-G045	现行工程手册将债务扩散、优先级、严重程度及整改计划纳入治理。	opened_company_report	SRC-204	公开规则而非执行结果；非固定历史版本。
+CL-084	CASE-G045	跨职能手册提出60/40产能目标，40包含优化维护、安全和缺陷，允许团队差异。	opened_company_report	SRC-205	目标非实测；非债务独占配额，不推断最优性。
+CL-085	CASE-G046	2021招股说明书列出发行条件及统一平台经营叙事。	opened_company_report	SRC-012	历史披露；不归因发行价格于架构。
+CL-086	CASE-G046	FY2026年度报告描述知识产权安排、开源依赖和人员留任风险。	opened_company_report	SRC-020	公司披露；未验证个别合同、接管能力或商业因果。
+CL-087	CASE-G047	2024文章描述产品特定评估资料、模型基线及聚焦和广范围验证。	opened_company_report	SRC-208	公司历史描述；不证明独立准确率或商业收益。
+CL-088	CASE-G047	现行文档描述GitLab管理与企业自托管网关路径。	opened_checked	SRC-209	当前配置文档；不倒推2024功能或证明具体实例隔离。
+CL-089	CASE-G048	文档记录打开文件上下文从17.1特性开关，经17.2及17.4启用，到18.6普遍可用。	opened_checked	SRC-210	当前文档中的版本历史，非每个部署实测。
+CL-090	CASE-G048	现行文档描述可调整打开文件上下文设置及语言、扩展限制。	opened_checked	SRC-210	不证明实际配置或商业效果。
+CL-091	CASE-G021	2026-01-15 GA公告列出专用代理、AI目录和工作流。	opened_checked	SRC-022	历史公告，不证明实际采用率或收益。
+CL-092	CASE-G021	现行执行文档区分UI工作流CI/CD与IDE本地执行，默认分支配置控制CI运行，初始化脚本在特定沙箱之前执行。	opened_checked	SRC-213	当前文档合同，不推断GA时全部部署或安全实测。
+CL-093	CASE-G049	2025年7月31日公司文章报告外部研究者联系产品安全响应团队，缓解措施在当月公开测试前部署。	opened_checked	SRC-214	公司自述；未核独立结果。
+CL-094	CASE-G049	现行文档列举身份、沙箱、审批与检测，并区分运行环境。	opened_checked	SRC-215	当前合同；具体部署及实测效果未知。
+CL-095	CASE-G019	2024年5月16日公告介绍Duo Enterprise增值能力，正式可用计划在随后数月。	opened_checked	SRC-021	公告不是当天GA或客户采用证明。
+CL-096	CASE-G021	现行数据使用文档称AI功能按渐进增强设计，并分别描述模型子处理商与平台历史、日志的数据保留。	opened_checked	SRC-217	当前公司描述；不证明具体部署、实际降级成功或独立效果。
+CL-097	CASE-G023	现行职责手册说明一个人可承担多类职责，团队需明确责任归属。	opened_checked	SRC-218	公司治理描述；不证明具体团队实际分工。
+CL-098	CASE-G023	现行决策手册描述每项决定有指定DRI，收集输入并作出决定。	opened_checked	SRC-219	不能推断AI组织效果或覆盖法定审批。
+CL-099	CASE-G050	现行手册指导减少重复内容、明确资料所有者，并通过合并请求变更流程。	opened_checked	SRC-220	仅当前公开指导；不证明所有历史执行。
+CL-100	CASE-G050	支持团队现行流程要求尽可能链接已有文档，缺失时提出文档任务或草稿变更；核验技术准确性。	opened_checked	SRC-221	目标与流程，非独立测量的支持成本下降。
+CL-101	CASE-G027	现行产品文档描述队列前缀组合测试及前序候选失败后的重建。	opened_checked	SRC-134	产品机制不证明测试充分性或历史版本配置。
+CL-102	CASE-G027	项目现行文档称2024年6月使用列车，目前主要执行合并前检查，另要求近期完整合并结果流水线。	opened_checked	SRC-223	公司现行文档；未独立验证实际配置、执行或成效。
+CL-103	CASE-G051	现行手册描述平台分诊、GitLab审核分诊结果及按需复验，对有效且在范围内的报告记录并跟进。	opened_checked	SRC-224	公司指导；不要求每次重新复现，存在紧急提前介入及自动分诊；不证明实际执行或成效。
+CL-104	CASE-G051	现行修复验证手册规定安全工程师核验修复合并请求，并检查构建产物；其他组件及稳定分支要求有差异。	opened_checked	SRC-225	公司当前手册；不证明测试充分性、历史配置或独立效果。
+CL-105	CASE-G052	现行产品文档描述受保护环境审批门禁，默认触发者不能自行审批；审批后仍需启动部署。	opened_checked	SRC-227	功能及默认值；非所有实例实际配置。
+CL-106	CASE-G052	现行作业令牌文档描述项目允许列表和端点范围；公司基础设施变更手册对第二级数据库事项规定专家审查并要求跨团队平台领导复核。	opened_checked	SRC-228,SRC-229	产品功能与公司自身指导分别处理；不证明实际执行或历史成效。
+CL-107	CASE-G053	2025-02-20文章报告团队定义首次评审分派至合并区间，识别排队、启动、反馈及批准后延迟。	opened_checked	SRC-231	公司报告；区间非纯劳动，未独立核验改善幅度。
+CL-108	CASE-G053	现行Create手册要求管理者将MR速率和评审周期作为团队诊断信号，结合工作及其他职责解释。	opened_checked	SRC-232	当前公开指导；不能倒推历史制度或实际执行。
+CL-109	CASE-G054	2021-07-20公告计划对符合条件的新购和续订客户自8月1日起实行季度订阅核对及云许可证相关变更。	opened_checked	SRC-235	公司公告；不证明全面实施或因果收益；渠道与版本例外。
+CL-110	CASE-G054	现行Quote to Cash手册区分系统和流程所有权，提示CustomersDot与Zuora的Order对象语义不同；计费运营手册描述每日对账。	opened_checked	SRC-236,SRC-237	当前公开流程描述，非2021配置或实测执行。
+CL-111	CASE-G055	2026-07-08公司回顾称迁移初期漏17个应用限流键，影子监测中一处身份转换差异未被充分分类。	opened_checked	SRC-238	公司回顾，不是独立审计；未推断总体故障率。
+CL-112	CASE-G055	同一回顾描述三人小组及人类发布/最终审查职责；公司称6月中旬121个应用层键切至新框架，另一层仍待迁移。	opened_checked	SRC-238	仅当时所述应用层范围，不推断整个系统完成或经济收益。
+CL-113	CASE-G005	当前GitLab事故管理手册区分事件负责人、技术响应者与沟通负责人，描述反馈生命周期及解决声明责任。	opened_checked	SRC-241	当前公开指导，不能倒推2017年职责或实际执行。
+CL-114	CASE-G005	当前沟通负责人指导强调及时更新、技术角色协调及客户影响和行动。	opened_checked	SRC-242	公开治理指导，不证明具体事故沟通效果或法律合规。
+CL-115	CASE-G046	FY2026 10-K披露开源分发、外部贡献及第三方技术相关风险；开源理念说明免费与付费功能划分逻辑。	opened_checked	SRC-020	公司披露，不证明风险已发生或采用策略的因果收益。
+CL-116	CASE-G044	当前治理说明区分开源代码与托管服务范围；产品知识产权手册说明代表公司贡献第三方项目可能涉及CLA和沟通。	opened_checked	SRC-202,SRC-243	当前公开指导，不证明历史执行或个别资产权利。
+CL-117	CASE-G021	2026年1月15日GitLab宣布Duo Agent Platform正式可用，面向Premium和Ultimate的GitLab.com及自管理部署客户，描述生命周期内的Agent编排。	opened_checked	SRC-022	历史公司公告；不证明客户采用率或实际效果。
+CL-118	CASE-G023	现行产品开发流程描述验证与构建；现行决策手册定义责任人；AI辅助开发手册将审查与风险等级、实现和审查分离相联系。	opened_checked	SRC-023,SRC-219,SRC-244	当前公开指导；不能倒推历史实施或推断实际执行、事故率或财务效果。
+CL-119	CASE-G005	2017-02-10复盘报告1月31日GitLab.com中断及部分数据库变更未恢复，列出恢复及拟改进措施。	opened_checked	SRC-015	公司历史自述，不证明后续整改完成、经济损失或因果收益。
+CL-120	CASE-G023	现行产品流程与决策手册描述验证、构建及指定决策责任；2026-01-15 AI平台正式发布为另一历史截点。	opened_checked	SRC-023,SRC-219,SRC-022	不能建立2017至2026实际治理实施或AI减少事故的因果曲线。

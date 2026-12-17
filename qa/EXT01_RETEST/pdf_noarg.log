@@ -1,0 +1,2 @@
+usage: qa4d3_pdf_sync.py [-h] --output-dir OUTPUT_DIR
+qa4d3_pdf_sync.py: error: the following arguments are required: --output-dir

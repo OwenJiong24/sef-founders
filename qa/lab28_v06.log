@@ -1,0 +1,3 @@
+Direct callers failing after field-name change: 2
+Both unchanged callers pass using updated adapter
+PASS: this structural change is localized; semantic changes are not tested

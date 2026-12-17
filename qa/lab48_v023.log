@@ -1,0 +1,1 @@
+L48-02 PASS {"after_deletion": [0, 0, 0], "old_snapshot_resurrected": [1, 1, 1], "after_replay": [0, 0, 0], "other_subject_copies": [1, 1, 1], "ledger": [["U1", 6000, "restricted_accounting"], ["U2", 4000, "ordinary"]], "replay_idempotent": true, "before_confirmation": false, "after_confirmation": true}

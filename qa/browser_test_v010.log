@@ -1,0 +1,2 @@
+PASS targeted DOM-dispatch browser tests, desktop/mobile width, images, no script errors: {'chapters': 75, 'decoded': 24, 'desktopWidth': 1440, 'viewport': 1440}
+exit=0

@@ -1,0 +1,1 @@
+L45-02 {'bad_query': 'syntax_error', 'bound_shops': ['A', 'B'], 'scoped_shops': ['A'], 'raw_tags': ['b'], 'escaped_tags': [], 'literal_text': '<b>linen</b>', 'identity_only_effects': 2, 'combined_policy_effects': 1}

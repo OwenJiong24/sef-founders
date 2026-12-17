@@ -1,0 +1,22 @@
+approval_replay: exit=1
+BASELINE fresh-key replay: allow
+Traceback (most recent call last):
+  File "/tmp/tmp7h_xi656/approval_replay.py", line 64, in <module>
+    if len(sys.argv)==1 or sys.argv[1]==k: print(k,fn())
+                                                   ~~^^
+  File "/tmp/tmp7h_xi656/approval_replay.py", line 50, in lab68
+    assert execute('high-new',high,23)=='approval_key'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+reconciliation_evidence: exit=1
+BASELINE recorded event ids: [('e1',), ('e2',)]
+Traceback (most recent call last):
+  File "/tmp/tmp7h_xi656/reconciliation_evidence.py", line 69, in <module>
+    if len(sys.argv)==1 or sys.argv[1]==k:print(k,fn())
+                                                  ~~^^
+  File "/tmp/tmp7h_xi656/reconciliation_evidence.py", line 42, in lab70
+    assert db.execute('SELECT COUNT(*) FROM event').fetchone()==(5,) # accepted unique IDs plus quarantined unique IDs
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+

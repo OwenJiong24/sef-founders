@@ -1,0 +1,8 @@
+PASS viewport 1440 900 zh {'w': 1440, 'scroll': 1440}
+PASS viewport 1440 900 en {'w': 1440, 'scroll': 1440}
+PASS viewport 1440 900 both {'w': 1440, 'scroll': 1440}
+PASS viewport 390 844 zh {'w': 390, 'scroll': 390}
+PASS viewport 390 844 en {'w': 390, 'scroll': 390}
+PASS viewport 390 844 both {'w': 390, 'scroll': 390}
+PASS capstone forms, collapsed grading, mobile progress and accessible read toggle
+PASS actual Chromium offline search, mode, mark/unmark, details, zoom; origin reload/persistence not tested

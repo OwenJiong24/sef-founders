@@ -1,0 +1,32 @@
+{
+  "scope": "current batch, no earlier pass credit",
+  "passed_scripts": [
+    "lab/b01_labs.py",
+    "lab/b02_labs.py",
+    "lab/b03_labs.py",
+    "lab/b04a_labs.py",
+    "lab/b04b_labs.py",
+    "lab/b05a_labs.py",
+    "lab/b05b_labs.py",
+    "lab/b06a_labs.py",
+    "lab/b06b_labs.py",
+    "lab/b07a_labs.py",
+    "lab/b07b_labs.py",
+    "lab/b08a_labs.py",
+    "lab/b08b1_labs.py",
+    "lab/b09a1_labs.py",
+    "lab/b14b3_labs.py"
+  ],
+  "passed_with_fingerprinted_log": 10,
+  "direct_terminal_passes": [
+    "lab/b07b_labs.py",
+    "lab/b14b3_labs.py"
+  ],
+  "total": 51,
+  "remaining_unconfirmed": 36,
+  "browser_persistence": "blocked by administrator (file and intercepted HTTPS origin)",
+  "storage_logic": "passed Node VM with DOM/storage doubles",
+  "chapter_sources_unchanged": 150,
+  "scoped_source_claims_reviewed": 7,
+  "claims_pending": 113
+}

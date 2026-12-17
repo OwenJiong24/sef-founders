@@ -1,0 +1,16 @@
+baseline SHA256 ff2756777af7f180d54931cf2429bc3d26cf41fac0081fc6eb613bec91e2dab1
+baseline CRC and manifest PASS
+chapters/ changed 7
+chapters/zh/C72.md
+chapters/zh/C52.md
+chapters/en/C72.md
+chapters/en/C73.md
+chapters/en/C74.md
+chapters/en/C69.md
+chapters/en/C52.md
+lab/ changed 2
+lab/b10b1_labs.py
+lab/b14a3_labs.py
+assets/ changed 0
+
+all baseline files present; G1 unchanged

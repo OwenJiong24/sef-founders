@@ -1,0 +1,8 @@
+chapter	table	row	zh	en	author_disposition
+C28	3	4	| 2022-06-02 迁移公告 [SRC-017] | 计划拆分、预计容量、停机窗口、跨团队演练 | 实际容量翻倍、按计划恢复 |	| June 2, 2022 announcement [SRC-017] | Planned split, projected capacity, maintenance window, cross-team rehearsals | Capacity actually doubled or recovery met the schedule |	2022-06-02 = June 2, 2022; evidence cutoff/date unchanged
+C40	1	3	| 满100美元免基础运费 | 9999/10000/10001的精确美分 | 只测整数美元两端 |	| Free base shipping at $100 | Exact cents at 9,999/10,000/10,001 | Only whole-dollar endpoints |	9999/10000/10001 = 9,999/10,000/10,001 cents
+C73	1	3	| 当前 | 10000 | $0.25 | $0.15 | $12000 | −$11000 |	| Current | 10,000 | $0.25 | $0.15 | $12,000 | −$11,000 |	thousands separators; four cash contribution calculations re-evaluated
+C73	1	4	| 十倍线性 | 100000 | $0.25 | $0.15 | $12000 | −$2000 |	| Tenfold linear | 100,000 | $0.25 | $0.15 | $12,000 | −$2,000 |	thousands separators; four cash contribution calculations re-evaluated
+C73	1	5	| 质量与价格承压 | 100000 | $0.22 | $0.19 | $16000 | −$13000 |	| Quality and price pressure | 100,000 | $0.22 | $0.19 | $16,000 | −$13,000 |	thousands separators; four cash contribution calculations re-evaluated
+C73	1	6	| 经验证的流程改善假设 | 100000 | $0.25 | $0.09 | $14000 | $2000 |	| Assumed verified process improvement | 100,000 | $0.25 | $0.09 | $14,000 | $2,000 |	thousands separators; four cash contribution calculations re-evaluated
+C75	1	5	|卖家每月尝试生成400条描述，每条可节省10分钟|销售预测|待验证假设|	|400 attempted AI descriptions per month, ten minutes saved each|Sales projection|Hypothesis to test|	10 minutes = ten minutes; monthly attempts 400 unchanged

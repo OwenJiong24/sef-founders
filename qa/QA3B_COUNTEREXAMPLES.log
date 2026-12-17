@@ -1,0 +1,7 @@
+lab/b05a_labs.py 1 BASELINE repeated late notification: accepted ['late-payment', 'late-payment']
+lab/b05b_labs.py 1 BASELINE reserved: 6000
+lab/b05b_labs.py 1 BASELINE inbox columns: [(0, 'id', 'TEXT', 0, None, 1)]
+lab/b05a_labs.py 0 L21-02 PASS {'duplicate': 'no change', 'conflict': 'detected', 'unauthorized': 'denied', 'same_object_cents': 4000, 'distinct_objects_cents': 8000, 'late_state': 'C', 'late_cases': [('late-payment', 'pay-1'), ('extra-payment', 'pay-2')]}
+lab/b05b_labs.py 0 L26-02 PASS {'delivery_count': 2, 'local_effects': 1, 'parameter_conflict': True, 'local_over_capacity': 'rejected', 'inbox_payload_conflict': 'detected', 'confirmed_reserved_available': (3000, 0, 1000), 'wrong_key_negative_total': 6000}
+lab/b09a2_labs.py 0 L44-02 {'role_only_cross_store': True, 'scoped_cross_store': False, 'revoked_export': False, 'revoked_delivery': False, 'cross_requester_delivery': False, 'persisted_exports': [('allowed', 'synthetic B'), ('already-made', 'synthetic A')]}
+PASS: three baseline counterexamples reproduced; three corrected/extended lab scripts pass.

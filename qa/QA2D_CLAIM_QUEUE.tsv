@@ -1,0 +1,121 @@
+claim_id	case_id	sources	QA2A_review	next_action
+CL-001	CASE-G005	SRC-015	AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context
+CL-002	CASE-G005	SRC-015	AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context
+CL-003	CASE-G012	SRC-016	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-004	CASE-G015	SRC-016,SRC-018	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-005	CASE-G016	SRC-018	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-006	CASE-G014	SRC-017	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-007	CASE-G013	SRC-027	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-008	CASE-G021	SRC-022,SRC-020	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-009	CASE-S001	SRC-025,SRC-026	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-010	CASE-G014	SRC-017	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-011	CASE-G007	SRC-019	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-012	CASE-G018	SRC-046	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-013	CASE-G019	SRC-047	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-014	CASE-G020	SRC-048	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-015	CASE-G023	SRC-023,SRC-049	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-016	CASE-G003	SRC-055	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-017	CASE-G003	SRC-055	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-018	CASE-G007	SRC-058	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-019	CASE-G007	SRC-059	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-020	CASE-G024	SRC-068	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-021	CASE-G024	SRC-068	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-022	CASE-G024	SRC-068	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-023	CASE-G024	SRC-068	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-024	CASE-G025	SRC-089	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-025	CASE-G025	SRC-090	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-026	CASE-G025	SRC-095	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-027	CASE-G026	SRC-096,SRC-101	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-028	CASE-G026	SRC-096,SRC-100	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-029	CASE-G026	SRC-102	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-030	CASE-G005	SRC-015	AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context
+CL-031	CASE-G005	SRC-015	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-032	CASE-G027	SRC-131	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-033	CASE-G027	SRC-132	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-034	CASE-G027	SRC-133	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-035	CASE-G028	SRC-136	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-036	CASE-G028	SRC-136	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-037	CASE-G028	SRC-136	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-038	CASE-G029	SRC-141	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-039	CASE-G029	SRC-141	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-040	CASE-G029	SRC-142,SRC-143	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-041	CASE-G012	SRC-016	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-042	CASE-G015	SRC-018	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-043	CASE-G030	SRC-146	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-044	CASE-G030	SRC-146	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-045	CASE-G003	SRC-055	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-046	CASE-G003	SRC-149	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-047	CASE-G031	SRC-156	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-048	CASE-G031	SRC-156	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-049	CASE-G032	SRC-158	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-050	CASE-G032	SRC-158	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-051	CASE-G033	SRC-161	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-052	CASE-G033	SRC-162	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-053	CASE-G016	SRC-018	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-054	CASE-G005	SRC-015	AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context
+CL-055	CASE-G034	SRC-165	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-056	CASE-G034	SRC-165	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-057	CASE-G035	SRC-167	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-058	CASE-G035	SRC-168	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-059	CASE-G036	SRC-173,SRC-174	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-060	CASE-G036	SRC-173	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-061	CASE-G037	SRC-179	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-062	CASE-G037	SRC-179	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-063	CASE-G038	SRC-182	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-064	CASE-G038	SRC-182	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-065	CASE-G039	SRC-186	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-066	CASE-G039	SRC-187	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-067	CASE-G040	SRC-188	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-068	CASE-G040	SRC-188	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-069	CASE-G015	SRC-190	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-070	CASE-G015	SRC-190	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-071	CASE-G041	SRC-194	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-072	CASE-G041	SRC-195	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-073	CASE-G005	SRC-015	AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context
+CL-074	CASE-G005	SRC-015	AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context
+CL-075	CASE-G042	SRC-199	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-076	CASE-G042	SRC-199	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-077	CASE-G043	SRC-012	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-078	CASE-G043	SRC-012	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-079	CASE-G012	SRC-016	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-080	CASE-G012	SRC-018	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-081	CASE-G044	SRC-012	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-082	CASE-G044	SRC-202	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-083	CASE-G045	SRC-204	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-084	CASE-G045	SRC-205	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-085	CASE-G046	SRC-012	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-086	CASE-G046	SRC-020	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-087	CASE-G047	SRC-208	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-088	CASE-G047	SRC-209	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-089	CASE-G048	SRC-210	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-090	CASE-G048	SRC-210	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-091	CASE-G021	SRC-022	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-092	CASE-G021	SRC-213	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-093	CASE-G049	SRC-214	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-094	CASE-G049	SRC-215	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-095	CASE-G019	SRC-021	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-096	CASE-G021	SRC-217	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-097	CASE-G023	SRC-218	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-098	CASE-G023	SRC-219	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-099	CASE-G050	SRC-220	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-100	CASE-G050	SRC-221	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-101	CASE-G027	SRC-134	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-102	CASE-G027	SRC-223	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-103	CASE-G051	SRC-224	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-104	CASE-G051	SRC-225	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-105	CASE-G052	SRC-227	QA2B_AUTHOR_SOURCE_MATCH_SCOPED	independent review; see QA2B_EVIDENCE.md
+CL-106	CASE-G052	SRC-228,SRC-229	QA2B_AUTHOR_SOURCE_MATCH_SCOPED	independent review; see QA2B_EVIDENCE.md
+CL-107	CASE-G053	SRC-231	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-108	CASE-G053	SRC-232	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-109	CASE-G054	SRC-235	QA2B_AUTHOR_SOURCE_MATCH_SCOPED	independent review; see QA2B_EVIDENCE.md
+CL-110	CASE-G054	SRC-236,SRC-237	QA2B_AUTHOR_SOURCE_MATCH_SCOPED	independent review; see QA2B_EVIDENCE.md
+CL-111	CASE-G055	SRC-238	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-112	CASE-G055	SRC-238	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-113	CASE-G005	SRC-241	QA2C_AUTHOR_SOURCE_MATCH_SCOPED	QA2C_EVIDENCE.md; independent review and broader chapter context
+CL-114	CASE-G005	SRC-242	QA2B_AUTHOR_SOURCE_MATCH_SCOPED	independent review; see QA2B_EVIDENCE.md
+CL-115	CASE-G046	SRC-020	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-116	CASE-G044	SRC-202,SRC-243	PENDING_QA2_RECHECK	open source, compare factual scope/date, chapter and bilingual case narrative
+CL-117	CASE-G021	SRC-022	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-118	CASE-G023	SRC-023,SRC-219,SRC-244	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md
+CL-119	CASE-G005	SRC-015	AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context
+CL-120	CASE-G023	SRC-023,SRC-219,SRC-022	QA2D_AUTHOR_SOURCE_MATCH_SCOPED	independent review and chapter context; see QA2D_EVIDENCE.md

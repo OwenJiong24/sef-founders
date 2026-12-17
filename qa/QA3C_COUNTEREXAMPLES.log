@@ -1,0 +1,4 @@
+BASELINE L52 wrong SKU accepted
+BASELINE L72 collision raised UNIQUE constraint failed: payments.order_id
+L52-02 {"integrity": "ok", "missing_after_restore": ["B"], "release_without_snapshot": false, "release_wrong_amount": false, "release_wrong_sku": false, "release_existing_wrong_sku": false, "release_after_reconcile": true, "repeat_ok": true, "final_orders": 2, "final_cents": 11000, "time_budget_minutes": 43.2, "time_budget_consumed_pct": 23.15, "request_budget_consumed_pct": 200, "actual_recovery_point_lag_min": 18, "rpo_15_met": false, "actual_business_recovery_min": 50, "rto_45_met": false}
+L72-02 {'initial': {'match': 48, 'conflict': 2, 'missing': 50, 'local_only': 0}, 'repairs': [40, 0], 'order_collision_blocked': True, 'final': {'match': 88, 'conflict': 2, 'missing': 10, 'local_only': 0}, 'local_only_detected': True, 'snapshot_unchanged': True, 'provider_cents': 100000, 'backlog_hours': 4, 'overloaded_clearance': None, 'modeled_cost_usd': [3600, 2700]}

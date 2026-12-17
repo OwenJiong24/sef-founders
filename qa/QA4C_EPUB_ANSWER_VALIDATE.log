@@ -1,0 +1,3 @@
+en EPUB: 86 XHTML, 75 chapter IDs, 223 identical SVG, 433 answer IDs, XML and all local refs OK; answer PDF: 66 pages, all 433 question IDs, no empty-text page.
+zh EPUB: 86 XHTML, 75 chapter IDs, 223 identical SVG, 433 answer IDs, XML and all local refs OK; answer PDF: 51 pages, all 433 question IDs, no empty-text page.
+Structural candidate checks only; no EPUBCheck or full device rendering, no full-book PDF.

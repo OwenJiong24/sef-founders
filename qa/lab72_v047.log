@@ -1,0 +1,1 @@
+L72-02 {'initial': {'match': 48, 'conflict': 2, 'missing': 50, 'local_only': 0}, 'repairs': [40, 0], 'final': {'match': 88, 'conflict': 2, 'missing': 10, 'local_only': 0}, 'local_only_detected': True, 'snapshot_unchanged': True, 'provider_cents': 100000, 'backlog_hours': 4, 'overloaded_clearance': None, 'modeled_cost_usd': [3600, 2700]}

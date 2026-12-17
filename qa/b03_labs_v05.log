@@ -1,0 +1,5 @@
+3.13.5
+L11-02 PASS {"shipping_cents": [500, 0, 1500], "wrong_remote_cents": 0, "cart_totals": [8700, 3900, 4800], "shared_tag": ["handmade", "sale"]}
+L12-01 PASS {"independent_stock": [3, 10], "aliased_stock": 2, "quotes_cents": [500, 1100], "wrong_failure": 0, "explicit_failure": ["unavailable", null]}
+L13-02 PASS {"last": [[true, 1024], [true, 11]], "missing": [[false, 1024], [false, 11]], "composite_key_records": 2, "break_even_queries": 10000}
+L14-01 PASS {"untrusted_field_found_order": true, "trusted_identity_found_order": false, "boundary_48h": true, "after_boundary": false, "override_changes_eligibility": true}

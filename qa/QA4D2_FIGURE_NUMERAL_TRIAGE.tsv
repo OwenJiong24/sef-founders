@@ -1,0 +1,20 @@
+figure	disposition	scope
+F05-02	0 / zero; failure semantics match	author numeral-label triage only
+F13-01	5 / five comparisons; same scan	author numeral-label triage only
+F15-02	digits attached to English words; 5000,7000,2x,10000,14000 match	author numeral-label triage only
+F33-01	0 / zero in acceptance example	author numeral-label triage only
+F33-02	0 / zero valid override	author numeral-label triage only
+F52-01	100万 / 1M attempts; same numerator and budgets	author numeral-label triage only
+F54-02	0 / zero additional acceptances	author numeral-label triage only
+F55-01	两年 / 2 years; cash amounts match	author numeral-label triage only
+F56-02	千美元、千订单 / $000 and 000 orders	author numeral-label triage only
+F57-02	千美元 / $000; break-even labels match	author numeral-label triage only
+F58-02	千美元 / $000; valuations match	author numeral-label triage only
+F63-02	1000 / 1,000 synthetic requests	author numeral-label triage only
+F63-03	1000 = 900+100, English lists components; rates match	author numeral-label triage only
+F64-03	1小时 / one hour; optimal value 66	author numeral-label triage only
+F65-02	1–4月、3月1日 / English month words and March 1	author numeral-label triage only
+F65-03	8小时 / eight fixed hours; break-even labels match	author numeral-label triage only
+F69-02	80 repeated in Chinese label / English once; admission rate and outcomes match	author numeral-label triage only
+F73-02	commas, 万 / k notation; same monetary amounts and volumes	author numeral-label triage only
+F74-02	10、5日 / ten/five in prose; queue quantities match	author numeral-label triage only

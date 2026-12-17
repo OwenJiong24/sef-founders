@@ -1,0 +1,3 @@
+L21-02 PASS {'duplicate': 'no change', 'conflict': 'detected', 'unauthorized': 'denied', 'late_state': 'C', 'late_case': 'late-payment'}
+L22-02 PASS {'unknown_available': 1000, 'confirmed': 3000, 'available_after_failure': 1000, 'discounts': [34, 33, 33], 'net': 200}
+L24-02 PASS {'stale_orders': 2, 'conditional_affected': [1, 0], 'safe_orders': 1, 'two_connection_affected_sorted': [0, 1], 'write_skew_on_call': 0, 'common_order': ('X', 'Y')}

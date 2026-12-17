@@ -1,0 +1,8 @@
+PASS seven canonical current publication file hashes and sizes
+zh PASS 75 chapter full visible-text transfers and full answer appendix (433 entries), source to EPUB; expected question-only chapter presentation, SRC brackets and whitespace normalized
+en PASS 75 chapter full visible-text transfers and full answer appendix (433 entries), source to EPUB; expected question-only chapter presentation, SRC brackets and whitespace normalized
+PASS 65 paired Markdown tables; 435 paired rows incl headers/separators; 7 literal numeral flags in four chapters reviewed
+PASS targeted C73 four synthetic cash cases and C59 conventional KV/cache and latency calculations
+PASS 75 pending independent-review records bind to exact current chapters; no scores or reviewer identities invented
+zh PASS full HTML 75 chapter text transfers; full source/HTML/EPUB parity for six appendices
+en PASS full HTML 75 chapter text transfers; full source/HTML/EPUB parity for six appendices

@@ -1,0 +1,2 @@
+usage: qa4d3_pdf_sync.py [-h] --output-dir OUTPUT_DIR
+qa4d3_pdf_sync.py: error: Output must be outside the frozen project

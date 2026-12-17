@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img">
+<title>Controlled production action: refusal gates</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#3c716e"/></marker></defs><rect width="1000" height="440" rx="12" fill="#f5faf8"/>
+<text x="35" y="43" font-size="26" font-weight="700" fill="#173642" font-family="Noto Sans CJK SC, sans-serif">Controlled production action: refusal gates</text>
+<path d="M250 128H285" fill="none" stroke="#3c716e" stroke-width="3" marker-end="url(#a)"/>
+<path d="M500 128H545" fill="none" stroke="#3c716e" stroke-width="3" marker-end="url(#a)"/>
+<path d="M647 165V200H865V230" fill="none" stroke="#3c716e" stroke-width="3" marker-end="url(#a)"/>
+<path d="M395 165V230" fill="none" stroke="#3c716e" stroke-width="3" marker-end="url(#a)"/>
+<path d="M550 145H520V272H505" fill="none" stroke="#3c716e" stroke-width="3" marker-end="url(#a)"/>
+<rect x="35" y="90" width="215" height="75" rx="9" fill="#e2efeb" stroke="#448480" stroke-width="2"/>
+<text x="142.5" y="120" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173642">Action plan</text>
+<text x="142.5" y="146" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="15" fill="#173642">Target, revision, grant</text>
+<rect x="290" y="90" width="210" height="75" rx="9" fill="#e2efeb" stroke="#448480" stroke-width="2"/>
+<text x="395.0" y="120" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173642">Check preconditions</text>
+<text x="395.0" y="146" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="15" fill="#173642">Scope, expiry, state</text>
+<rect x="550" y="90" width="195" height="75" rx="9" fill="#e2efeb" stroke="#448480" stroke-width="2"/>
+<text x="647.5" y="120" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173642">Conditional update</text>
+<text x="647.5" y="146" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="15" fill="#173642">Write at expected rev</text>
+<rect x="765" y="235" width="200" height="75" rx="9" fill="#e2efeb" stroke="#448480" stroke-width="2"/>
+<text x="865.0" y="265" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173642">Record and verify</text>
+<text x="865.0" y="291" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="15" fill="#173642">Outcome and state</text>
+<rect x="290" y="235" width="210" height="75" rx="9" fill="#e2efeb" stroke="#448480" stroke-width="2"/>
+<text x="395.0" y="265" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173642">Deny / escalate</text>
+<text x="395.0" y="291" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="15" fill="#173642">Record refusal reason</text>
+<text x="40" y="375" font-family="Noto Sans CJK SC, sans-serif" font-size="17" fill="#75532c">Replay returns recorded outcome; verify external effects separately.</text>
+</svg>

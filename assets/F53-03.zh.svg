@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img">
+<title>熔断器：控制未来调用</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#3c716e"/></marker></defs><rect width="1000" height="440" rx="12" fill="#f5faf8"/>
+<text x="35" y="43" font-size="26" font-weight="700" fill="#173642" font-family="Noto Sans CJK SC, sans-serif">熔断器：控制未来调用</text>
+<path d="M285 175H375" fill="none" stroke="#3c716e" stroke-width="3" marker-end="url(#a)"/>
+<path d="M620 175H710" fill="none" stroke="#3c716e" stroke-width="3" marker-end="url(#a)"/>
+<path d="M835 215V280H500V220" fill="none" stroke="#3c716e" stroke-width="3" marker-end="url(#a)"/>
+<path d="M835 135V78H165V130" fill="none" stroke="#3c716e" stroke-width="3" marker-end="url(#a)"/>
+<rect x="45" y="135" width="240" height="80" rx="9" fill="#e2efeb" stroke="#448480" stroke-width="2"/>
+<text x="165.0" y="165" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173642">关闭 Closed</text>
+<text x="165.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="15" fill="#173642">正常调用</text>
+<rect x="380" y="135" width="240" height="80" rx="9" fill="#e2efeb" stroke="#448480" stroke-width="2"/>
+<text x="500.0" y="165" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173642">打开 Open</text>
+<text x="500.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="15" fill="#173642">快速拒绝或降级</text>
+<rect x="715" y="135" width="240" height="80" rx="9" fill="#e2efeb" stroke="#448480" stroke-width="2"/>
+<text x="835.0" y="165" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173642">半开 Half-open</text>
+<text x="835.0" y="191" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="15" fill="#173642">有限探测</text>
+<text x="300" y="125" font-family="Noto Sans CJK SC, sans-serif" font-size="17" fill="#75532c">失败超阈值</text>
+<text x="635" y="125" font-family="Noto Sans CJK SC, sans-serif" font-size="17" fill="#75532c">冷却结束</text>
+<text x="570" y="302" font-family="Noto Sans CJK SC, sans-serif" font-size="17" fill="#75532c">探测失败</text>
+<text x="425" y="69" font-family="Noto Sans CJK SC, sans-serif" font-size="17" fill="#75532c">探测成功</text>
+<text x="45" y="370" font-family="Noto Sans CJK SC, sans-serif" font-size="17" fill="#75532c">历史超时支付仍需独立对账。</text>
+</svg>

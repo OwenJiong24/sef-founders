@@ -1,0 +1,2 @@
+L27-02 PASS {'provider_down_sync': (0, 0, 103), 'provider_down_projection': (100, 0, 3), 'healthy_both_confirm_checkout': True}
+L29-02 PASS {'catalog_price': 5000, 'order_snapshot': 4000, 'naive_checks_both_pass': True, 'atomic_success_count': 1, 'new_reservations': 1, 'available': 1000}

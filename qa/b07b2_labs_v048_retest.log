@@ -1,0 +1,1 @@
+L37-02 {'artifact_promoted': True, 'old_reader_exit': 2, 'state_preserved': True, 'compatible_reader': 'CAPTURED', 'modified_digest_rejected': True, 'expected_additional_failures_full': 180, 'expected_additional_failures_canary': 18, 'aggregate_failure_percent': 0.95, 'no_trigger_50_probability': 0.605}

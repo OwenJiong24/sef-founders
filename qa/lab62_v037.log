@@ -1,0 +1,1 @@
+L62-02 {'shared_passes': [3, 3], 'independent_counterexamples': [('July', 15)], 'corrected_passes': 3, 'authorized_state': {'sandbox:A': 1, 'sandbox:B': 0}, 'joint_miss_percent': [13.6, 10.72, 10.144], 'marginal_benefit_usd': [14.4, 2.88], 'first_benefit_per_candidate_at_10pct': 1.44, 'stale_evidence_rejected': True}

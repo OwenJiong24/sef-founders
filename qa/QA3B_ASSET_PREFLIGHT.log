@@ -1,0 +1,1 @@
+PASS: 446 embedded SVG images, 1 empty zoom placeholder; 446 source SVGs checked for external href/src and explicit remote CSS URLs; no external script/link/media elements. Rights, provenance, visual layout and actual browser networking not verified.
